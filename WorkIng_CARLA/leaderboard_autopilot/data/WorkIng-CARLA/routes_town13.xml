@@ -1,0 +1,1739 @@
+<?xml version="1.0" encoding="utf-8"?>
+<routes>
+	<route id="0" town="Town13">
+		<weathers>
+			<weather route_percentage="0" cloudiness="80.0" precipitation="0.0" precipitation_deposits="50.0" wetness="20.0" wind_intensity="10.0" sun_azimuth_angle="-1.0" sun_altitude_angle="45.0" fog_density="3.0"></weather>
+			<weather route_percentage="100" cloudiness="80.0" precipitation="0.0" precipitation_deposits="50.0" wetness="20.0" wind_intensity="10.0" sun_azimuth_angle="-1.0" sun_altitude_angle="45.0" fog_density="3.0"></weather>
+		</weathers>
+		<waypoints>
+			<position x="1273.8" y="1134.3" z="148.7"></position>
+			<position x="1272.9" y="1114.3" z="148.7"></position>
+			<position x="1272.0" y="1094.3" z="148.7"></position>
+			<position x="1271.1" y="1074.3" z="148.7"></position>
+			<position x="1270.4" y="1054.4" z="148.7"></position>
+			<position x="1269.7" y="1034.4" z="148.7"></position>
+			<position x="1269.1" y="1014.4" z="148.7"></position>
+			<position x="1268.5" y="994.5" z="148.7"></position>
+			<position x="1268.1" y="974.5" z="148.7"></position>
+			<position x="1267.7" y="954.5" z="148.7"></position>
+		</waypoints>
+		<scenarios>
+			<scenario name="BasicRoadwork_0" type="BasicRoadwork">
+				<trigger_point x="1272.9" y="1114.3" z="148.7" yaw="267.4"></trigger_point>
+				<distance value="30"></distance>
+				<speed value="60"></speed>
+				<direction value="left"></direction>
+				<region value="us"></region>
+				<workzone_length value="23.9"></workzone_length>
+				<prop_type value="static.prop.block.small_road_block_005_small_road_block_005"></prop_type>
+				<trape_length value="11.9"></trape_length>
+				<gap value="3"></gap>
+			</scenario>
+		</scenarios>
+	</route>
+	<route id="1" town="Town13">
+		<weathers>
+			<weather route_percentage="0" cloudiness="100.0" precipitation="100.0" precipitation_deposits="90.0" wetness="0.0" wind_intensity="100.0" sun_azimuth_angle="-1.0" sun_altitude_angle="45.0" fog_density="7.0"></weather>
+			<weather route_percentage="100" cloudiness="100.0" precipitation="100.0" precipitation_deposits="90.0" wetness="0.0" wind_intensity="100.0" sun_azimuth_angle="-1.0" sun_altitude_angle="45.0" fog_density="7.0"></weather>
+		</weathers>
+		<waypoints>
+			<position x="1275.4" y="1174.3" z="148.7"></position>
+			<position x="1274.6" y="1154.3" z="148.7"></position>
+			<position x="1273.8" y="1134.3" z="148.7"></position>
+			<position x="1272.9" y="1114.3" z="148.7"></position>
+			<position x="1272.0" y="1094.3" z="148.7"></position>
+			<position x="1271.1" y="1074.3" z="148.7"></position>
+			<position x="1270.4" y="1054.4" z="148.7"></position>
+			<position x="1269.7" y="1034.4" z="148.7"></position>
+			<position x="1269.1" y="1014.4" z="148.7"></position>
+			<position x="1268.5" y="994.5" z="148.7"></position>
+		</waypoints>
+		<scenarios>
+			<scenario name="BasicRoadwork_1" type="BasicRoadwork">
+				<trigger_point x="1274.6" y="1154.3" z="148.7" yaw="267.8"></trigger_point>
+				<distance value="30"></distance>
+				<speed value="50"></speed>
+				<direction value="left"></direction>
+				<region value="australia"></region>
+				<workzone_length value="23.9"></workzone_length>
+				<prop_type value="static.prop.cone.traffic_cone_traffic_cone"></prop_type>
+				<trape_length value="11.9"></trape_length>
+				<gap value="3"></gap>
+			</scenario>
+		</scenarios>
+	</route>
+	<route id="2" town="Town13">
+		<weathers>
+			<weather route_percentage="0" cloudiness="40.0" precipitation="0.0" precipitation_deposits="50.0" wetness="0.0" wind_intensity="10.0" sun_azimuth_angle="-1.0" sun_altitude_angle="-90.0" fog_density="2.0"></weather>
+			<weather route_percentage="100" cloudiness="40.0" precipitation="0.0" precipitation_deposits="50.0" wetness="0.0" wind_intensity="10.0" sun_azimuth_angle="-1.0" sun_altitude_angle="-90.0" fog_density="2.0"></weather>
+		</weathers>
+		<waypoints>
+			<position x="2436.6" y="4736.5" z="179.2"></position>
+			<position x="2436.6" y="4716.4" z="179.5"></position>
+			<position x="2436.4" y="4696.2" z="179.8"></position>
+			<position x="2435.9" y="4676.1" z="180.1"></position>
+			<position x="2435.2" y="4656.0" z="180.3"></position>
+			<position x="2434.3" y="4635.9" z="180.5"></position>
+			<position x="2433.2" y="4615.7" z="180.7"></position>
+			<position x="2431.8" y="4595.7" z="180.9"></position>
+			<position x="2430.2" y="4575.6" z="181.1"></position>
+			<position x="2428.3" y="4555.5" z="181.2"></position>
+		</waypoints>
+		<scenarios>
+			<scenario name="BasicRoadwork_2" type="BasicRoadwork">
+				<trigger_point x="2436.6" y="4716.4" z="179.5" yaw="269.7"></trigger_point>
+				<distance value="30"></distance>
+				<speed value="60"></speed>
+				<direction value="right"></direction>
+				<region value="china"></region>
+				<workzone_length value="23.9"></workzone_length>
+				<prop_type value="static.prop.barrier.small.wood_road_block_small_002_wood_road_block_small_002"></prop_type>
+				<trape_length value="11.9"></trape_length>
+				<gap value="3"></gap>
+			</scenario>
+		</scenarios>
+	</route>
+	<route id="3" town="Town13">
+		<weathers>
+			<weather route_percentage="0" cloudiness="5.0" precipitation="0.0" precipitation_deposits="50.0" wetness="0.0" wind_intensity="10.0" sun_azimuth_angle="-1.0" sun_altitude_angle="15.0" fog_density="10.0"></weather>
+			<weather route_percentage="100" cloudiness="5.0" precipitation="0.0" precipitation_deposits="50.0" wetness="0.0" wind_intensity="10.0" sun_azimuth_angle="-1.0" sun_altitude_angle="15.0" fog_density="10.0"></weather>
+		</weathers>
+		<waypoints>
+			<position x="2412.1" y="4726.4" z="179.4"></position>
+			<position x="2412.0" y="4746.3" z="179.1"></position>
+			<position x="2411.6" y="4766.2" z="178.7"></position>
+			<position x="2411.0" y="4786.0" z="178.4"></position>
+			<position x="2410.4" y="4806.0" z="178.1"></position>
+			<position x="2409.8" y="4826.0" z="177.8"></position>
+			<position x="2409.1" y="4846.0" z="177.4"></position>
+			<position x="2408.5" y="4866.0" z="177.1"></position>
+			<position x="2407.8" y="4886.0" z="176.7"></position>
+			<position x="2407.2" y="4906.0" z="176.4"></position>
+		</waypoints>
+		<scenarios>
+			<scenario name="BasicRoadwork_3" type="BasicRoadwork">
+				<trigger_point x="2412.0" y="4746.3" z="179.1" yaw="90.7"></trigger_point>
+				<distance value="30"></distance>
+				<speed value="60"></speed>
+				<direction value="right"></direction>
+				<region value="china"></region>
+				<workzone_length value="23.9"></workzone_length>
+				<prop_type value="static.prop.cone.warningreflector_yellow"></prop_type>
+				<trape_length value="11.9"></trape_length>
+				<gap value="3"></gap>
+			</scenario>
+		</scenarios>
+	</route>
+	<route id="4" town="Town13">
+		<weathers>
+			<weather route_percentage="0" cloudiness="5.0" precipitation="0.0" precipitation_deposits="0.0" wetness="0.0" wind_intensity="10.0" sun_azimuth_angle="-1.0" sun_altitude_angle="-90.0" fog_density="60.0"></weather>
+			<weather route_percentage="100" cloudiness="5.0" precipitation="0.0" precipitation_deposits="0.0" wetness="0.0" wind_intensity="10.0" sun_azimuth_angle="-1.0" sun_altitude_angle="-90.0" fog_density="60.0"></weather>
+		</weathers>
+		<waypoints>
+			<position x="2223.2" y="3925.5" z="175.1"></position>
+			<position x="2232.1" y="3943.3" z="175.5"></position>
+			<position x="2241.0" y="3961.2" z="175.8"></position>
+			<position x="2249.7" y="3979.2" z="176.2"></position>
+			<position x="2258.2" y="3997.2" z="176.5"></position>
+			<position x="2266.5" y="4015.3" z="176.9"></position>
+			<position x="2274.6" y="4033.6" z="177.2"></position>
+			<position x="2282.5" y="4051.9" z="177.6"></position>
+			<position x="2290.1" y="4070.3" z="177.9"></position>
+			<position x="2297.6" y="4088.8" z="178.2"></position>
+		</waypoints>
+		<scenarios>
+			<scenario name="BoundaryWorkzone_4" type="BoundaryWorkzone">
+				<trigger_point x="2232.1" y="3943.3" z="175.5" yaw="63.5"></trigger_point>
+				<distance value="30"></distance>
+				<speed value="60"></speed>
+				<direction value="left"></direction>
+				<region value="china"></region>
+				<workzone_length value="23.9"></workzone_length>
+				<prop_type value="static.prop.block.road_block_003_road_block_003"></prop_type>
+				<trape_length value="11.9"></trape_length>
+				<gap value="3"></gap>
+			</scenario>
+		</scenarios>
+	</route>
+	<route id="5" town="Town13">
+		<weathers>
+			<weather route_percentage="0" cloudiness="5.0" precipitation="0.0" precipitation_deposits="0.0" wetness="0.0" wind_intensity="10.0" sun_azimuth_angle="-1.0" sun_altitude_angle="15.0" fog_density="50.0"></weather>
+			<weather route_percentage="100" cloudiness="5.0" precipitation="0.0" precipitation_deposits="0.0" wetness="0.0" wind_intensity="10.0" sun_azimuth_angle="-1.0" sun_altitude_angle="15.0" fog_density="50.0"></weather>
+		</weathers>
+		<waypoints>
+			<position x="-255.9" y="-1334.0" z="159.4"></position>
+			<position x="-272.8" y="-1344.7" z="159.5"></position>
+			<position x="-289.7" y="-1355.5" z="159.5"></position>
+			<position x="-306.5" y="-1366.2" z="159.6"></position>
+			<position x="-323.4" y="-1377.0" z="159.7"></position>
+			<position x="-340.3" y="-1387.7" z="159.7"></position>
+			<position x="-357.1" y="-1398.5" z="159.9"></position>
+			<position x="-374.0" y="-1409.2" z="160.1"></position>
+			<position x="-390.9" y="-1420.0" z="160.3"></position>
+			<position x="-407.7" y="-1430.7" z="160.5"></position>
+		</waypoints>
+		<scenarios>
+			<scenario name="BoundaryWorkzone_5" type="BoundaryWorkzone">
+				<trigger_point x="-272.8" y="-1344.7" z="159.5" yaw="-147.5"></trigger_point>
+				<distance value="30"></distance>
+				<speed value="50"></speed>
+				<direction value="left"></direction>
+				<region value="australia"></region>
+				<workzone_length value="23.9"></workzone_length>
+				<prop_type value="static.prop.block.road_block_003_road_block_003"></prop_type>
+				<trape_length value="11.9"></trape_length>
+				<gap value="3"></gap>
+			</scenario>
+		</scenarios>
+	</route>
+	<route id="6" town="Town13">
+		<weathers>
+			<weather route_percentage="0" cloudiness="5.0" precipitation="0.0" precipitation_deposits="0.0" wetness="0.0" wind_intensity="10.0" sun_azimuth_angle="-1.0" sun_altitude_angle="15.0" fog_density="2.0"></weather>
+			<weather route_percentage="100" cloudiness="5.0" precipitation="0.0" precipitation_deposits="0.0" wetness="0.0" wind_intensity="10.0" sun_azimuth_angle="-1.0" sun_altitude_angle="15.0" fog_density="2.0"></weather>
+		</weathers>
+		<waypoints>
+			<position x="2408.6" y="4861.0" z="177.2"></position>
+			<position x="2408.0" y="4881.0" z="176.8"></position>
+			<position x="2407.4" y="4901.0" z="176.5"></position>
+			<position x="2406.7" y="4921.0" z="176.2"></position>
+			<position x="2406.1" y="4941.0" z="175.8"></position>
+			<position x="2405.5" y="4961.0" z="175.5"></position>
+			<position x="2404.8" y="4980.9" z="175.2"></position>
+			<position x="2404.2" y="5000.9" z="174.9"></position>
+			<position x="2403.5" y="5020.9" z="174.6"></position>
+			<position x="2402.9" y="5040.9" z="174.3"></position>
+		</waypoints>
+		<scenarios>
+			<scenario name="BoundaryWorkzone_6" type="BoundaryWorkzone">
+				<trigger_point x="2408.0" y="4881.0" z="176.8" yaw="91.8"></trigger_point>
+				<distance value="30"></distance>
+				<speed value="60"></speed>
+				<direction value="right"></direction>
+				<region value="china"></region>
+				<workzone_length value="23.9"></workzone_length>
+				<prop_type value="static.prop.cone.traffic_cone_002_traffic_cone_002"></prop_type>
+				<trape_length value="11.9"></trape_length>
+				<gap value="3"></gap>
+			</scenario>
+		</scenarios>
+	</route>
+	<route id="7" town="Town13">
+		<weathers>
+			<weather route_percentage="0" cloudiness="50.0" precipitation="0.0" precipitation_deposits="0.0" wetness="0.0" wind_intensity="0.0" sun_azimuth_angle="0.0" sun_altitude_angle="70.0" fog_density="0.0"></weather>
+			<weather route_percentage="100" cloudiness="50.0" precipitation="0.0" precipitation_deposits="0.0" wetness="0.0" wind_intensity="0.0" sun_azimuth_angle="0.0" sun_altitude_angle="70.0" fog_density="0.0"></weather>
+		</weathers>
+		<waypoints>
+			<position x="2324.7" y="4110.5" z="178.7"></position>
+			<position x="2317.5" y="4091.7" z="178.4"></position>
+			<position x="2310.1" y="4073.0" z="178.1"></position>
+			<position x="2302.5" y="4054.3" z="177.7"></position>
+			<position x="2294.6" y="4035.8" z="177.4"></position>
+			<position x="2286.5" y="4017.3" z="177.0"></position>
+			<position x="2278.3" y="3999.0" z="176.7"></position>
+			<position x="2269.8" y="3980.7" z="176.3"></position>
+			<position x="2261.1" y="3962.6" z="176.0"></position>
+			<position x="2252.3" y="3944.5" z="175.6"></position>
+		</waypoints>
+		<scenarios>
+			<scenario name="BoundaryWorkzone_7" type="BoundaryWorkzone">
+				<trigger_point x="2317.5" y="4091.7" z="178.4" yaw="248.7"></trigger_point>
+				<distance value="30"></distance>
+				<speed value="40"></speed>
+				<direction value="right"></direction>
+				<region value="us"></region>
+				<workzone_length value="23.9"></workzone_length>
+				<prop_type value="static.prop.cone.warningreflector_merged"></prop_type>
+				<trape_length value="11.9"></trape_length>
+				<gap value="3"></gap>
+			</scenario>
+		</scenarios>
+	</route>
+	<route id="8" town="Town13">
+		<weathers>
+			<weather route_percentage="0" cloudiness="60.0" precipitation="60.0" precipitation_deposits="60.0" wetness="0.0" wind_intensity="60.0" sun_azimuth_angle="-1.0" sun_altitude_angle="45.0" fog_density="3.0"></weather>
+			<weather route_percentage="100" cloudiness="60.0" precipitation="60.0" precipitation_deposits="60.0" wetness="0.0" wind_intensity="60.0" sun_azimuth_angle="-1.0" sun_altitude_angle="45.0" fog_density="3.0"></weather>
+		</weathers>
+		<waypoints>
+			<position x="2406.9" y="5136.1" z="172.9"></position>
+			<position x="2406.2" y="5156.1" z="172.6"></position>
+			<position x="2405.6" y="5176.1" z="172.4"></position>
+			<position x="2405.0" y="5196.1" z="172.1"></position>
+			<position x="2404.3" y="5216.0" z="171.9"></position>
+			<position x="2403.7" y="5236.0" z="171.6"></position>
+			<position x="2403.0" y="5256.0" z="171.4"></position>
+			<position x="2402.4" y="5276.0" z="171.2"></position>
+			<position x="2401.8" y="5296.0" z="171.0"></position>
+			<position x="2401.1" y="5316.0" z="170.8"></position>
+		</waypoints>
+		<scenarios>
+			<scenario name="Bidirectional4LaneWorkzone_8" type="Bidirectional4LaneWorkzone">
+				<trigger_point x="2406.2" y="5156.1" z="172.6" yaw="91.8"></trigger_point>
+				<distance value="30"></distance>
+				<speed value="50"></speed>
+				<direction value="left"></direction>
+				<region value="dach"></region>
+				<workzone_length value="23.9"></workzone_length>
+				<prop_type value="static.prop.barrier.small.wood_road_block_small_wood_road_block_small"></prop_type>
+				<trape_length value="11.9"></trape_length>
+				<gap value="3"></gap>
+			</scenario>
+		</scenarios>
+	</route>
+	<route id="9" town="Town13">
+		<weathers>
+			<weather route_percentage="0" cloudiness="5.0" precipitation="0.0" precipitation_deposits="0.0" wetness="0.0" wind_intensity="10.0" sun_azimuth_angle="-1.0" sun_altitude_angle="15.0" fog_density="2.0"></weather>
+			<weather route_percentage="100" cloudiness="5.0" precipitation="0.0" precipitation_deposits="0.0" wetness="0.0" wind_intensity="10.0" sun_azimuth_angle="-1.0" sun_altitude_angle="15.0" fog_density="2.0"></weather>
+		</weathers>
+		<waypoints>
+			<position x="2397.0" y="5776.1" z="167.7"></position>
+			<position x="2397.6" y="5756.1" z="167.8"></position>
+			<position x="2398.2" y="5736.1" z="167.9"></position>
+			<position x="2398.9" y="5716.1" z="168.0"></position>
+			<position x="2399.5" y="5696.1" z="168.1"></position>
+			<position x="2400.2" y="5676.1" z="168.2"></position>
+			<position x="2400.8" y="5656.2" z="168.3"></position>
+			<position x="2401.4" y="5636.2" z="168.5"></position>
+			<position x="2402.1" y="5616.2" z="168.6"></position>
+			<position x="2402.7" y="5596.2" z="168.7"></position>
+		</waypoints>
+		<scenarios>
+			<scenario name="Bidirectional4LaneWorkzone_9" type="Bidirectional4LaneWorkzone">
+				<trigger_point x="2397.6" y="5756.1" z="167.8" yaw="271.8"></trigger_point>
+				<distance value="30"></distance>
+				<speed value="60"></speed>
+				<direction value="left"></direction>
+				<region value="australia"></region>
+				<workzone_length value="23.9"></workzone_length>
+				<prop_type value="static.prop.block.road_block_005_road_block_005"></prop_type>
+				<trape_length value="11.9"></trape_length>
+				<gap value="3"></gap>
+			</scenario>
+		</scenarios>
+	</route>
+	<route id="10" town="Town13">
+		<weathers>
+			<weather route_percentage="0" cloudiness="100.0" precipitation="50.0" precipitation_deposits="100.0" wetness="80.0" wind_intensity="80.0" sun_azimuth_angle="-1.0" sun_altitude_angle="45.0" fog_density="10.0"></weather>
+			<weather route_percentage="100" cloudiness="100.0" precipitation="50.0" precipitation_deposits="100.0" wetness="80.0" wind_intensity="80.0" sun_azimuth_angle="-1.0" sun_altitude_angle="45.0" fog_density="10.0"></weather>
+		</weathers>
+		<waypoints>
+			<position x="2408.0" y="4881.0" z="176.8"></position>
+			<position x="2407.4" y="4901.0" z="176.5"></position>
+			<position x="2406.7" y="4921.0" z="176.2"></position>
+			<position x="2406.1" y="4941.0" z="175.8"></position>
+			<position x="2405.5" y="4961.0" z="175.5"></position>
+			<position x="2404.8" y="4980.9" z="175.2"></position>
+			<position x="2404.2" y="5000.9" z="174.9"></position>
+			<position x="2403.5" y="5020.9" z="174.6"></position>
+			<position x="2402.9" y="5040.9" z="174.3"></position>
+			<position x="2402.3" y="5060.9" z="174.0"></position>
+		</waypoints>
+		<scenarios>
+			<scenario name="Bidirectional4LaneWorkzone_10" type="Bidirectional4LaneWorkzone">
+				<trigger_point x="2407.4" y="4901.0" z="176.5" yaw="91.8"></trigger_point>
+				<distance value="30"></distance>
+				<speed value="60"></speed>
+				<direction value="right"></direction>
+				<region value="us"></region>
+				<workzone_length value="23.9"></workzone_length>
+				<prop_type value="static.prop.block.small_road_block_small_road_block"></prop_type>
+				<trape_length value="11.9"></trape_length>
+				<gap value="3"></gap>
+			</scenario>
+		</scenarios>
+	</route>
+	<route id="11" town="Town13">
+		<weathers>
+			<weather route_percentage="0" cloudiness="40.0" precipitation="0.0" precipitation_deposits="50.0" wetness="0.0" wind_intensity="10.0" sun_azimuth_angle="-1.0" sun_altitude_angle="15.0" fog_density="2.0"></weather>
+			<weather route_percentage="100" cloudiness="40.0" precipitation="0.0" precipitation_deposits="50.0" wetness="0.0" wind_intensity="10.0" sun_azimuth_angle="-1.0" sun_altitude_angle="15.0" fog_density="2.0"></weather>
+		</weathers>
+		<waypoints>
+			<position x="1252.4" y="1040.0" z="148.7"></position>
+			<position x="1253.1" y="1060.0" z="148.7"></position>
+			<position x="1253.9" y="1080.0" z="148.7"></position>
+			<position x="1254.7" y="1100.1" z="148.7"></position>
+			<position x="1255.7" y="1120.1" z="148.7"></position>
+			<position x="1256.5" y="1140.0" z="148.7"></position>
+			<position x="1257.3" y="1159.9" z="148.7"></position>
+			<position x="1258.0" y="1179.9" z="148.7"></position>
+			<position x="1258.7" y="1199.8" z="148.7"></position>
+			<position x="1259.2" y="1219.7" z="148.8"></position>
+		</waypoints>
+		<scenarios>
+			<scenario name="Bidirectional4LaneWorkzone_11" type="Bidirectional4LaneWorkzone">
+				<trigger_point x="1253.1" y="1060.0" z="148.7" yaw="87.8"></trigger_point>
+				<distance value="30"></distance>
+				<speed value="50"></speed>
+				<direction value="right"></direction>
+				<region value="australia"></region>
+				<workzone_length value="23.9"></workzone_length>
+				<prop_type value="static.prop.barrier.small.wood_road_block_small_008_wood_road_block_small_008"></prop_type>
+				<trape_length value="11.9"></trape_length>
+				<gap value="3"></gap>
+			</scenario>
+		</scenarios>
+	</route>
+	<route id="12" town="Town13">
+		<weathers>
+			<weather route_percentage="0" cloudiness="40.0" precipitation="100.0" precipitation_deposits="90.0" wetness="0.0" wind_intensity="100.0" sun_azimuth_angle="-1.0" sun_altitude_angle="0.0" fog_density="7.0"></weather>
+			<weather route_percentage="100" cloudiness="40.0" precipitation="100.0" precipitation_deposits="90.0" wetness="0.0" wind_intensity="100.0" sun_azimuth_angle="-1.0" sun_altitude_angle="0.0" fog_density="7.0"></weather>
+		</weathers>
+		<waypoints>
+			<position x="2393.8" y="5545.9" z="169.0"></position>
+			<position x="2393.2" y="5565.9" z="168.8"></position>
+			<position x="2392.5" y="5585.9" z="168.7"></position>
+			<position x="2391.9" y="5605.8" z="168.6"></position>
+			<position x="2391.3" y="5625.8" z="168.5"></position>
+			<position x="2390.6" y="5645.8" z="168.4"></position>
+			<position x="2390.0" y="5665.8" z="168.3"></position>
+			<position x="2389.3" y="5685.8" z="168.2"></position>
+			<position x="2388.7" y="5705.8" z="168.1"></position>
+			<position x="2388.1" y="5725.8" z="168.0"></position>
+		</waypoints>
+		<scenarios>
+			<scenario name="DoubleLaneClosure_12" type="DoubleLaneClosure">
+				<trigger_point x="2393.2" y="5565.9" z="168.8" yaw="91.8"></trigger_point>
+				<distance value="30"></distance>
+				<speed value="60"></speed>
+				<direction value="left"></direction>
+				<region value="dach"></region>
+				<workzone_length value="23.9"></workzone_length>
+				<prop_type value="static.prop.cone.warningreflector"></prop_type>
+				<trape_length value="11.9"></trape_length>
+				<gap value="3"></gap>
+			</scenario>
+		</scenarios>
+	</route>
+	<route id="13" town="Town13">
+		<weathers>
+			<weather route_percentage="0" cloudiness="5.0" precipitation="0.0" precipitation_deposits="0.0" wetness="0.0" wind_intensity="10.0" sun_azimuth_angle="-1.0" sun_altitude_angle="90.0" fog_density="2.0"></weather>
+			<weather route_percentage="100" cloudiness="5.0" precipitation="0.0" precipitation_deposits="0.0" wetness="0.0" wind_intensity="10.0" sun_azimuth_angle="-1.0" sun_altitude_angle="90.0" fog_density="2.0"></weather>
+		</weathers>
+		<waypoints>
+			<position x="1105.4" y="-66.6" z="148.4"></position>
+			<position x="1097.3" y="-85.0" z="148.4"></position>
+			<position x="1089.0" y="-103.3" z="148.4"></position>
+			<position x="1080.6" y="-121.5" z="148.4"></position>
+			<position x="1071.9" y="-139.6" z="148.4"></position>
+			<position x="1063.1" y="-157.6" z="148.4"></position>
+			<position x="1054.1" y="-175.5" z="148.4"></position>
+			<position x="1044.9" y="-193.3" z="148.4"></position>
+			<position x="1035.6" y="-211.0" z="148.4"></position>
+			<position x="1026.0" y="-228.7" z="148.4"></position>
+		</waypoints>
+		<scenarios>
+			<scenario name="DoubleLaneClosure_13" type="DoubleLaneClosure">
+				<trigger_point x="1097.3" y="-85.0" z="148.4" yaw="246.0"></trigger_point>
+				<distance value="30"></distance>
+				<speed value="40"></speed>
+				<direction value="left"></direction>
+				<region value="eu"></region>
+				<workzone_length value="23.9"></workzone_length>
+				<prop_type value="static.prop.cone.traffic_cone_005_traffic_cone_005"></prop_type>
+				<trape_length value="11.9"></trape_length>
+				<gap value="3"></gap>
+			</scenario>
+		</scenarios>
+	</route>
+	<route id="14" town="Town13">
+		<weathers>
+			<weather route_percentage="0" cloudiness="5.0" precipitation="0.0" precipitation_deposits="0.0" wetness="0.0" wind_intensity="10.0" sun_azimuth_angle="-1.0" sun_altitude_angle="90.0" fog_density="2.0"></weather>
+			<weather route_percentage="100" cloudiness="5.0" precipitation="0.0" precipitation_deposits="0.0" wetness="0.0" wind_intensity="10.0" sun_azimuth_angle="-1.0" sun_altitude_angle="90.0" fog_density="2.0"></weather>
+		</weathers>
+		<waypoints>
+			<position x="2040.6" y="3585.9" z="169.3"></position>
+			<position x="2029.1" y="3569.4" z="169.1"></position>
+			<position x="2017.4" y="3553.1" z="168.9"></position>
+			<position x="2005.7" y="3536.8" z="168.6"></position>
+			<position x="1993.8" y="3520.6" z="168.4"></position>
+			<position x="1981.8" y="3504.5" z="168.2"></position>
+			<position x="1969.7" y="3488.5" z="168.0"></position>
+			<position x="1957.4" y="3472.5" z="167.9"></position>
+			<position x="1945.1" y="3456.7" z="167.7"></position>
+			<position x="1932.6" y="3440.9" z="167.5"></position>
+		</waypoints>
+		<scenarios>
+			<scenario name="DoubleLaneClosure_14" type="DoubleLaneClosure">
+				<trigger_point x="2029.1" y="3569.4" z="169.1" yaw="234.8"></trigger_point>
+				<distance value="30"></distance>
+				<speed value="60"></speed>
+				<direction value="right"></direction>
+				<region value="nordic"></region>
+				<workzone_length value="23.9"></workzone_length>
+				<prop_type value="static.prop.block.highway_trafficsign2_donotblockintersection"></prop_type>
+				<trape_length value="11.9"></trape_length>
+				<gap value="3"></gap>
+			</scenario>
+		</scenarios>
+	</route>
+	<route id="15" town="Town13">
+		<weathers>
+			<weather route_percentage="0" cloudiness="40.0" precipitation="0.0" precipitation_deposits="50.0" wetness="0.0" wind_intensity="10.0" sun_azimuth_angle="-1.0" sun_altitude_angle="-90.0" fog_density="2.0"></weather>
+			<weather route_percentage="100" cloudiness="40.0" precipitation="0.0" precipitation_deposits="50.0" wetness="0.0" wind_intensity="10.0" sun_azimuth_angle="-1.0" sun_altitude_angle="-90.0" fog_density="2.0"></weather>
+		</weathers>
+		<waypoints>
+			<position x="2377.4" y="5840.5" z="167.4"></position>
+			<position x="2376.8" y="5860.5" z="167.3"></position>
+			<position x="2376.1" y="5880.5" z="167.2"></position>
+			<position x="2375.5" y="5900.5" z="167.1"></position>
+			<position x="2374.9" y="5920.5" z="167.1"></position>
+			<position x="2374.2" y="5940.5" z="167.0"></position>
+			<position x="2373.6" y="5960.4" z="166.9"></position>
+			<position x="2372.9" y="5980.4" z="166.8"></position>
+			<position x="2372.3" y="6000.4" z="166.7"></position>
+			<position x="2371.7" y="6020.4" z="166.6"></position>
+		</waypoints>
+		<scenarios>
+			<scenario name="DoubleLaneClosure_15" type="DoubleLaneClosure">
+				<trigger_point x="2376.8" y="5860.5" z="167.3" yaw="91.8"></trigger_point>
+				<distance value="30"></distance>
+				<speed value="60"></speed>
+				<direction value="right"></direction>
+				<region value="nordic"></region>
+				<workzone_length value="23.9"></workzone_length>
+				<prop_type value="static.prop.barrier.barrierfencemerge"></prop_type>
+				<trape_length value="11.9"></trape_length>
+				<gap value="3"></gap>
+			</scenario>
+		</scenarios>
+	</route>
+	<route id="16" town="Town13">
+		<weathers>
+			<weather route_percentage="0" cloudiness="5.0" precipitation="0.0" precipitation_deposits="0.0" wetness="0.0" wind_intensity="10.0" sun_azimuth_angle="-1.0" sun_altitude_angle="15.0" fog_density="2.0"></weather>
+			<weather route_percentage="100" cloudiness="5.0" precipitation="0.0" precipitation_deposits="0.0" wetness="0.0" wind_intensity="10.0" sun_azimuth_angle="-1.0" sun_altitude_angle="15.0" fog_density="2.0"></weather>
+		</weathers>
+		<waypoints>
+			<position x="-1016.7" y="-1806.4" z="161.6"></position>
+			<position x="-999.8" y="-1795.6" z="161.8"></position>
+			<position x="-983.0" y="-1784.9" z="162.0"></position>
+			<position x="-966.1" y="-1774.1" z="162.1"></position>
+			<position x="-949.2" y="-1763.4" z="162.3"></position>
+			<position x="-932.4" y="-1752.6" z="162.4"></position>
+			<position x="-915.5" y="-1741.9" z="162.5"></position>
+			<position x="-898.6" y="-1731.1" z="162.6"></position>
+			<position x="-881.8" y="-1720.4" z="162.7"></position>
+			<position x="-864.9" y="-1709.6" z="162.8"></position>
+		</waypoints>
+		<scenarios>
+			<scenario name="ThreeLaneShift_16" type="ThreeLaneShift">
+				<trigger_point x="-999.8" y="-1795.6" z="161.8" yaw="32.5"></trigger_point>
+				<distance value="30"></distance>
+				<speed value="60"></speed>
+				<direction value="left"></direction>
+				<region value="nordic"></region>
+				<workzone_length value="23.9"></workzone_length>
+				<prop_type value="static.prop.barrier.small.wood_road_block_small_008_wood_road_block_small_008"></prop_type>
+				<trape_length value="11.9"></trape_length>
+				<gap value="3"></gap>
+			</scenario>
+		</scenarios>
+	</route>
+	<route id="17" town="Town13">
+		<weathers>
+			<weather route_percentage="0" cloudiness="5.0" precipitation="0.0" precipitation_deposits="0.0" wetness="0.0" wind_intensity="10.0" sun_azimuth_angle="-1.0" sun_altitude_angle="-90.0" fog_density="60.0"></weather>
+			<weather route_percentage="100" cloudiness="5.0" precipitation="0.0" precipitation_deposits="0.0" wetness="0.0" wind_intensity="10.0" sun_azimuth_angle="-1.0" sun_altitude_angle="-90.0" fog_density="60.0"></weather>
+		</weathers>
+		<waypoints>
+			<position x="2020.5" y="3569.4" z="169.0"></position>
+			<position x="2008.8" y="3553.1" z="168.8"></position>
+			<position x="1997.1" y="3536.9" z="168.6"></position>
+			<position x="1985.2" y="3520.7" z="168.4"></position>
+			<position x="1973.2" y="3504.7" z="168.2"></position>
+			<position x="1961.1" y="3488.7" z="168.0"></position>
+			<position x="1948.8" y="3472.8" z="167.8"></position>
+			<position x="1936.5" y="3457.1" z="167.6"></position>
+			<position x="1924.0" y="3441.4" z="167.5"></position>
+			<position x="1911.4" y="3425.8" z="167.3"></position>
+		</waypoints>
+		<scenarios>
+			<scenario name="ThreeLaneShift_17" type="ThreeLaneShift">
+				<trigger_point x="2008.8" y="3553.1" z="168.8" yaw="234.2"></trigger_point>
+				<distance value="30"></distance>
+				<speed value="60"></speed>
+				<direction value="left"></direction>
+				<region value="us"></region>
+				<workzone_length value="23.9"></workzone_length>
+				<prop_type value="static.prop.cone.warningreflector_merged"></prop_type>
+				<trape_length value="11.9"></trape_length>
+				<gap value="3"></gap>
+			</scenario>
+		</scenarios>
+	</route>
+	<route id="18" town="Town13">
+		<weathers>
+			<weather route_percentage="0" cloudiness="20.0" precipitation="30.0" precipitation_deposits="50.0" wetness="0.0" wind_intensity="30.0" sun_azimuth_angle="-1.0" sun_altitude_angle="45.0" fog_density="3.0"></weather>
+			<weather route_percentage="100" cloudiness="20.0" precipitation="30.0" precipitation_deposits="50.0" wetness="0.0" wind_intensity="30.0" sun_azimuth_angle="-1.0" sun_altitude_angle="45.0" fog_density="3.0"></weather>
+		</weathers>
+		<waypoints>
+			<position x="2261.1" y="3962.6" z="176.0"></position>
+			<position x="2252.3" y="3944.5" z="175.6"></position>
+			<position x="2243.3" y="3926.5" z="175.3"></position>
+			<position x="2234.2" y="3908.6" z="174.9"></position>
+			<position x="2225.0" y="3890.8" z="174.6"></position>
+			<position x="2215.7" y="3873.0" z="174.2"></position>
+			<position x="2206.2" y="3855.3" z="173.9"></position>
+			<position x="2196.6" y="3837.6" z="173.5"></position>
+			<position x="2186.9" y="3820.0" z="173.2"></position>
+			<position x="2177.0" y="3802.5" z="172.9"></position>
+		</waypoints>
+		<scenarios>
+			<scenario name="ThreeLaneShift_18" type="ThreeLaneShift">
+				<trigger_point x="2252.3" y="3944.5" z="175.6" yaw="243.7"></trigger_point>
+				<distance value="30"></distance>
+				<speed value="60"></speed>
+				<direction value="right"></direction>
+				<region value="eu"></region>
+				<workzone_length value="23.9"></workzone_length>
+				<prop_type value="static.prop.block.road_block_road_block"></prop_type>
+				<trape_length value="11.9"></trape_length>
+				<gap value="3"></gap>
+			</scenario>
+		</scenarios>
+	</route>
+	<route id="19" town="Town13">
+		<weathers>
+			<weather route_percentage="0" cloudiness="100.0" precipitation="50.0" precipitation_deposits="100.0" wetness="80.0" wind_intensity="80.0" sun_azimuth_angle="-1.0" sun_altitude_angle="45.0" fog_density="10.0"></weather>
+			<weather route_percentage="100" cloudiness="100.0" precipitation="50.0" precipitation_deposits="100.0" wetness="80.0" wind_intensity="80.0" sun_azimuth_angle="-1.0" sun_altitude_angle="45.0" fog_density="10.0"></weather>
+		</weathers>
+		<waypoints>
+			<position x="2296.6" y="4040.4" z="177.5"></position>
+			<position x="2288.6" y="4022.0" z="177.1"></position>
+			<position x="2280.4" y="4003.6" z="176.8"></position>
+			<position x="2271.9" y="3985.3" z="176.4"></position>
+			<position x="2263.3" y="3967.1" z="176.1"></position>
+			<position x="2254.5" y="3949.0" z="175.7"></position>
+			<position x="2245.6" y="3931.0" z="175.4"></position>
+			<position x="2236.5" y="3913.1" z="175.0"></position>
+			<position x="2227.3" y="3895.2" z="174.7"></position>
+			<position x="2218.0" y="3877.4" z="174.3"></position>
+		</waypoints>
+		<scenarios>
+			<scenario name="ThreeLaneShift_19" type="ThreeLaneShift">
+				<trigger_point x="2288.6" y="4022.0" z="177.1" yaw="246.2"></trigger_point>
+				<distance value="30"></distance>
+				<speed value="50"></speed>
+				<direction value="right"></direction>
+				<region value="nordic"></region>
+				<workzone_length value="23.9"></workzone_length>
+				<prop_type value="static.prop.block.road_block_003_road_block_003"></prop_type>
+				<trape_length value="11.9"></trape_length>
+				<gap value="3"></gap>
+			</scenario>
+		</scenarios>
+	</route>
+	<route id="20" town="Town13">
+		<weathers>
+			<weather route_percentage="0" cloudiness="20.0" precipitation="30.0" precipitation_deposits="50.0" wetness="0.0" wind_intensity="30.0" sun_azimuth_angle="-1.0" sun_altitude_angle="45.0" fog_density="3.0"></weather>
+			<weather route_percentage="100" cloudiness="20.0" precipitation="30.0" precipitation_deposits="50.0" wetness="0.0" wind_intensity="30.0" sun_azimuth_angle="-1.0" sun_altitude_angle="45.0" fog_density="3.0"></weather>
+		</weathers>
+		<waypoints>
+			<position x="2407.8" y="5436.3" z="169.7"></position>
+			<position x="2408.4" y="5416.3" z="169.9"></position>
+			<position x="2409.1" y="5396.3" z="170.1"></position>
+			<position x="2409.7" y="5376.3" z="170.2"></position>
+			<position x="2410.4" y="5356.3" z="170.4"></position>
+			<position x="2411.0" y="5336.3" z="170.6"></position>
+			<position x="2411.6" y="5316.3" z="170.8"></position>
+			<position x="2412.3" y="5296.3" z="171.0"></position>
+			<position x="2412.9" y="5276.4" z="171.2"></position>
+			<position x="2413.5" y="5256.4" z="171.4"></position>
+		</waypoints>
+		<scenarios>
+			<scenario name="InteriorLaneClosure_20" type="InteriorLaneClosure">
+				<trigger_point x="2408.4" y="5416.3" z="169.9" yaw="271.8"></trigger_point>
+				<distance value="30"></distance>
+				<speed value="60"></speed>
+				<direction value="left"></direction>
+				<region value="eu"></region>
+				<workzone_length value="23.9"></workzone_length>
+				<prop_type value="static.prop.cone.traffic_cone_002_traffic_cone_002"></prop_type>
+				<trape_length value="11.9"></trape_length>
+				<gap value="3"></gap>
+			</scenario>
+		</scenarios>
+	</route>
+	<route id="21" town="Town13">
+		<weathers>
+			<weather route_percentage="0" cloudiness="80.0" precipitation="60.0" precipitation_deposits="60.0" wetness="80.0" wind_intensity="60.0" sun_azimuth_angle="-1.0" sun_altitude_angle="-90.0" fog_density="60.0"></weather>
+			<weather route_percentage="100" cloudiness="80.0" precipitation="60.0" precipitation_deposits="60.0" wetness="80.0" wind_intensity="60.0" sun_azimuth_angle="-1.0" sun_altitude_angle="-90.0" fog_density="60.0"></weather>
+		</weathers>
+		<waypoints>
+			<position x="1483.0" y="2872.8" z="164.0"></position>
+			<position x="1473.6" y="2855.2" z="163.7"></position>
+			<position x="1464.4" y="2837.5" z="163.3"></position>
+			<position x="1455.4" y="2819.7" z="163.0"></position>
+			<position x="1446.6" y="2801.8" z="162.6"></position>
+			<position x="1438.0" y="2783.8" z="162.3"></position>
+			<position x="1429.6" y="2765.7" z="162.0"></position>
+			<position x="1421.4" y="2747.5" z="161.6"></position>
+			<position x="1413.4" y="2729.3" z="161.3"></position>
+			<position x="1405.6" y="2710.9" z="160.9"></position>
+		</waypoints>
+		<scenarios>
+			<scenario name="InteriorLaneClosure_21" type="InteriorLaneClosure">
+				<trigger_point x="1473.6" y="2855.2" z="163.7" yaw="242.2"></trigger_point>
+				<distance value="30"></distance>
+				<speed value="40"></speed>
+				<direction value="left"></direction>
+				<region value="us"></region>
+				<workzone_length value="23.9"></workzone_length>
+				<prop_type value="static.prop.cone.trafficcone01"></prop_type>
+				<trape_length value="11.9"></trape_length>
+				<gap value="3"></gap>
+			</scenario>
+		</scenarios>
+	</route>
+	<route id="22" town="Town13">
+		<weathers>
+			<weather route_percentage="0" cloudiness="100.0" precipitation="100.0" precipitation_deposits="90.0" wetness="100.0" wind_intensity="100.0" sun_azimuth_angle="-1.0" sun_altitude_angle="-90.0" fog_density="100.0"></weather>
+			<weather route_percentage="100" cloudiness="100.0" precipitation="100.0" precipitation_deposits="90.0" wetness="100.0" wind_intensity="100.0" sun_azimuth_angle="-1.0" sun_altitude_angle="-90.0" fog_density="100.0"></weather>
+		</weathers>
+		<waypoints>
+			<position x="2434.4" y="4821.8" z="177.8"></position>
+			<position x="2435.0" y="4801.8" z="178.2"></position>
+			<position x="2435.7" y="4781.8" z="178.5"></position>
+			<position x="2436.2" y="4761.7" z="178.8"></position>
+			<position x="2436.5" y="4741.6" z="179.1"></position>
+			<position x="2436.6" y="4721.4" z="179.4"></position>
+			<position x="2436.4" y="4701.3" z="179.7"></position>
+			<position x="2436.0" y="4681.1" z="180.0"></position>
+			<position x="2435.4" y="4661.0" z="180.2"></position>
+			<position x="2434.6" y="4640.9" z="180.5"></position>
+		</waypoints>
+		<scenarios>
+			<scenario name="InteriorLaneClosure_22" type="InteriorLaneClosure">
+				<trigger_point x="2435.0" y="4801.8" z="178.2" yaw="271.8"></trigger_point>
+				<distance value="30"></distance>
+				<speed value="60"></speed>
+				<direction value="right"></direction>
+				<region value="eu"></region>
+				<workzone_length value="23.9"></workzone_length>
+				<prop_type value="static.prop.barrier.barrierfencemergewithlight"></prop_type>
+				<trape_length value="11.9"></trape_length>
+				<gap value="3"></gap>
+			</scenario>
+		</scenarios>
+	</route>
+	<route id="23" town="Town13">
+		<weathers>
+			<weather route_percentage="0" cloudiness="100.0" precipitation="60.0" precipitation_deposits="60.0" wetness="0.0" wind_intensity="60.0" sun_azimuth_angle="-1.0" sun_altitude_angle="45.0" fog_density="50.0"></weather>
+			<weather route_percentage="100" cloudiness="100.0" precipitation="60.0" precipitation_deposits="60.0" wetness="0.0" wind_intensity="60.0" sun_azimuth_angle="-1.0" sun_altitude_angle="45.0" fog_density="50.0"></weather>
+		</weathers>
+		<waypoints>
+			<position x="-222.7" y="-1321.1" z="159.3"></position>
+			<position x="-239.5" y="-1331.8" z="159.4"></position>
+			<position x="-256.4" y="-1342.6" z="159.4"></position>
+			<position x="-273.3" y="-1353.3" z="159.5"></position>
+			<position x="-290.1" y="-1364.1" z="159.6"></position>
+			<position x="-307.0" y="-1374.8" z="159.6"></position>
+			<position x="-323.9" y="-1385.6" z="159.7"></position>
+			<position x="-340.7" y="-1396.3" z="159.7"></position>
+			<position x="-357.6" y="-1407.1" z="159.9"></position>
+			<position x="-374.5" y="-1417.8" z="160.1"></position>
+		</waypoints>
+		<scenarios>
+			<scenario name="InteriorLaneClosure_23" type="InteriorLaneClosure">
+				<trigger_point x="-239.5" y="-1331.8" z="159.4" yaw="-147.5"></trigger_point>
+				<distance value="30"></distance>
+				<speed value="40"></speed>
+				<direction value="right"></direction>
+				<region value="dach"></region>
+				<workzone_length value="23.9"></workzone_length>
+				<prop_type value="static.prop.block.road_block_road_block"></prop_type>
+				<trape_length value="11.9"></trape_length>
+				<gap value="3"></gap>
+			</scenario>
+		</scenarios>
+	</route>
+	<route id="24" town="Town13">
+		<weathers>
+			<weather route_percentage="0" cloudiness="40.0" precipitation="100.0" precipitation_deposits="90.0" wetness="0.0" wind_intensity="100.0" sun_azimuth_angle="-1.0" sun_altitude_angle="0.0" fog_density="7.0"></weather>
+			<weather route_percentage="100" cloudiness="40.0" precipitation="100.0" precipitation_deposits="90.0" wetness="0.0" wind_intensity="100.0" sun_azimuth_angle="-1.0" sun_altitude_angle="0.0" fog_density="7.0"></weather>
+		</weathers>
+		<waypoints>
+			<position x="-812.9" y="-1688.9" z="163.0"></position>
+			<position x="-829.7" y="-1699.7" z="162.9"></position>
+			<position x="-846.6" y="-1710.4" z="162.9"></position>
+			<position x="-863.5" y="-1721.2" z="162.8"></position>
+			<position x="-880.3" y="-1731.9" z="162.7"></position>
+			<position x="-897.2" y="-1742.7" z="162.6"></position>
+			<position x="-914.1" y="-1753.4" z="162.5"></position>
+			<position x="-930.9" y="-1764.2" z="162.4"></position>
+			<position x="-947.8" y="-1774.9" z="162.2"></position>
+			<position x="-964.7" y="-1785.7" z="162.1"></position>
+		</waypoints>
+		<scenarios>
+			<scenario name="BasicRoadwork_24" type="BasicRoadwork">
+				<trigger_point x="-829.7" y="-1699.7" z="162.9" yaw="212.5"></trigger_point>
+				<distance value="30"></distance>
+				<speed value="50"></speed>
+				<direction value="left"></direction>
+				<region value="china"></region>
+				<workzone_length value="23.9"></workzone_length>
+				<prop_type value="static.prop.block.road_block_005_road_block_005"></prop_type>
+				<trape_length value="11.9"></trape_length>
+				<gap value="3"></gap>
+			</scenario>
+		</scenarios>
+	</route>
+	<route id="25" town="Town13">
+		<weathers>
+			<weather route_percentage="0" cloudiness="100.0" precipitation="50.0" precipitation_deposits="100.0" wetness="80.0" wind_intensity="80.0" sun_azimuth_angle="-1.0" sun_altitude_angle="45.0" fog_density="10.0"></weather>
+			<weather route_percentage="100" cloudiness="100.0" precipitation="50.0" precipitation_deposits="100.0" wetness="80.0" wind_intensity="80.0" sun_azimuth_angle="-1.0" sun_altitude_angle="45.0" fog_density="10.0"></weather>
+		</weathers>
+		<waypoints>
+			<position x="1021.6" y="-214.9" z="148.4"></position>
+			<position x="1031.0" y="-197.3" z="148.4"></position>
+			<position x="1040.2" y="-179.6" z="148.4"></position>
+			<position x="1049.3" y="-161.8" z="148.4"></position>
+			<position x="1058.1" y="-144.0" z="148.4"></position>
+			<position x="1066.8" y="-126.0" z="148.4"></position>
+			<position x="1075.3" y="-108.0" z="148.4"></position>
+			<position x="1083.6" y="-89.8" z="148.4"></position>
+			<position x="1091.7" y="-71.6" z="148.4"></position>
+			<position x="1099.7" y="-53.3" z="148.4"></position>
+		</waypoints>
+		<scenarios>
+			<scenario name="BasicRoadwork_25" type="BasicRoadwork">
+				<trigger_point x="1031.0" y="-197.3" z="148.4" yaw="62.2"></trigger_point>
+				<distance value="30"></distance>
+				<speed value="60"></speed>
+				<direction value="left"></direction>
+				<region value="australia"></region>
+				<workzone_length value="23.9"></workzone_length>
+				<prop_type value="static.prop.block.small_road_block_small_road_block"></prop_type>
+				<trape_length value="11.9"></trape_length>
+				<gap value="3"></gap>
+			</scenario>
+		</scenarios>
+	</route>
+	<route id="26" town="Town13">
+		<weathers>
+			<weather route_percentage="0" cloudiness="40.0" precipitation="0.0" precipitation_deposits="50.0" wetness="0.0" wind_intensity="10.0" sun_azimuth_angle="-1.0" sun_altitude_angle="-90.0" fog_density="2.0"></weather>
+			<weather route_percentage="100" cloudiness="40.0" precipitation="0.0" precipitation_deposits="50.0" wetness="0.0" wind_intensity="10.0" sun_azimuth_angle="-1.0" sun_altitude_angle="-90.0" fog_density="2.0"></weather>
+		</weathers>
+		<waypoints>
+			<position x="1823.9" y="3349.4" z="166.6"></position>
+			<position x="1837.0" y="3364.4" z="166.7"></position>
+			<position x="1850.0" y="3379.5" z="166.8"></position>
+			<position x="1862.9" y="3394.6" z="166.9"></position>
+			<position x="1875.7" y="3409.9" z="167.1"></position>
+			<position x="1888.4" y="3425.2" z="167.2"></position>
+			<position x="1901.0" y="3440.7" z="167.4"></position>
+			<position x="1913.5" y="3456.2" z="167.5"></position>
+			<position x="1925.8" y="3471.8" z="167.7"></position>
+			<position x="1938.0" y="3487.5" z="167.9"></position>
+		</waypoints>
+		<scenarios>
+			<scenario name="BasicRoadwork_26" type="BasicRoadwork">
+				<trigger_point x="1837.0" y="3364.4" z="166.7" yaw="49.0"></trigger_point>
+				<distance value="30"></distance>
+				<speed value="40"></speed>
+				<direction value="right"></direction>
+				<region value="nordic"></region>
+				<workzone_length value="23.9"></workzone_length>
+				<prop_type value="static.prop.block.road_block_004_road_block_004"></prop_type>
+				<trape_length value="11.9"></trape_length>
+				<gap value="3"></gap>
+			</scenario>
+		</scenarios>
+	</route>
+	<route id="27" town="Town13">
+		<weathers>
+			<weather route_percentage="0" cloudiness="100.0" precipitation="50.0" precipitation_deposits="100.0" wetness="80.0" wind_intensity="80.0" sun_azimuth_angle="-1.0" sun_altitude_angle="45.0" fog_density="10.0"></weather>
+			<weather route_percentage="100" cloudiness="100.0" precipitation="50.0" precipitation_deposits="100.0" wetness="80.0" wind_intensity="80.0" sun_azimuth_angle="-1.0" sun_altitude_angle="45.0" fog_density="10.0"></weather>
+		</weathers>
+		<waypoints>
+			<position x="2404.8" y="5751.3" z="167.9"></position>
+			<position x="2405.4" y="5731.3" z="168.0"></position>
+			<position x="2406.0" y="5711.4" z="168.1"></position>
+			<position x="2406.7" y="5691.4" z="168.2"></position>
+			<position x="2407.3" y="5671.4" z="168.3"></position>
+			<position x="2407.9" y="5651.4" z="168.4"></position>
+			<position x="2408.6" y="5631.4" z="168.5"></position>
+			<position x="2409.2" y="5611.4" z="168.6"></position>
+			<position x="2409.9" y="5591.4" z="168.7"></position>
+			<position x="2410.5" y="5571.4" z="168.8"></position>
+		</waypoints>
+		<scenarios>
+			<scenario name="BasicRoadwork_27" type="BasicRoadwork">
+				<trigger_point x="2405.4" y="5731.3" z="168.0" yaw="271.8"></trigger_point>
+				<distance value="30"></distance>
+				<speed value="50"></speed>
+				<direction value="right"></direction>
+				<region value="dach"></region>
+				<workzone_length value="23.9"></workzone_length>
+				<prop_type value="static.prop.cone.warningreflector_yellow"></prop_type>
+				<trape_length value="11.9"></trape_length>
+				<gap value="3"></gap>
+			</scenario>
+		</scenarios>
+	</route>
+	<route id="28" town="Town13">
+		<weathers>
+			<weather route_percentage="0" cloudiness="20.0" precipitation="30.0" precipitation_deposits="50.0" wetness="0.0" wind_intensity="30.0" sun_azimuth_angle="-1.0" sun_altitude_angle="45.0" fog_density="3.0"></weather>
+			<weather route_percentage="100" cloudiness="20.0" precipitation="30.0" precipitation_deposits="50.0" wetness="0.0" wind_intensity="30.0" sun_azimuth_angle="-1.0" sun_altitude_angle="45.0" fog_density="3.0"></weather>
+		</weathers>
+		<waypoints>
+			<position x="-1189.6" y="-1916.6" z="159.7"></position>
+			<position x="-1172.7" y="-1905.8" z="159.9"></position>
+			<position x="-1155.8" y="-1895.1" z="160.1"></position>
+			<position x="-1139.0" y="-1884.3" z="160.3"></position>
+			<position x="-1122.1" y="-1873.6" z="160.5"></position>
+			<position x="-1105.2" y="-1862.8" z="160.7"></position>
+			<position x="-1088.4" y="-1852.1" z="160.9"></position>
+			<position x="-1071.5" y="-1841.3" z="161.0"></position>
+			<position x="-1054.6" y="-1830.6" z="161.2"></position>
+			<position x="-1037.8" y="-1819.8" z="161.4"></position>
+		</waypoints>
+		<scenarios>
+			<scenario name="FollowLeadingVehicle_BasicRoadwork_28" type="FollowLeadingVehicle_BasicRoadwork">
+				<trigger_point x="-1172.7" y="-1905.8" z="159.9" yaw="32.5"></trigger_point>
+				<distance value="30"></distance>
+				<speed value="60"></speed>
+				<direction value="left"></direction>
+				<region value="us"></region>
+				<workzone_length value="23.9"></workzone_length>
+				<prop_type value="static.prop.barrier.small.wood_road_block_small_005_wood_road_block_small_005"></prop_type>
+				<trape_length value="11.9"></trape_length>
+				<gap value="3"></gap>
+			</scenario>
+		</scenarios>
+	</route>
+	<route id="29" town="Town13">
+		<weathers>
+			<weather route_percentage="0" cloudiness="60.0" precipitation="60.0" precipitation_deposits="60.0" wetness="0.0" wind_intensity="60.0" sun_azimuth_angle="-1.0" sun_altitude_angle="45.0" fog_density="3.0"></weather>
+			<weather route_percentage="100" cloudiness="60.0" precipitation="60.0" precipitation_deposits="60.0" wetness="0.0" wind_intensity="60.0" sun_azimuth_angle="-1.0" sun_altitude_angle="45.0" fog_density="3.0"></weather>
+		</weathers>
+		<waypoints>
+			<position x="-884.5" y="-1734.6" z="162.7"></position>
+			<position x="-901.4" y="-1745.4" z="162.6"></position>
+			<position x="-918.3" y="-1756.1" z="162.4"></position>
+			<position x="-935.1" y="-1766.9" z="162.3"></position>
+			<position x="-952.0" y="-1777.6" z="162.2"></position>
+			<position x="-968.9" y="-1788.4" z="162.0"></position>
+			<position x="-985.7" y="-1799.1" z="161.9"></position>
+			<position x="-1002.6" y="-1809.9" z="161.7"></position>
+			<position x="-1019.5" y="-1820.6" z="161.5"></position>
+			<position x="-1036.3" y="-1831.4" z="161.4"></position>
+		</waypoints>
+		<scenarios>
+			<scenario name="FollowLeadingVehicle_BasicRoadwork_29" type="FollowLeadingVehicle_BasicRoadwork">
+				<trigger_point x="-901.4" y="-1745.4" z="162.6" yaw="212.5"></trigger_point>
+				<distance value="30"></distance>
+				<speed value="60"></speed>
+				<direction value="left"></direction>
+				<region value="china"></region>
+				<workzone_length value="23.9"></workzone_length>
+				<prop_type value="static.prop.block.chipped_road_block_001_chipped_road_block_001"></prop_type>
+				<trape_length value="11.9"></trape_length>
+				<gap value="3"></gap>
+			</scenario>
+		</scenarios>
+	</route>
+	<route id="30" town="Town13">
+		<weathers>
+			<weather route_percentage="0" cloudiness="100.0" precipitation="60.0" precipitation_deposits="60.0" wetness="0.0" wind_intensity="60.0" sun_azimuth_angle="-1.0" sun_altitude_angle="45.0" fog_density="50.0"></weather>
+			<weather route_percentage="100" cloudiness="100.0" precipitation="60.0" precipitation_deposits="60.0" wetness="0.0" wind_intensity="60.0" sun_azimuth_angle="-1.0" sun_altitude_angle="45.0" fog_density="50.0"></weather>
+		</weathers>
+		<waypoints>
+			<position x="2412.1" y="4716.5" z="179.5"></position>
+			<position x="2412.1" y="4736.4" z="179.2"></position>
+			<position x="2411.8" y="4756.2" z="178.9"></position>
+			<position x="2411.3" y="4776.1" z="178.6"></position>
+			<position x="2410.7" y="4796.0" z="178.3"></position>
+			<position x="2410.1" y="4816.0" z="177.9"></position>
+			<position x="2409.4" y="4836.0" z="177.6"></position>
+			<position x="2408.8" y="4856.0" z="177.2"></position>
+			<position x="2408.2" y="4876.0" z="176.9"></position>
+			<position x="2407.5" y="4896.0" z="176.6"></position>
+		</waypoints>
+		<scenarios>
+			<scenario name="FollowLeadingVehicle_BasicRoadwork_30" type="FollowLeadingVehicle_BasicRoadwork">
+				<trigger_point x="2412.1" y="4736.4" z="179.2" yaw="90.4"></trigger_point>
+				<distance value="30"></distance>
+				<speed value="40"></speed>
+				<direction value="right"></direction>
+				<region value="china"></region>
+				<workzone_length value="23.9"></workzone_length>
+				<prop_type value="static.prop.barrier.small.wood_road_block_xsmall_001_wood_road_block_xsmall_001"></prop_type>
+				<trape_length value="11.9"></trape_length>
+				<gap value="3"></gap>
+			</scenario>
+		</scenarios>
+	</route>
+	<route id="31" town="Town13">
+		<weathers>
+			<weather route_percentage="0" cloudiness="5.0" precipitation="0.0" precipitation_deposits="0.0" wetness="0.0" wind_intensity="10.0" sun_azimuth_angle="-1.0" sun_altitude_angle="-90.0" fog_density="60.0"></weather>
+			<weather route_percentage="100" cloudiness="5.0" precipitation="0.0" precipitation_deposits="0.0" wetness="0.0" wind_intensity="10.0" sun_azimuth_angle="-1.0" sun_altitude_angle="-90.0" fog_density="60.0"></weather>
+		</weathers>
+		<waypoints>
+			<position x="1770.3" y="3290.5" z="166.3"></position>
+			<position x="1783.9" y="3305.1" z="166.3"></position>
+			<position x="1797.3" y="3319.7" z="166.4"></position>
+			<position x="1810.7" y="3334.5" z="166.5"></position>
+			<position x="1823.9" y="3349.4" z="166.6"></position>
+			<position x="1837.0" y="3364.4" z="166.7"></position>
+			<position x="1850.0" y="3379.5" z="166.8"></position>
+			<position x="1862.9" y="3394.6" z="166.9"></position>
+			<position x="1875.7" y="3409.9" z="167.1"></position>
+			<position x="1888.4" y="3425.2" z="167.2"></position>
+		</waypoints>
+		<scenarios>
+			<scenario name="FollowLeadingVehicle_BasicRoadwork_31" type="FollowLeadingVehicle_BasicRoadwork">
+				<trigger_point x="1783.9" y="3305.1" z="166.3" yaw="47.3"></trigger_point>
+				<distance value="30"></distance>
+				<speed value="40"></speed>
+				<direction value="right"></direction>
+				<region value="eu"></region>
+				<workzone_length value="23.9"></workzone_length>
+				<prop_type value="static.prop.cone.traffic_cone_traffic_cone"></prop_type>
+				<trape_length value="11.9"></trape_length>
+				<gap value="3"></gap>
+			</scenario>
+		</scenarios>
+	</route>
+	<route id="32" town="Town13">
+		<weathers>
+			<weather route_percentage="0" cloudiness="80.0" precipitation="0.0" precipitation_deposits="50.0" wetness="20.0" wind_intensity="10.0" sun_azimuth_angle="-1.0" sun_altitude_angle="45.0" fog_density="3.0"></weather>
+			<weather route_percentage="100" cloudiness="80.0" precipitation="0.0" precipitation_deposits="50.0" wetness="20.0" wind_intensity="10.0" sun_azimuth_angle="-1.0" sun_altitude_angle="45.0" fog_density="3.0"></weather>
+		</weathers>
+		<waypoints>
+			<position x="856.7" y="-470.1" z="148.9"></position>
+			<position x="868.7" y="-454.2" z="148.9"></position>
+			<position x="880.5" y="-438.1" z="148.9"></position>
+			<position x="892.2" y="-422.0" z="148.8"></position>
+			<position x="903.7" y="-405.7" z="148.8"></position>
+			<position x="915.1" y="-389.3" z="148.7"></position>
+			<position x="926.3" y="-372.8" z="148.7"></position>
+			<position x="937.3" y="-356.1" z="148.7"></position>
+			<position x="948.1" y="-339.4" z="148.6"></position>
+			<position x="958.8" y="-322.6" z="148.6"></position>
+		</waypoints>
+		<scenarios>
+			<scenario name="FollowLeadingVehicle_BoundaryWorkzone_32" type="FollowLeadingVehicle_BoundaryWorkzone">
+				<trigger_point x="868.7" y="-454.2" z="148.9" yaw="53.3"></trigger_point>
+				<distance value="30"></distance>
+				<speed value="50"></speed>
+				<direction value="left"></direction>
+				<region value="nordic"></region>
+				<workzone_length value="23.9"></workzone_length>
+				<prop_type value="static.prop.cone.traffic_cone_traffic_cone"></prop_type>
+				<trape_length value="11.9"></trape_length>
+				<gap value="3"></gap>
+			</scenario>
+		</scenarios>
+	</route>
+	<route id="33" town="Town13">
+		<weathers>
+			<weather route_percentage="0" cloudiness="50.0" precipitation="0.0" precipitation_deposits="0.0" wetness="0.0" wind_intensity="0.0" sun_azimuth_angle="0.0" sun_altitude_angle="70.0" fog_density="0.0"></weather>
+			<weather route_percentage="100" cloudiness="50.0" precipitation="0.0" precipitation_deposits="0.0" wetness="0.0" wind_intensity="0.0" sun_azimuth_angle="0.0" sun_altitude_angle="70.0" fog_density="0.0"></weather>
+		</weathers>
+		<waypoints>
+			<position x="983.5" y="-302.5" z="148.5"></position>
+			<position x="973.0" y="-319.6" z="148.6"></position>
+			<position x="962.4" y="-336.6" z="148.6"></position>
+			<position x="951.5" y="-353.5" z="148.6"></position>
+			<position x="940.5" y="-370.3" z="148.7"></position>
+			<position x="929.4" y="-386.9" z="148.7"></position>
+			<position x="918.1" y="-403.5" z="148.7"></position>
+			<position x="906.6" y="-419.9" z="148.8"></position>
+			<position x="894.9" y="-436.2" z="148.8"></position>
+			<position x="883.1" y="-452.4" z="148.9"></position>
+		</waypoints>
+		<scenarios>
+			<scenario name="FollowLeadingVehicle_BoundaryWorkzone_33" type="FollowLeadingVehicle_BoundaryWorkzone">
+				<trigger_point x="973.0" y="-319.6" z="148.6" yaw="238.2"></trigger_point>
+				<distance value="30"></distance>
+				<speed value="50"></speed>
+				<direction value="left"></direction>
+				<region value="china"></region>
+				<workzone_length value="23.9"></workzone_length>
+				<prop_type value="static.prop.block.small_road_block_small_road_block"></prop_type>
+				<trape_length value="11.9"></trape_length>
+				<gap value="3"></gap>
+			</scenario>
+		</scenarios>
+	</route>
+	<route id="34" town="Town13">
+		<weathers>
+			<weather route_percentage="0" cloudiness="100.0" precipitation="100.0" precipitation_deposits="90.0" wetness="100.0" wind_intensity="100.0" sun_azimuth_angle="-1.0" sun_altitude_angle="-90.0" fog_density="3.0"></weather>
+			<weather route_percentage="100" cloudiness="100.0" precipitation="100.0" precipitation_deposits="90.0" wetness="100.0" wind_intensity="100.0" sun_azimuth_angle="-1.0" sun_altitude_angle="-90.0" fog_density="3.0"></weather>
+		</weathers>
+		<waypoints>
+			<position x="1284.9" y="1284.3" z="148.8"></position>
+			<position x="1284.6" y="1264.2" z="148.8"></position>
+			<position x="1284.3" y="1244.2" z="148.8"></position>
+			<position x="1283.8" y="1224.1" z="148.8"></position>
+			<position x="1283.3" y="1204.1" z="148.8"></position>
+			<position x="1282.7" y="1184.0" z="148.7"></position>
+			<position x="1282.0" y="1164.0" z="148.7"></position>
+			<position x="1281.2" y="1144.0" z="148.7"></position>
+			<position x="1280.4" y="1123.9" z="148.7"></position>
+			<position x="1279.4" y="1103.9" z="148.7"></position>
+		</waypoints>
+		<scenarios>
+			<scenario name="FollowLeadingVehicle_BoundaryWorkzone_34" type="FollowLeadingVehicle_BoundaryWorkzone">
+				<trigger_point x="1284.6" y="1264.2" z="148.8" yaw="269.1"></trigger_point>
+				<distance value="30"></distance>
+				<speed value="50"></speed>
+				<direction value="right"></direction>
+				<region value="us"></region>
+				<workzone_length value="23.9"></workzone_length>
+				<prop_type value="static.prop.cone.warningreflector"></prop_type>
+				<trape_length value="11.9"></trape_length>
+				<gap value="3"></gap>
+			</scenario>
+		</scenarios>
+	</route>
+	<route id="35" town="Town13">
+		<weathers>
+			<weather route_percentage="0" cloudiness="50.0" precipitation="0.0" precipitation_deposits="0.0" wetness="0.0" wind_intensity="0.0" sun_azimuth_angle="0.0" sun_altitude_angle="70.0" fog_density="0.0"></weather>
+			<weather route_percentage="100" cloudiness="50.0" precipitation="0.0" precipitation_deposits="0.0" wetness="0.0" wind_intensity="0.0" sun_azimuth_angle="0.0" sun_altitude_angle="70.0" fog_density="0.0"></weather>
+		</weathers>
+		<waypoints>
+			<position x="-438.2" y="-1429.4" z="160.8"></position>
+			<position x="-421.4" y="-1418.6" z="160.6"></position>
+			<position x="-404.5" y="-1407.9" z="160.4"></position>
+			<position x="-387.6" y="-1397.1" z="160.1"></position>
+			<position x="-370.8" y="-1386.4" z="159.9"></position>
+			<position x="-353.9" y="-1375.6" z="159.7"></position>
+			<position x="-337.0" y="-1364.9" z="159.7"></position>
+			<position x="-320.2" y="-1354.2" z="159.6"></position>
+			<position x="-303.3" y="-1343.4" z="159.6"></position>
+			<position x="-286.4" y="-1332.7" z="159.5"></position>
+		</waypoints>
+		<scenarios>
+			<scenario name="FollowLeadingVehicle_BoundaryWorkzone_35" type="FollowLeadingVehicle_BoundaryWorkzone">
+				<trigger_point x="-421.4" y="-1418.6" z="160.6" yaw="32.5"></trigger_point>
+				<distance value="30"></distance>
+				<speed value="60"></speed>
+				<direction value="right"></direction>
+				<region value="china"></region>
+				<workzone_length value="23.9"></workzone_length>
+				<prop_type value="static.prop.barrier.small.wood_road_block_small_006_wood_road_block_small_006"></prop_type>
+				<trape_length value="11.9"></trape_length>
+				<gap value="3"></gap>
+			</scenario>
+		</scenarios>
+	</route>
+	<route id="36" town="Town13">
+		<weathers>
+			<weather route_percentage="0" cloudiness="5.0" precipitation="0.0" precipitation_deposits="0.0" wetness="0.0" wind_intensity="10.0" sun_azimuth_angle="-1.0" sun_altitude_angle="90.0" fog_density="2.0"></weather>
+			<weather route_percentage="100" cloudiness="5.0" precipitation="0.0" precipitation_deposits="0.0" wetness="0.0" wind_intensity="10.0" sun_azimuth_angle="-1.0" sun_altitude_angle="90.0" fog_density="2.0"></weather>
+		</weathers>
+		<waypoints>
+			<position x="906.6" y="-401.6" z="148.8"></position>
+			<position x="917.9" y="-385.2" z="148.7"></position>
+			<position x="929.0" y="-368.6" z="148.7"></position>
+			<position x="940.0" y="-352.0" z="148.6"></position>
+			<position x="950.8" y="-335.2" z="148.6"></position>
+			<position x="961.5" y="-318.3" z="148.6"></position>
+			<position x="971.9" y="-301.3" z="148.5"></position>
+			<position x="982.2" y="-284.3" z="148.5"></position>
+			<position x="992.3" y="-267.1" z="148.5"></position>
+			<position x="1002.3" y="-249.8" z="148.5"></position>
+		</waypoints>
+		<scenarios>
+			<scenario name="FollowLeadingVehicle_Bidirectional4LaneWorkzone_36" type="FollowLeadingVehicle_Bidirectional4LaneWorkzone">
+				<trigger_point x="917.9" y="-385.2" z="148.7" yaw="55.7"></trigger_point>
+				<distance value="30"></distance>
+				<speed value="50"></speed>
+				<direction value="left"></direction>
+				<region value="us"></region>
+				<workzone_length value="23.9"></workzone_length>
+				<prop_type value="static.prop.barrier.small.barrier_001_barrier"></prop_type>
+				<trape_length value="11.9"></trape_length>
+				<gap value="3"></gap>
+			</scenario>
+		</scenarios>
+	</route>
+	<route id="37" town="Town13">
+		<weathers>
+			<weather route_percentage="0" cloudiness="5.0" precipitation="0.0" precipitation_deposits="50.0" wetness="0.0" wind_intensity="10.0" sun_azimuth_angle="-1.0" sun_altitude_angle="15.0" fog_density="10.0"></weather>
+			<weather route_percentage="100" cloudiness="5.0" precipitation="0.0" precipitation_deposits="50.0" wetness="0.0" wind_intensity="10.0" sun_azimuth_angle="-1.0" sun_altitude_angle="15.0" fog_density="10.0"></weather>
+		</weathers>
+		<waypoints>
+			<position x="1490.8" y="2908.5" z="164.6"></position>
+			<position x="1500.8" y="2925.8" z="165.0"></position>
+			<position x="1511.0" y="2943.1" z="165.3"></position>
+			<position x="1521.4" y="2960.3" z="165.7"></position>
+			<position x="1531.9" y="2977.3" z="166.0"></position>
+			<position x="1542.7" y="2994.3" z="166.4"></position>
+			<position x="1553.6" y="3011.1" z="166.5"></position>
+			<position x="1564.8" y="3027.8" z="166.5"></position>
+			<position x="1576.1" y="3044.3" z="166.4"></position>
+			<position x="1587.6" y="3060.8" z="166.4"></position>
+		</waypoints>
+		<scenarios>
+			<scenario name="FollowLeadingVehicle_Bidirectional4LaneWorkzone_37" type="FollowLeadingVehicle_Bidirectional4LaneWorkzone">
+				<trigger_point x="1500.8" y="2925.8" z="165.0" yaw="59.8"></trigger_point>
+				<distance value="30"></distance>
+				<speed value="50"></speed>
+				<direction value="left"></direction>
+				<region value="china"></region>
+				<workzone_length value="23.9"></workzone_length>
+				<prop_type value="static.prop.cone.warningreflector_yellow_2"></prop_type>
+				<trape_length value="11.9"></trape_length>
+				<gap value="3"></gap>
+			</scenario>
+		</scenarios>
+	</route>
+	<route id="38" town="Town13">
+		<weathers>
+			<weather route_percentage="0" cloudiness="60.0" precipitation="30.0" precipitation_deposits="50.0" wetness="60.0" wind_intensity="30.0" sun_azimuth_angle="-1.0" sun_altitude_angle="-90.0" fog_density="3.0"></weather>
+			<weather route_percentage="100" cloudiness="60.0" precipitation="30.0" precipitation_deposits="50.0" wetness="60.0" wind_intensity="30.0" sun_azimuth_angle="-1.0" sun_altitude_angle="-90.0" fog_density="3.0"></weather>
+		</weathers>
+		<waypoints>
+			<position x="2408.6" y="4861.0" z="177.2"></position>
+			<position x="2408.0" y="4881.0" z="176.8"></position>
+			<position x="2407.4" y="4901.0" z="176.5"></position>
+			<position x="2406.7" y="4921.0" z="176.2"></position>
+			<position x="2406.1" y="4941.0" z="175.8"></position>
+			<position x="2405.5" y="4961.0" z="175.5"></position>
+			<position x="2404.8" y="4980.9" z="175.2"></position>
+			<position x="2404.2" y="5000.9" z="174.9"></position>
+			<position x="2403.5" y="5020.9" z="174.6"></position>
+			<position x="2402.9" y="5040.9" z="174.3"></position>
+		</waypoints>
+		<scenarios>
+			<scenario name="FollowLeadingVehicle_Bidirectional4LaneWorkzone_38" type="FollowLeadingVehicle_Bidirectional4LaneWorkzone">
+				<trigger_point x="2408.0" y="4881.0" z="176.8" yaw="91.8"></trigger_point>
+				<distance value="30"></distance>
+				<speed value="40"></speed>
+				<direction value="right"></direction>
+				<region value="dach"></region>
+				<workzone_length value="23.9"></workzone_length>
+				<prop_type value="static.prop.barrier.barrierfencemerge"></prop_type>
+				<trape_length value="11.9"></trape_length>
+				<gap value="3"></gap>
+			</scenario>
+		</scenarios>
+	</route>
+	<route id="39" town="Town13">
+		<weathers>
+			<weather route_percentage="0" cloudiness="40.0" precipitation="0.0" precipitation_deposits="50.0" wetness="0.0" wind_intensity="10.0" sun_azimuth_angle="-1.0" sun_altitude_angle="-90.0" fog_density="2.0"></weather>
+			<weather route_percentage="100" cloudiness="40.0" precipitation="0.0" precipitation_deposits="50.0" wetness="0.0" wind_intensity="10.0" sun_azimuth_angle="-1.0" sun_altitude_angle="-90.0" fog_density="2.0"></weather>
+		</weathers>
+		<waypoints>
+			<position x="2399.2" y="5155.9" z="172.6"></position>
+			<position x="2398.6" y="5175.8" z="172.4"></position>
+			<position x="2398.0" y="5195.8" z="172.1"></position>
+			<position x="2397.3" y="5215.8" z="171.9"></position>
+			<position x="2396.7" y="5235.8" z="171.6"></position>
+			<position x="2396.1" y="5255.8" z="171.4"></position>
+			<position x="2395.4" y="5275.8" z="171.2"></position>
+			<position x="2394.8" y="5295.8" z="171.0"></position>
+			<position x="2394.1" y="5315.8" z="170.8"></position>
+			<position x="2393.5" y="5335.8" z="170.6"></position>
+		</waypoints>
+		<scenarios>
+			<scenario name="FollowLeadingVehicle_Bidirectional4LaneWorkzone_39" type="FollowLeadingVehicle_Bidirectional4LaneWorkzone">
+				<trigger_point x="2398.6" y="5175.8" z="172.4" yaw="91.8"></trigger_point>
+				<distance value="30"></distance>
+				<speed value="50"></speed>
+				<direction value="right"></direction>
+				<region value="nordic"></region>
+				<workzone_length value="23.9"></workzone_length>
+				<prop_type value="static.prop.barrier.small.wood_road_block_xsmall_001_wood_road_block_xsmall_001"></prop_type>
+				<trape_length value="11.9"></trape_length>
+				<gap value="3"></gap>
+			</scenario>
+		</scenarios>
+	</route>
+	<route id="40" town="Town13">
+		<weathers>
+			<weather route_percentage="0" cloudiness="5.0" precipitation="0.0" precipitation_deposits="0.0" wetness="0.0" wind_intensity="10.0" sun_azimuth_angle="-1.0" sun_altitude_angle="45.0" fog_density="2.0"></weather>
+			<weather route_percentage="100" cloudiness="5.0" precipitation="0.0" precipitation_deposits="0.0" wetness="0.0" wind_intensity="10.0" sun_azimuth_angle="-1.0" sun_altitude_angle="45.0" fog_density="2.0"></weather>
+		</weathers>
+		<waypoints>
+			<position x="1634.6" y="3106.9" z="166.2"></position>
+			<position x="1622.6" y="3091.0" z="166.3"></position>
+			<position x="1610.7" y="3074.9" z="166.3"></position>
+			<position x="1599.1" y="3058.7" z="166.4"></position>
+			<position x="1587.6" y="3042.4" z="166.4"></position>
+			<position x="1576.3" y="3026.0" z="166.5"></position>
+			<position x="1565.2" y="3009.5" z="166.5"></position>
+			<position x="1554.2" y="2992.8" z="166.4"></position>
+			<position x="1543.5" y="2976.0" z="166.1"></position>
+			<position x="1532.9" y="2959.1" z="165.8"></position>
+		</waypoints>
+		<scenarios>
+			<scenario name="FollowLeadingVehicle_DoubleLaneClosure_40" type="FollowLeadingVehicle_DoubleLaneClosure">
+				<trigger_point x="1622.6" y="3091.0" z="166.3" yaw="233.2"></trigger_point>
+				<distance value="30"></distance>
+				<speed value="50"></speed>
+				<direction value="left"></direction>
+				<region value="eu"></region>
+				<workzone_length value="23.9"></workzone_length>
+				<prop_type value="static.prop.barrier.small.wood_road_block_small_006_wood_road_block_small_006"></prop_type>
+				<trape_length value="11.9"></trape_length>
+				<gap value="3"></gap>
+			</scenario>
+		</scenarios>
+	</route>
+	<route id="41" town="Town13">
+		<weathers>
+			<weather route_percentage="0" cloudiness="5.0" precipitation="0.0" precipitation_deposits="0.0" wetness="0.0" wind_intensity="10.0" sun_azimuth_angle="-1.0" sun_altitude_angle="90.0" fog_density="2.0"></weather>
+			<weather route_percentage="100" cloudiness="5.0" precipitation="0.0" precipitation_deposits="0.0" wetness="0.0" wind_intensity="10.0" sun_azimuth_angle="-1.0" sun_altitude_angle="90.0" fog_density="2.0"></weather>
+		</weathers>
+		<waypoints>
+			<position x="2403.2" y="5251.0" z="171.5"></position>
+			<position x="2402.6" y="5271.0" z="171.3"></position>
+			<position x="2401.9" y="5291.0" z="171.0"></position>
+			<position x="2401.3" y="5311.0" z="170.8"></position>
+			<position x="2400.7" y="5331.0" z="170.6"></position>
+			<position x="2400.0" y="5351.0" z="170.5"></position>
+			<position x="2399.4" y="5371.0" z="170.3"></position>
+			<position x="2398.7" y="5391.0" z="170.1"></position>
+			<position x="2398.1" y="5410.9" z="169.9"></position>
+			<position x="2397.5" y="5430.9" z="169.8"></position>
+		</waypoints>
+		<scenarios>
+			<scenario name="FollowLeadingVehicle_DoubleLaneClosure_41" type="FollowLeadingVehicle_DoubleLaneClosure">
+				<trigger_point x="2402.6" y="5271.0" z="171.3" yaw="91.8"></trigger_point>
+				<distance value="30"></distance>
+				<speed value="50"></speed>
+				<direction value="left"></direction>
+				<region value="us"></region>
+				<workzone_length value="23.9"></workzone_length>
+				<prop_type value="static.prop.block.chipped_road_block_002_chipped_road_block_002"></prop_type>
+				<trape_length value="11.9"></trape_length>
+				<gap value="3"></gap>
+			</scenario>
+		</scenarios>
+	</route>
+	<route id="42" town="Town13">
+		<weathers>
+			<weather route_percentage="0" cloudiness="70.0" precipitation="60.0" precipitation_deposits="60.0" wetness="0.0" wind_intensity="60.0" sun_azimuth_angle="-1.0" sun_altitude_angle="45.0" fog_density="50.0"></weather>
+			<weather route_percentage="100" cloudiness="70.0" precipitation="60.0" precipitation_deposits="60.0" wetness="0.0" wind_intensity="60.0" sun_azimuth_angle="-1.0" sun_altitude_angle="45.0" fog_density="50.0"></weather>
+		</weathers>
+		<waypoints>
+			<position x="2339.9" y="4232.0" z="180.3"></position>
+			<position x="2345.5" y="4251.1" z="180.6"></position>
+			<position x="2350.8" y="4270.2" z="180.8"></position>
+			<position x="2356.0" y="4289.4" z="180.9"></position>
+			<position x="2360.9" y="4308.6" z="181.1"></position>
+			<position x="2365.6" y="4327.9" z="181.3"></position>
+			<position x="2370.1" y="4347.3" z="181.4"></position>
+			<position x="2374.3" y="4366.7" z="181.5"></position>
+			<position x="2378.3" y="4386.1" z="181.6"></position>
+			<position x="2382.1" y="4405.6" z="181.6"></position>
+		</waypoints>
+		<scenarios>
+			<scenario name="FollowLeadingVehicle_DoubleLaneClosure_42" type="FollowLeadingVehicle_DoubleLaneClosure">
+				<trigger_point x="2345.5" y="4251.1" z="180.6" yaw="74.0"></trigger_point>
+				<distance value="30"></distance>
+				<speed value="50"></speed>
+				<direction value="right"></direction>
+				<region value="eu"></region>
+				<workzone_length value="23.9"></workzone_length>
+				<prop_type value="static.prop.cone.traffic_cone_004_traffic_cone_004"></prop_type>
+				<trape_length value="11.9"></trape_length>
+				<gap value="3"></gap>
+			</scenario>
+		</scenarios>
+	</route>
+	<route id="43" town="Town13">
+		<weathers>
+			<weather route_percentage="0" cloudiness="5.0" precipitation="0.0" precipitation_deposits="0.0" wetness="0.0" wind_intensity="10.0" sun_azimuth_angle="-1.0" sun_altitude_angle="45.0" fog_density="50.0"></weather>
+			<weather route_percentage="100" cloudiness="5.0" precipitation="0.0" precipitation_deposits="0.0" wetness="0.0" wind_intensity="10.0" sun_azimuth_angle="-1.0" sun_altitude_angle="45.0" fog_density="50.0"></weather>
+		</weathers>
+		<waypoints>
+			<position x="2375.5" y="5900.5" z="167.1"></position>
+			<position x="2374.9" y="5920.5" z="167.1"></position>
+			<position x="2374.2" y="5940.5" z="167.0"></position>
+			<position x="2373.6" y="5960.4" z="166.9"></position>
+			<position x="2372.9" y="5980.4" z="166.8"></position>
+			<position x="2372.3" y="6000.4" z="166.7"></position>
+			<position x="2371.7" y="6020.4" z="166.6"></position>
+			<position x="2371.0" y="6040.4" z="166.5"></position>
+			<position x="2370.4" y="6060.4" z="166.4"></position>
+			<position x="2369.8" y="6080.4" z="166.3"></position>
+		</waypoints>
+		<scenarios>
+			<scenario name="FollowLeadingVehicle_DoubleLaneClosure_43" type="FollowLeadingVehicle_DoubleLaneClosure">
+				<trigger_point x="2374.9" y="5920.5" z="167.1" yaw="91.8"></trigger_point>
+				<distance value="30"></distance>
+				<speed value="60"></speed>
+				<direction value="right"></direction>
+				<region value="eu"></region>
+				<workzone_length value="23.9"></workzone_length>
+				<prop_type value="static.prop.cone.warningreflectolight_2"></prop_type>
+				<trape_length value="11.9"></trape_length>
+				<gap value="3"></gap>
+			</scenario>
+		</scenarios>
+	</route>
+	<route id="44" town="Town13">
+		<weathers>
+			<weather route_percentage="0" cloudiness="40.0" precipitation="0.0" precipitation_deposits="50.0" wetness="0.0" wind_intensity="10.0" sun_azimuth_angle="-1.0" sun_altitude_angle="15.0" fog_density="2.0"></weather>
+			<weather route_percentage="100" cloudiness="40.0" precipitation="0.0" precipitation_deposits="50.0" wetness="0.0" wind_intensity="10.0" sun_azimuth_angle="-1.0" sun_altitude_angle="15.0" fog_density="2.0"></weather>
+		</weathers>
+		<waypoints>
+			<position x="1033.3" y="-192.9" z="148.4"></position>
+			<position x="1042.5" y="-175.2" z="148.4"></position>
+			<position x="1051.5" y="-157.4" z="148.4"></position>
+			<position x="1060.3" y="-139.5" z="148.4"></position>
+			<position x="1069.0" y="-121.5" z="148.4"></position>
+			<position x="1077.4" y="-103.4" z="148.4"></position>
+			<position x="1085.7" y="-85.3" z="148.4"></position>
+			<position x="1093.8" y="-67.0" z="148.4"></position>
+			<position x="1101.6" y="-48.7" z="148.4"></position>
+			<position x="1109.4" y="-30.3" z="148.4"></position>
+		</waypoints>
+		<scenarios>
+			<scenario name="VehicleCutIn_ThreeLaneShift_44" type="VehicleCutIn_ThreeLaneShift">
+				<trigger_point x="1042.5" y="-175.2" z="148.4" yaw="62.9"></trigger_point>
+				<distance value="30"></distance>
+				<speed value="50"></speed>
+				<direction value="left"></direction>
+				<region value="china"></region>
+				<workzone_length value="23.9"></workzone_length>
+				<prop_type value="static.prop.barrier.small.wood_road_block_small_002_wood_road_block_small_002"></prop_type>
+				<trape_length value="11.9"></trape_length>
+				<gap value="3"></gap>
+			</scenario>
+		</scenarios>
+	</route>
+	<route id="45" town="Town13">
+		<weathers>
+			<weather route_percentage="0" cloudiness="5.0" precipitation="0.0" precipitation_deposits="0.0" wetness="0.0" wind_intensity="10.0" sun_azimuth_angle="-1.0" sun_altitude_angle="45.0" fog_density="2.0"></weather>
+			<weather route_percentage="100" cloudiness="5.0" precipitation="0.0" precipitation_deposits="0.0" wetness="0.0" wind_intensity="10.0" sun_azimuth_angle="-1.0" sun_altitude_angle="45.0" fog_density="2.0"></weather>
+		</weathers>
+		<waypoints>
+			<position x="1258.2" y="2091.5" z="149.8"></position>
+			<position x="1259.1" y="2111.6" z="150.1"></position>
+			<position x="1260.2" y="2131.6" z="150.5"></position>
+			<position x="1261.6" y="2151.6" z="150.8"></position>
+			<position x="1263.1" y="2171.6" z="151.2"></position>
+			<position x="1264.9" y="2191.6" z="151.5"></position>
+			<position x="1266.9" y="2211.5" z="151.9"></position>
+			<position x="1269.1" y="2231.5" z="152.2"></position>
+			<position x="1271.6" y="2251.4" z="152.6"></position>
+			<position x="1274.3" y="2271.3" z="152.9"></position>
+		</waypoints>
+		<scenarios>
+			<scenario name="VehicleCutIn_ThreeLaneShift_45" type="VehicleCutIn_ThreeLaneShift">
+				<trigger_point x="1259.1" y="2111.6" z="150.1" yaw="87.1"></trigger_point>
+				<distance value="30"></distance>
+				<speed value="50"></speed>
+				<direction value="left"></direction>
+				<region value="australia"></region>
+				<workzone_length value="23.9"></workzone_length>
+				<prop_type value="static.prop.barrier.small.wood_road_block_xsmall_wood_road_block_xsmall"></prop_type>
+				<trape_length value="11.9"></trape_length>
+				<gap value="3"></gap>
+			</scenario>
+		</scenarios>
+	</route>
+	<route id="46" town="Town13">
+		<weathers>
+			<weather route_percentage="0" cloudiness="20.0" precipitation="30.0" precipitation_deposits="50.0" wetness="0.0" wind_intensity="30.0" sun_azimuth_angle="-1.0" sun_altitude_angle="45.0" fog_density="3.0"></weather>
+			<weather route_percentage="100" cloudiness="20.0" precipitation="30.0" precipitation_deposits="50.0" wetness="0.0" wind_intensity="30.0" sun_azimuth_angle="-1.0" sun_altitude_angle="45.0" fog_density="3.0"></weather>
+		</weathers>
+		<waypoints>
+			<position x="-472.0" y="-1450.9" z="161.2"></position>
+			<position x="-455.1" y="-1440.1" z="161.0"></position>
+			<position x="-438.2" y="-1429.4" z="160.8"></position>
+			<position x="-421.4" y="-1418.6" z="160.6"></position>
+			<position x="-404.5" y="-1407.9" z="160.4"></position>
+			<position x="-387.6" y="-1397.1" z="160.1"></position>
+			<position x="-370.8" y="-1386.4" z="159.9"></position>
+			<position x="-353.9" y="-1375.6" z="159.7"></position>
+			<position x="-337.0" y="-1364.9" z="159.7"></position>
+			<position x="-320.2" y="-1354.2" z="159.6"></position>
+		</waypoints>
+		<scenarios>
+			<scenario name="VehicleCutIn_ThreeLaneShift_46" type="VehicleCutIn_ThreeLaneShift">
+				<trigger_point x="-455.1" y="-1440.1" z="161.0" yaw="32.5"></trigger_point>
+				<distance value="30"></distance>
+				<speed value="60"></speed>
+				<direction value="right"></direction>
+				<region value="us"></region>
+				<workzone_length value="23.9"></workzone_length>
+				<prop_type value="static.prop.barrier.small.crush_barrier_001_crush_barrier_001"></prop_type>
+				<trape_length value="11.9"></trape_length>
+				<gap value="3"></gap>
+			</scenario>
+		</scenarios>
+	</route>
+	<route id="47" town="Town13">
+		<weathers>
+			<weather route_percentage="0" cloudiness="5.0" precipitation="0.0" precipitation_deposits="0.0" wetness="0.0" wind_intensity="10.0" sun_azimuth_angle="-1.0" sun_altitude_angle="90.0" fog_density="2.0"></weather>
+			<weather route_percentage="100" cloudiness="5.0" precipitation="0.0" precipitation_deposits="0.0" wetness="0.0" wind_intensity="10.0" sun_azimuth_angle="-1.0" sun_altitude_angle="90.0" fog_density="2.0"></weather>
+		</weathers>
+		<waypoints>
+			<position x="2049.2" y="3598.3" z="169.5"></position>
+			<position x="2037.7" y="3581.7" z="169.2"></position>
+			<position x="2026.2" y="3565.3" z="169.0"></position>
+			<position x="2014.5" y="3549.0" z="168.8"></position>
+			<position x="2002.7" y="3532.7" z="168.6"></position>
+			<position x="1990.8" y="3516.5" z="168.4"></position>
+			<position x="1978.8" y="3500.5" z="168.2"></position>
+			<position x="1966.6" y="3484.5" z="168.0"></position>
+			<position x="1954.4" y="3468.5" z="167.8"></position>
+			<position x="1942.0" y="3452.7" z="167.6"></position>
+		</waypoints>
+		<scenarios>
+			<scenario name="VehicleCutIn_ThreeLaneShift_47" type="VehicleCutIn_ThreeLaneShift">
+				<trigger_point x="2037.7" y="3581.7" z="169.2" yaw="235.1"></trigger_point>
+				<distance value="30"></distance>
+				<speed value="60"></speed>
+				<direction value="right"></direction>
+				<region value="nordic"></region>
+				<workzone_length value="23.9"></workzone_length>
+				<prop_type value="static.prop.barrier.barrierfencewithlight_yellowred"></prop_type>
+				<trape_length value="11.9"></trape_length>
+				<gap value="3"></gap>
+			</scenario>
+		</scenarios>
+	</route>
+	<route id="48" town="Town13">
+		<weathers>
+			<weather route_percentage="0" cloudiness="5.0" precipitation="0.0" precipitation_deposits="0.0" wetness="0.0" wind_intensity="10.0" sun_azimuth_angle="-1.0" sun_altitude_angle="15.0" fog_density="2.0"></weather>
+			<weather route_percentage="100" cloudiness="5.0" precipitation="0.0" precipitation_deposits="0.0" wetness="0.0" wind_intensity="10.0" sun_azimuth_angle="-1.0" sun_altitude_angle="15.0" fog_density="2.0"></weather>
+		</weathers>
+		<waypoints>
+			<position x="1581.8" y="3052.6" z="166.4"></position>
+			<position x="1593.4" y="3068.9" z="166.4"></position>
+			<position x="1605.2" y="3085.2" z="166.3"></position>
+			<position x="1617.2" y="3101.3" z="166.3"></position>
+			<position x="1629.3" y="3117.2" z="166.2"></position>
+			<position x="1641.6" y="3133.1" z="166.2"></position>
+			<position x="1654.1" y="3148.8" z="166.2"></position>
+			<position x="1666.8" y="3164.3" z="166.1"></position>
+			<position x="1679.6" y="3179.7" z="166.1"></position>
+			<position x="1692.6" y="3195.0" z="166.1"></position>
+		</waypoints>
+		<scenarios>
+			<scenario name="FollowingLeadingVehicle_ThreeLaneShift_48" type="FollowingLeadingVehicle_ThreeLaneShift">
+				<trigger_point x="1593.4" y="3068.9" z="166.4" yaw="54.4"></trigger_point>
+				<distance value="30"></distance>
+				<speed value="60"></speed>
+				<direction value="left"></direction>
+				<region value="china"></region>
+				<workzone_length value="23.9"></workzone_length>
+				<prop_type value="static.prop.barrier.small.wood_road_block_small_005_wood_road_block_small_005"></prop_type>
+				<trape_length value="11.9"></trape_length>
+				<gap value="3"></gap>
+			</scenario>
+		</scenarios>
+	</route>
+	<route id="49" town="Town13">
+		<weathers>
+			<weather route_percentage="0" cloudiness="5.0" precipitation="0.0" precipitation_deposits="0.0" wetness="0.0" wind_intensity="10.0" sun_azimuth_angle="-1.0" sun_altitude_angle="-90.0" fog_density="60.0"></weather>
+			<weather route_percentage="100" cloudiness="5.0" precipitation="0.0" precipitation_deposits="0.0" wetness="0.0" wind_intensity="10.0" sun_azimuth_angle="-1.0" sun_altitude_angle="-90.0" fog_density="60.0"></weather>
+		</weathers>
+		<waypoints>
+			<position x="1212.2" y="251.4" z="148.5"></position>
+			<position x="1207.4" y="231.9" z="148.5"></position>
+			<position x="1202.3" y="212.5" z="148.4"></position>
+			<position x="1197.1" y="193.1" z="148.4"></position>
+			<position x="1191.7" y="173.8" z="148.4"></position>
+			<position x="1186.0" y="154.6" z="148.4"></position>
+			<position x="1180.2" y="135.4" z="148.4"></position>
+			<position x="1174.2" y="116.3" z="148.4"></position>
+			<position x="1168.0" y="97.2" z="148.4"></position>
+			<position x="1161.6" y="78.2" z="148.4"></position>
+		</waypoints>
+		<scenarios>
+			<scenario name="FollowingLeadingVehicle_ThreeLaneShift_49" type="FollowingLeadingVehicle_ThreeLaneShift">
+				<trigger_point x="1207.4" y="231.9" z="148.5" yaw="255.7"></trigger_point>
+				<distance value="30"></distance>
+				<speed value="40"></speed>
+				<direction value="left"></direction>
+				<region value="eu"></region>
+				<workzone_length value="23.9"></workzone_length>
+				<prop_type value="static.prop.cone.warningreflectolight_blackred"></prop_type>
+				<trape_length value="11.9"></trape_length>
+				<gap value="3"></gap>
+			</scenario>
+		</scenarios>
+	</route>
+	<route id="50" town="Town13">
+		<weathers>
+			<weather route_percentage="0" cloudiness="5.0" precipitation="0.0" precipitation_deposits="0.0" wetness="0.0" wind_intensity="10.0" sun_azimuth_angle="-1.0" sun_altitude_angle="15.0" fog_density="2.0"></weather>
+			<weather route_percentage="100" cloudiness="5.0" precipitation="0.0" precipitation_deposits="0.0" wetness="0.0" wind_intensity="10.0" sun_azimuth_angle="-1.0" sun_altitude_angle="15.0" fog_density="2.0"></weather>
+		</weathers>
+		<waypoints>
+			<position x="1285.0" y="1294.3" z="148.8"></position>
+			<position x="1284.8" y="1274.2" z="148.8"></position>
+			<position x="1284.5" y="1254.2" z="148.8"></position>
+			<position x="1284.1" y="1234.2" z="148.8"></position>
+			<position x="1283.6" y="1214.1" z="148.8"></position>
+			<position x="1283.0" y="1194.1" z="148.7"></position>
+			<position x="1282.4" y="1174.0" z="148.7"></position>
+			<position x="1281.6" y="1154.0" z="148.7"></position>
+			<position x="1280.8" y="1134.0" z="148.7"></position>
+			<position x="1279.9" y="1113.9" z="148.7"></position>
+		</waypoints>
+		<scenarios>
+			<scenario name="FollowingLeadingVehicle_ThreeLaneShift_50" type="FollowingLeadingVehicle_ThreeLaneShift">
+				<trigger_point x="1284.8" y="1274.2" z="148.8" yaw="269.2"></trigger_point>
+				<distance value="30"></distance>
+				<speed value="40"></speed>
+				<direction value="right"></direction>
+				<region value="china"></region>
+				<workzone_length value="23.9"></workzone_length>
+				<prop_type value="static.prop.barrier.streetbarrier"></prop_type>
+				<trape_length value="11.9"></trape_length>
+				<gap value="3"></gap>
+			</scenario>
+		</scenarios>
+	</route>
+	<route id="51" town="Town13">
+		<weathers>
+			<weather route_percentage="0" cloudiness="60.0" precipitation="30.0" precipitation_deposits="50.0" wetness="60.0" wind_intensity="30.0" sun_azimuth_angle="-1.0" sun_altitude_angle="-90.0" fog_density="3.0"></weather>
+			<weather route_percentage="100" cloudiness="60.0" precipitation="30.0" precipitation_deposits="50.0" wetness="60.0" wind_intensity="30.0" sun_azimuth_angle="-1.0" sun_altitude_angle="-90.0" fog_density="3.0"></weather>
+		</weathers>
+		<waypoints>
+			<position x="2057.7" y="3610.7" z="169.7"></position>
+			<position x="2046.3" y="3594.1" z="169.4"></position>
+			<position x="2034.9" y="3577.6" z="169.2"></position>
+			<position x="2023.3" y="3561.2" z="169.0"></position>
+			<position x="2011.6" y="3544.9" z="168.7"></position>
+			<position x="1999.7" y="3528.7" z="168.5"></position>
+			<position x="1987.8" y="3512.5" z="168.3"></position>
+			<position x="1975.7" y="3496.5" z="168.1"></position>
+			<position x="1963.6" y="3480.5" z="168.0"></position>
+			<position x="1951.3" y="3464.6" z="167.8"></position>
+		</waypoints>
+		<scenarios>
+			<scenario name="FollowingLeadingVehicle_ThreeLaneShift_51" type="FollowingLeadingVehicle_ThreeLaneShift">
+				<trigger_point x="2046.3" y="3594.1" z="169.4" yaw="235.4"></trigger_point>
+				<distance value="30"></distance>
+				<speed value="40"></speed>
+				<direction value="right"></direction>
+				<region value="nordic"></region>
+				<workzone_length value="23.9"></workzone_length>
+				<prop_type value="static.prop.block.road_block_road_block"></prop_type>
+				<trape_length value="11.9"></trape_length>
+				<gap value="3"></gap>
+			</scenario>
+		</scenarios>
+	</route>
+	<route id="52" town="Town13">
+		<weathers>
+			<weather route_percentage="0" cloudiness="60.0" precipitation="30.0" precipitation_deposits="50.0" wetness="60.0" wind_intensity="30.0" sun_azimuth_angle="-1.0" sun_altitude_angle="-90.0" fog_density="3.0"></weather>
+			<weather route_percentage="100" cloudiness="60.0" precipitation="30.0" precipitation_deposits="50.0" wetness="60.0" wind_intensity="30.0" sun_azimuth_angle="-1.0" sun_altitude_angle="-90.0" fog_density="3.0"></weather>
+		</weathers>
+		<waypoints>
+			<position x="1800.1" y="3296.9" z="166.3"></position>
+			<position x="1786.5" y="3282.2" z="166.3"></position>
+			<position x="1772.8" y="3267.6" z="166.2"></position>
+			<position x="1759.2" y="3253.0" z="166.2"></position>
+			<position x="1745.5" y="3238.4" z="166.2"></position>
+			<position x="1732.0" y="3223.7" z="166.1"></position>
+			<position x="1718.7" y="3208.9" z="166.1"></position>
+			<position x="1705.5" y="3193.9" z="166.1"></position>
+			<position x="1692.5" y="3178.8" z="166.1"></position>
+			<position x="1679.7" y="3163.5" z="166.1"></position>
+		</waypoints>
+		<scenarios>
+			<scenario name="FollowLeadingVehicle_InteriorLaneClosure_52" type="FollowLeadingVehicle_InteriorLaneClosure">
+				<trigger_point x="1786.5" y="3282.2" z="166.3" yaw="227.0"></trigger_point>
+				<distance value="30"></distance>
+				<speed value="40"></speed>
+				<direction value="left"></direction>
+				<region value="nordic"></region>
+				<workzone_length value="23.9"></workzone_length>
+				<prop_type value="static.prop.block.small_road_block_005_small_road_block_005"></prop_type>
+				<trape_length value="11.9"></trape_length>
+				<gap value="3"></gap>
+			</scenario>
+		</scenarios>
+	</route>
+	<route id="53" town="Town13">
+		<weathers>
+			<weather route_percentage="0" cloudiness="40.0" precipitation="100.0" precipitation_deposits="90.0" wetness="0.0" wind_intensity="100.0" sun_azimuth_angle="-1.0" sun_altitude_angle="0.0" fog_density="7.0"></weather>
+			<weather route_percentage="100" cloudiness="40.0" precipitation="100.0" precipitation_deposits="90.0" wetness="0.0" wind_intensity="100.0" sun_azimuth_angle="-1.0" sun_altitude_angle="0.0" fog_density="7.0"></weather>
+		</weathers>
+		<waypoints>
+			<position x="1273.0" y="1686.5" z="148.6"></position>
+			<position x="1273.3" y="1666.5" z="148.6"></position>
+			<position x="1273.7" y="1646.5" z="148.7"></position>
+			<position x="1274.0" y="1626.5" z="148.7"></position>
+			<position x="1274.4" y="1606.5" z="148.7"></position>
+			<position x="1274.7" y="1586.5" z="148.7"></position>
+			<position x="1275.1" y="1566.5" z="148.7"></position>
+			<position x="1275.4" y="1546.5" z="148.7"></position>
+			<position x="1275.8" y="1526.5" z="148.7"></position>
+			<position x="1276.2" y="1506.5" z="148.7"></position>
+		</waypoints>
+		<scenarios>
+			<scenario name="FollowLeadingVehicle_InteriorLaneClosure_53" type="FollowLeadingVehicle_InteriorLaneClosure">
+				<trigger_point x="1273.3" y="1666.5" z="148.6" yaw="271.0"></trigger_point>
+				<distance value="30"></distance>
+				<speed value="40"></speed>
+				<direction value="left"></direction>
+				<region value="dach"></region>
+				<workzone_length value="23.9"></workzone_length>
+				<prop_type value="static.prop.block.small_road_block_005_small_road_block_005"></prop_type>
+				<trape_length value="11.9"></trape_length>
+				<gap value="3"></gap>
+			</scenario>
+		</scenarios>
+	</route>
+	<route id="54" town="Town13">
+		<weathers>
+			<weather route_percentage="0" cloudiness="50.0" precipitation="0.0" precipitation_deposits="0.0" wetness="0.0" wind_intensity="0.0" sun_azimuth_angle="0.0" sun_altitude_angle="70.0" fog_density="0.0"></weather>
+			<weather route_percentage="100" cloudiness="50.0" precipitation="0.0" precipitation_deposits="0.0" wetness="0.0" wind_intensity="0.0" sun_azimuth_angle="0.0" sun_altitude_angle="70.0" fog_density="0.0"></weather>
+		</weathers>
+		<waypoints>
+			<position x="2317.0" y="4161.2" z="179.4"></position>
+			<position x="2323.4" y="4180.0" z="179.7"></position>
+			<position x="2329.6" y="4198.8" z="179.9"></position>
+			<position x="2335.6" y="4217.8" z="180.2"></position>
+			<position x="2341.3" y="4236.8" z="180.4"></position>
+			<position x="2346.8" y="4255.9" z="180.6"></position>
+			<position x="2352.1" y="4275.0" z="180.8"></position>
+			<position x="2357.2" y="4294.2" z="181.0"></position>
+			<position x="2362.1" y="4313.4" z="181.1"></position>
+			<position x="2366.7" y="4332.8" z="181.3"></position>
+		</waypoints>
+		<scenarios>
+			<scenario name="FollowLeadingVehicle_InteriorLaneClosure_54" type="FollowLeadingVehicle_InteriorLaneClosure">
+				<trigger_point x="2323.4" y="4180.0" z="179.7" yaw="71.5"></trigger_point>
+				<distance value="30"></distance>
+				<speed value="50"></speed>
+				<direction value="right"></direction>
+				<region value="nordic"></region>
+				<workzone_length value="23.9"></workzone_length>
+				<prop_type value="static.prop.barrier.small.wood_road_block_small_006_wood_road_block_small_006"></prop_type>
+				<trape_length value="11.9"></trape_length>
+				<gap value="3"></gap>
+			</scenario>
+		</scenarios>
+	</route>
+	<route id="55" town="Town13">
+		<weathers>
+			<weather route_percentage="0" cloudiness="100.0" precipitation="100.0" precipitation_deposits="50.0" wetness="50.0" wind_intensity="100.0" sun_azimuth_angle="-1.0" sun_altitude_angle="45.0" fog_density="10.0"></weather>
+			<weather route_percentage="100" cloudiness="100.0" precipitation="100.0" precipitation_deposits="50.0" wetness="50.0" wind_intensity="100.0" sun_azimuth_angle="-1.0" sun_altitude_angle="45.0" fog_density="10.0"></weather>
+		</weathers>
+		<waypoints>
+			<position x="2402.4" y="5055.9" z="174.0"></position>
+			<position x="2401.8" y="5075.9" z="173.7"></position>
+			<position x="2401.2" y="5095.9" z="173.4"></position>
+			<position x="2400.5" y="5115.9" z="173.2"></position>
+			<position x="2399.9" y="5135.9" z="172.9"></position>
+			<position x="2399.2" y="5155.9" z="172.6"></position>
+			<position x="2398.6" y="5175.8" z="172.4"></position>
+			<position x="2398.0" y="5195.8" z="172.1"></position>
+			<position x="2397.3" y="5215.8" z="171.9"></position>
+			<position x="2396.7" y="5235.8" z="171.6"></position>
+		</waypoints>
+		<scenarios>
+			<scenario name="FollowLeadingVehicle_InteriorLaneClosure_55" type="FollowLeadingVehicle_InteriorLaneClosure">
+				<trigger_point x="2401.8" y="5075.9" z="173.7" yaw="91.8"></trigger_point>
+				<distance value="30"></distance>
+				<speed value="40"></speed>
+				<direction value="right"></direction>
+				<region value="nordic"></region>
+				<workzone_length value="23.9"></workzone_length>
+				<prop_type value="static.prop.barrier.small.wood_road_block_xsmall_wood_road_block_xsmall"></prop_type>
+				<trape_length value="11.9"></trape_length>
+				<gap value="3"></gap>
+			</scenario>
+		</scenarios>
+	</route>
+</routes>

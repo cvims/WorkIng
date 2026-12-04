@@ -1,0 +1,1603 @@
+<?xml version='1.0' encoding='utf-8'?>
+<routes>
+	<!-- original: id=2  xml=general_routes_town12.xml  scenario=ConstructionObstacle_1  status=Failed - Agent crashed -->
+	<route id="0" town="Town12">
+		<weathers weather_id="12">
+			<weather route_percentage="0" cloudiness="5.0" precipitation="0.0" precipitation_deposits="0.0" wetness="0.0" wind_intensity="10.0" sun_azimuth_angle="-1.0" sun_altitude_angle="45.0" fog_density="50.0" />
+			<weather route_percentage="100" cloudiness="5.0" precipitation="0.0" precipitation_deposits="0.0" wetness="0.0" wind_intensity="10.0" sun_azimuth_angle="-1.0" sun_altitude_angle="45.0" fog_density="50.0" />
+		</weathers>
+		<waypoints>
+			<position x="621.3" y="3078.8" z="361.8" />
+			<position x="411.3" y="3079.1" z="359.8" />
+		</waypoints>
+		<scenarios>
+			<scenario name="ConstructionObstacle_1" type="ConstructionObstacle">
+				<trigger_point x="601.3" y="3078.8" yaw="179.9" z="361.8" />
+				<distance value="120" />
+				<direction value="right" />
+				<speed value="40" />
+			</scenario>
+		</scenarios>
+	</route>
+	<!-- original: id=4  xml=general_routes_town12.xml  scenario=HighwayExit_1  status=Failed - TickRuntime -->
+	<route id="1" town="Town12">
+		<weathers weather_id="0">
+			<weather route_percentage="0" cloudiness="5.0" precipitation="0.0" precipitation_deposits="0.0" wetness="0.0" wind_intensity="10.0" sun_azimuth_angle="-1.0" sun_altitude_angle="90.0" fog_density="2.0" />
+			<weather route_percentage="100" cloudiness="5.0" precipitation="0.0" precipitation_deposits="0.0" wetness="0.0" wind_intensity="10.0" sun_azimuth_angle="-1.0" sun_altitude_angle="90.0" fog_density="2.0" />
+		</weathers>
+		<waypoints>
+			<position x="1978.0" y="3098.3" z="357.2" />
+			<position x="2111.7" y="3100.4" z="356.5" />
+			<position x="2288.0" y="3126.3" z="357.6" />
+		</waypoints>
+		<scenarios>
+			<scenario name="HighwayExit_1" type="HighwayExit">
+				<trigger_point x="2028.4" y="3098.7" yaw="0.7" z="356.9" />
+				<start_actor_flow x="1999.1" y="3101.9" z="357.1" />
+				<end_actor_flow x="2310.6" y="3112.8" z="357.7" />
+				<flow_speed value="13" />
+				<source_dist_interval from="25" to="40" />
+			</scenario>
+		</scenarios>
+	</route>
+	<!-- original: id=7  xml=general_routes_town12.xml  scenario=HighwayExit_1  status=Failed - TickRuntime -->
+	<route id="2" town="Town12">
+		<weathers weather_id="8">
+			<weather route_percentage="0" cloudiness="100.0" precipitation="100.0" precipitation_deposits="90.0" wetness="0.0" wind_intensity="100.0" sun_azimuth_angle="-1.0" sun_altitude_angle="45.0" fog_density="7.0" />
+			<weather route_percentage="100" cloudiness="100.0" precipitation="100.0" precipitation_deposits="90.0" wetness="0.0" wind_intensity="100.0" sun_azimuth_angle="-1.0" sun_altitude_angle="45.0" fog_density="7.0" />
+		</weathers>
+		<waypoints>
+			<position x="1978.0" y="3098.3" z="357.2" />
+			<position x="2111.7" y="3100.4" z="356.5" />
+			<position x="2288.0" y="3126.3" z="357.6" />
+		</waypoints>
+		<scenarios>
+			<scenario name="HighwayExit_1" type="HighwayExit">
+				<trigger_point x="2028.4" y="3098.7" yaw="0.7" z="356.9" />
+				<start_actor_flow x="1999.1" y="3101.9" z="357.1" />
+				<end_actor_flow x="2310.6" y="3112.8" z="357.7" />
+				<flow_speed value="13" />
+				<source_dist_interval from="25" to="40" />
+			</scenario>
+		</scenarios>
+	</route>
+	<!-- original: id=20  xml=general_routes_town12.xml  scenario=HardBreakRoute_1  status=Failed - TickRuntime -->
+	<route id="3" town="Town12">
+		<weathers weather_id="8">
+			<weather route_percentage="0" cloudiness="100.0" precipitation="100.0" precipitation_deposits="90.0" wetness="0.0" wind_intensity="100.0" sun_azimuth_angle="-1.0" sun_altitude_angle="45.0" fog_density="7.0" />
+			<weather route_percentage="100" cloudiness="100.0" precipitation="100.0" precipitation_deposits="90.0" wetness="0.0" wind_intensity="100.0" sun_azimuth_angle="-1.0" sun_altitude_angle="45.0" fog_density="7.0" />
+		</weathers>
+		<waypoints>
+			<position x="2086.1" y="3078.7" z="356.7" />
+			<position x="1972.7" y="3077.3" z="357.2" />
+			<position x="1967.8" y="3080.8" z="357.3" />
+		</waypoints>
+		<scenarios>
+			<scenario name="HardBreakRoute_1" type="HardBreakRoute">
+				<trigger_point x="2035.6" y="3077.8" yaw="180.8" z="356.9" />
+			</scenario>
+		</scenarios>
+	</route>
+	<!-- original: id=54  xml=general_routes_town12.xml  scenario=YieldToEmergencyVehicle_1  status=Failed - Agent crashed -->
+	<route id="4" town="Town12">
+		<weathers weather_id="10">
+			<weather route_percentage="0" cloudiness="40.0" precipitation="100.0" precipitation_deposits="90.0" wetness="0.0" wind_intensity="100.0" sun_azimuth_angle="-1.0" sun_altitude_angle="0.0" fog_density="7.0" />
+			<weather route_percentage="100" cloudiness="40.0" precipitation="100.0" precipitation_deposits="90.0" wetness="0.0" wind_intensity="100.0" sun_azimuth_angle="-1.0" sun_altitude_angle="0.0" fog_density="7.0" />
+		</weathers>
+		<waypoints>
+			<position x="1942.8" y="3084.3" z="357.5" />
+			<position x="1686.7" y="3084.6" z="361.8" />
+			<position x="1531.8" y="3084.8" z="364.0" />
+		</waypoints>
+		<scenarios>
+			<scenario name="YieldToEmergencyVehicle_1" type="YieldToEmergencyVehicle">
+				<trigger_point x="1921.9" y="3084.4" yaw="179.9" z="357.7" />
+				<distance value="130" />
+			</scenario>
+		</scenarios>
+	</route>
+	<!-- original: id=55  xml=general_routes_town12.xml  scenario=YieldToEmergencyVehicle_3  status=Failed - Agent crashed -->
+	<route id="5" town="Town12">
+		<weathers weather_id="8">
+			<weather route_percentage="0" cloudiness="100.0" precipitation="100.0" precipitation_deposits="90.0" wetness="0.0" wind_intensity="100.0" sun_azimuth_angle="-1.0" sun_altitude_angle="45.0" fog_density="7.0" />
+			<weather route_percentage="100" cloudiness="100.0" precipitation="100.0" precipitation_deposits="90.0" wetness="0.0" wind_intensity="100.0" sun_azimuth_angle="-1.0" sun_altitude_angle="45.0" fog_density="7.0" />
+		</weathers>
+		<waypoints>
+			<position x="-2201.5" y="3573.7" z="349.3" />
+			<position x="-1912.1" y="3298.9" z="358.1" />
+		</waypoints>
+		<scenarios>
+			<scenario name="YieldToEmergencyVehicle_3" type="YieldToEmergencyVehicle">
+				<trigger_point x="-2188.9" y="3557.1" yaw="-52.3" z="349.2" />
+				<distance value="120" />
+			</scenario>
+		</scenarios>
+	</route>
+	<!-- original: id=56  xml=general_routes_town12.xml  scenario=YieldToEmergencyVehicle_3  status=Failed - Agent crashed -->
+	<route id="6" town="Town12">
+		<weathers weather_id="9">
+			<weather route_percentage="0" cloudiness="70.0" precipitation="60.0" precipitation_deposits="60.0" wetness="0.0" wind_intensity="60.0" sun_azimuth_angle="-1.0" sun_altitude_angle="45.0" fog_density="50.0" />
+			<weather route_percentage="100" cloudiness="70.0" precipitation="60.0" precipitation_deposits="60.0" wetness="0.0" wind_intensity="60.0" sun_azimuth_angle="-1.0" sun_altitude_angle="45.0" fog_density="50.0" />
+		</weathers>
+		<waypoints>
+			<position x="-2201.5" y="3573.7" z="349.3" />
+			<position x="-1912.1" y="3298.9" z="358.1" />
+		</waypoints>
+		<scenarios>
+			<scenario name="YieldToEmergencyVehicle_3" type="YieldToEmergencyVehicle">
+				<trigger_point x="-2188.9" y="3557.1" yaw="-52.3" z="349.2" />
+				<distance value="120" />
+			</scenario>
+		</scenarios>
+	</route>
+	<!-- original: id=57  xml=general_routes_town12.xml  scenario=YieldToEmergencyVehicle_1  status=Failed - Agent crashed -->
+	<route id="7" town="Town12">
+		<weathers weather_id="19">
+			<weather route_percentage="0" cloudiness="40.0" precipitation="0.0" precipitation_deposits="50.0" wetness="0.0" wind_intensity="10.0" sun_azimuth_angle="-1.0" sun_altitude_angle="-90.0" fog_density="2.0" />
+			<weather route_percentage="100" cloudiness="40.0" precipitation="0.0" precipitation_deposits="50.0" wetness="0.0" wind_intensity="10.0" sun_azimuth_angle="-1.0" sun_altitude_angle="-90.0" fog_density="2.0" />
+		</weathers>
+		<waypoints>
+			<position x="1942.8" y="3084.3" z="357.5" />
+			<position x="1686.7" y="3084.6" z="361.8" />
+			<position x="1531.8" y="3084.8" z="364.0" />
+		</waypoints>
+		<scenarios>
+			<scenario name="YieldToEmergencyVehicle_1" type="YieldToEmergencyVehicle">
+				<trigger_point x="1921.9" y="3084.4" yaw="179.9" z="357.7" />
+				<distance value="130" />
+			</scenario>
+		</scenarios>
+	</route>
+	<!-- original: id=59  xml=general_routes_town12.xml  scenario=YieldToEmergencyVehicle_4  status=Failed - Agent crashed -->
+	<route id="8" town="Town12">
+		<weathers weather_id="11">
+			<weather route_percentage="0" cloudiness="100.0" precipitation="60.0" precipitation_deposits="60.0" wetness="0.0" wind_intensity="60.0" sun_azimuth_angle="-1.0" sun_altitude_angle="45.0" fog_density="50.0" />
+			<weather route_percentage="100" cloudiness="100.0" precipitation="60.0" precipitation_deposits="60.0" wetness="0.0" wind_intensity="60.0" sun_azimuth_angle="-1.0" sun_altitude_angle="45.0" fog_density="50.0" />
+		</weathers>
+		<waypoints>
+			<position x="-1512.2" y="3114.1" z="347.3" />
+			<position x="-1602.9" y="3137.6" z="349.5" />
+			<position x="-1894.2" y="3270.6" z="358.1" />
+		</waypoints>
+		<scenarios>
+			<scenario name="YieldToEmergencyVehicle_4" type="YieldToEmergencyVehicle">
+				<trigger_point x="-1532.0" y="3118.6" yaw="166.7" z="347.5" />
+				<distance value="135" />
+			</scenario>
+		</scenarios>
+	</route>
+	<!-- original: id=60  xml=general_routes_town12.xml  scenario=YieldToEmergencyVehicle_1  status=Failed - Agent crashed -->
+	<route id="9" town="Town12">
+		<weathers weather_id="11">
+			<weather route_percentage="0" cloudiness="100.0" precipitation="60.0" precipitation_deposits="60.0" wetness="0.0" wind_intensity="60.0" sun_azimuth_angle="-1.0" sun_altitude_angle="45.0" fog_density="50.0" />
+			<weather route_percentage="100" cloudiness="100.0" precipitation="60.0" precipitation_deposits="60.0" wetness="0.0" wind_intensity="60.0" sun_azimuth_angle="-1.0" sun_altitude_angle="45.0" fog_density="50.0" />
+		</weathers>
+		<waypoints>
+			<position x="271.3" y="3079.2" z="355.3" />
+			<position x="-121.4" y="3079.7" z="362.9" />
+			<position x="-133.7" y="3079.7" z="363.0" />
+		</waypoints>
+		<scenarios>
+			<scenario name="YieldToEmergencyVehicle_1" type="YieldToEmergencyVehicle">
+				<trigger_point x="251.3" y="3079.2" yaw="179.9" z="354.7" />
+				<distance value="125" />
+			</scenario>
+		</scenarios>
+	</route>
+	<!-- original: id=61  xml=general_routes_town12.xml  scenario=YieldToEmergencyVehicle_5  status=Failed - Agent crashed -->
+	<route id="10" town="Town12">
+		<weathers weather_id="7">
+			<weather route_percentage="0" cloudiness="5.0" precipitation="0.0" precipitation_deposits="0.0" wetness="0.0" wind_intensity="10.0" sun_azimuth_angle="-1.0" sun_altitude_angle="45.0" fog_density="2.0" />
+			<weather route_percentage="100" cloudiness="5.0" precipitation="0.0" precipitation_deposits="0.0" wetness="0.0" wind_intensity="10.0" sun_azimuth_angle="-1.0" sun_altitude_angle="45.0" fog_density="2.0" />
+		</weathers>
+		<waypoints>
+			<position x="-2057.4" y="3385.1" z="354.9" />
+			<position x="-2171.8" y="3502.6" z="349.7" />
+			<position x="-2311.1" y="3706.1" z="355.2" />
+		</waypoints>
+		<scenarios>
+			<scenario name="YieldToEmergencyVehicle_5" type="YieldToEmergencyVehicle">
+				<trigger_point x="-2072.7" y="3399.1" yaw="137.2" z="354.1" />
+				<distance value="130" />
+			</scenario>
+		</scenarios>
+	</route>
+	<!-- original: id=62  xml=general_routes_town12.xml  scenario=YieldToEmergencyVehicle_1  status=Failed - Agent crashed -->
+	<route id="11" town="Town12">
+		<weathers weather_id="5">
+			<weather route_percentage="0" cloudiness="80.0" precipitation="0.0" precipitation_deposits="50.0" wetness="20.0" wind_intensity="10.0" sun_azimuth_angle="-1.0" sun_altitude_angle="45.0" fog_density="3.0" />
+			<weather route_percentage="100" cloudiness="80.0" precipitation="0.0" precipitation_deposits="50.0" wetness="20.0" wind_intensity="10.0" sun_azimuth_angle="-1.0" sun_altitude_angle="45.0" fog_density="3.0" />
+		</weathers>
+		<waypoints>
+			<position x="3449.5" y="3093.9" z="368.2" />
+			<position x="3029.0" y="3095.7" z="364.3" />
+		</waypoints>
+		<scenarios>
+			<scenario name="YieldToEmergencyVehicle_1" type="YieldToEmergencyVehicle">
+				<trigger_point x="3428.8" y="3094.0" yaw="179.7" z="368.1" />
+				<distance value="140" />
+			</scenario>
+		</scenarios>
+	</route>
+	<!-- original: id=64  xml=general_routes_town12.xml  scenario=YieldToEmergencyVehicle_1  status=Failed - Agent crashed -->
+	<route id="12" town="Town12">
+		<weathers weather_id="19">
+			<weather route_percentage="0" cloudiness="40.0" precipitation="0.0" precipitation_deposits="50.0" wetness="0.0" wind_intensity="10.0" sun_azimuth_angle="-1.0" sun_altitude_angle="-90.0" fog_density="2.0" />
+			<weather route_percentage="100" cloudiness="40.0" precipitation="0.0" precipitation_deposits="50.0" wetness="0.0" wind_intensity="10.0" sun_azimuth_angle="-1.0" sun_altitude_angle="-90.0" fog_density="2.0" />
+		</weathers>
+		<waypoints>
+			<position x="-2165.2" y="3532.9" z="349.4" />
+			<position x="-2120.9" y="3482.1" z="350.8" />
+			<position x="-1906.1" y="3299.2" z="358.1" />
+			<position x="-1872.6" y="3277.8" z="358.0" />
+		</waypoints>
+		<scenarios>
+			<scenario name="YieldToEmergencyVehicle_1" type="YieldToEmergencyVehicle">
+				<trigger_point x="-2152.2" y="3517.4" yaw="-49.6" z="349.7" />
+				<distance value="110" />
+			</scenario>
+		</scenarios>
+	</route>
+	<!-- original: id=65  xml=general_routes_town12.xml  scenario=YieldToEmergencyVehicle_2  status=Failed - Agent crashed -->
+	<route id="13" town="Town12">
+		<weathers weather_id="0">
+			<weather route_percentage="0" cloudiness="5.0" precipitation="0.0" precipitation_deposits="0.0" wetness="0.0" wind_intensity="10.0" sun_azimuth_angle="-1.0" sun_altitude_angle="90.0" fog_density="2.0" />
+			<weather route_percentage="100" cloudiness="5.0" precipitation="0.0" precipitation_deposits="0.0" wetness="0.0" wind_intensity="10.0" sun_azimuth_angle="-1.0" sun_altitude_angle="90.0" fog_density="2.0" />
+		</weathers>
+		<waypoints>
+			<position x="-1961.0" y="3337.8" z="357.7" />
+			<position x="-1591.4" y="3152.5" z="349.3" />
+		</waypoints>
+		<scenarios>
+			<scenario name="YieldToEmergencyVehicle_2" type="YieldToEmergencyVehicle">
+				<trigger_point x="-1944.5" y="3325.7" yaw="-35.8" z="357.9" />
+				<distance value="135" />
+			</scenario>
+		</scenarios>
+	</route>
+	<!-- original: id=66  xml=general_routes_town12.xml  scenario=YieldToEmergencyVehicle_3  status=Failed - Agent crashed -->
+	<route id="14" town="Town12">
+		<weathers weather_id="7">
+			<weather route_percentage="0" cloudiness="5.0" precipitation="0.0" precipitation_deposits="0.0" wetness="0.0" wind_intensity="10.0" sun_azimuth_angle="-1.0" sun_altitude_angle="45.0" fog_density="2.0" />
+			<weather route_percentage="100" cloudiness="5.0" precipitation="0.0" precipitation_deposits="0.0" wetness="0.0" wind_intensity="10.0" sun_azimuth_angle="-1.0" sun_altitude_angle="45.0" fog_density="2.0" />
+		</weathers>
+		<waypoints>
+			<position x="80.8" y="3100.4" z="356.5" />
+			<position x="422.2" y="3100.0" z="360.1" />
+			<position x="489.8" y="3100.0" z="361.4" />
+		</waypoints>
+		<scenarios>
+			<scenario name="YieldToEmergencyVehicle_3" type="YieldToEmergencyVehicle">
+				<trigger_point x="101.1" y="3100.4" yaw="-0.1" z="355.6" />
+				<distance value="130" />
+			</scenario>
+		</scenarios>
+	</route>
+	<!-- original: id=69  xml=general_routes_town12.xml  scenario=YieldToEmergencyVehicle_1  status=Failed - Agent crashed -->
+	<route id="15" town="Town12">
+		<weathers weather_id="3">
+			<weather route_percentage="0" cloudiness="60.0" precipitation="60.0" precipitation_deposits="60.0" wetness="0.0" wind_intensity="60.0" sun_azimuth_angle="-1.0" sun_altitude_angle="45.0" fog_density="3.0" />
+			<weather route_percentage="100" cloudiness="60.0" precipitation="60.0" precipitation_deposits="60.0" wetness="0.0" wind_intensity="60.0" sun_azimuth_angle="-1.0" sun_altitude_angle="45.0" fog_density="3.0" />
+		</weathers>
+		<waypoints>
+			<position x="3449.5" y="3093.9" z="368.2" />
+			<position x="3029.0" y="3095.7" z="364.3" />
+		</waypoints>
+		<scenarios>
+			<scenario name="YieldToEmergencyVehicle_1" type="YieldToEmergencyVehicle">
+				<trigger_point x="3428.8" y="3094.0" yaw="179.7" z="368.1" />
+				<distance value="140" />
+			</scenario>
+		</scenarios>
+	</route>
+	<!-- original: id=70  xml=general_routes_town12.xml  scenario=YieldToEmergencyVehicle_2  status=Failed - Agent crashed -->
+	<route id="16" town="Town12">
+		<weathers weather_id="10">
+			<weather route_percentage="0" cloudiness="40.0" precipitation="100.0" precipitation_deposits="90.0" wetness="0.0" wind_intensity="100.0" sun_azimuth_angle="-1.0" sun_altitude_angle="0.0" fog_density="7.0" />
+			<weather route_percentage="100" cloudiness="40.0" precipitation="100.0" precipitation_deposits="90.0" wetness="0.0" wind_intensity="100.0" sun_azimuth_angle="-1.0" sun_altitude_angle="0.0" fog_density="7.0" />
+		</weathers>
+		<waypoints>
+			<position x="-1961.0" y="3337.8" z="357.7" />
+			<position x="-1591.4" y="3152.5" z="349.3" />
+		</waypoints>
+		<scenarios>
+			<scenario name="YieldToEmergencyVehicle_2" type="YieldToEmergencyVehicle">
+				<trigger_point x="-1944.5" y="3325.7" yaw="-35.8" z="357.9" />
+				<distance value="135" />
+			</scenario>
+		</scenarios>
+	</route>
+	<!-- original: id=71  xml=general_routes_town12.xml  scenario=YieldToEmergencyVehicle_3  status=Failed - Agent crashed -->
+	<route id="17" town="Town12">
+		<weathers weather_id="9">
+			<weather route_percentage="0" cloudiness="70.0" precipitation="60.0" precipitation_deposits="60.0" wetness="0.0" wind_intensity="60.0" sun_azimuth_angle="-1.0" sun_altitude_angle="45.0" fog_density="50.0" />
+			<weather route_percentage="100" cloudiness="70.0" precipitation="60.0" precipitation_deposits="60.0" wetness="0.0" wind_intensity="60.0" sun_azimuth_angle="-1.0" sun_altitude_angle="45.0" fog_density="50.0" />
+		</weathers>
+		<waypoints>
+			<position x="80.8" y="3100.4" z="356.5" />
+			<position x="422.2" y="3100.0" z="360.1" />
+			<position x="489.8" y="3100.0" z="361.4" />
+		</waypoints>
+		<scenarios>
+			<scenario name="YieldToEmergencyVehicle_3" type="YieldToEmergencyVehicle">
+				<trigger_point x="101.1" y="3100.4" yaw="-0.1" z="355.6" />
+				<distance value="130" />
+			</scenario>
+		</scenarios>
+	</route>
+	<!-- original: id=72  xml=general_routes_town12.xml  scenario=YieldToEmergencyVehicle_2  status=Failed - Agent crashed -->
+	<route id="18" town="Town12">
+		<weathers weather_id="20">
+			<weather route_percentage="0" cloudiness="60.0" precipitation="30.0" precipitation_deposits="50.0" wetness="60.0" wind_intensity="30.0" sun_azimuth_angle="-1.0" sun_altitude_angle="-90.0" fog_density="3.0" />
+			<weather route_percentage="100" cloudiness="60.0" precipitation="30.0" precipitation_deposits="50.0" wetness="60.0" wind_intensity="30.0" sun_azimuth_angle="-1.0" sun_altitude_angle="-90.0" fog_density="3.0" />
+		</weathers>
+		<waypoints>
+			<position x="117.3" y="3082.9" z="354.9" />
+			<position x="0.9" y="3083.0" z="359.8" />
+			<position x="-288.7" y="3083.3" z="362.0" />
+		</waypoints>
+		<scenarios>
+			<scenario name="YieldToEmergencyVehicle_2" type="YieldToEmergencyVehicle">
+				<trigger_point x="96.4" y="3082.9" yaw="179.9" z="355.8" />
+				<distance value="125" />
+			</scenario>
+		</scenarios>
+	</route>
+	<!-- original: id=76  xml=general_routes_town12.xml  scenario=YieldToEmergencyVehicle_1  status=Failed - Agent crashed -->
+	<route id="19" town="Town12">
+		<weathers weather_id="6">
+			<weather route_percentage="0" cloudiness="5.0" precipitation="0.0" precipitation_deposits="50.0" wetness="0.0" wind_intensity="10.0" sun_azimuth_angle="-1.0" sun_altitude_angle="15.0" fog_density="10.0" />
+			<weather route_percentage="100" cloudiness="5.0" precipitation="0.0" precipitation_deposits="50.0" wetness="0.0" wind_intensity="10.0" sun_azimuth_angle="-1.0" sun_altitude_angle="15.0" fog_density="10.0" />
+		</weathers>
+		<waypoints>
+			<position x="271.3" y="3079.2" z="355.3" />
+			<position x="-121.4" y="3079.7" z="362.9" />
+			<position x="-133.7" y="3079.7" z="363.0" />
+		</waypoints>
+		<scenarios>
+			<scenario name="YieldToEmergencyVehicle_1" type="YieldToEmergencyVehicle">
+				<trigger_point x="251.3" y="3079.2" yaw="179.9" z="354.7" />
+				<distance value="125" />
+			</scenario>
+		</scenarios>
+	</route>
+	<!-- original: id=24  xml=general_routes_town13.xml  scenario=Accident_2  status=Failed - TickRuntime -->
+	<route id="20" town="Town13">
+		<weathers weather_id="11">
+			<weather route_percentage="0" cloudiness="100.0" precipitation="60.0" precipitation_deposits="60.0" wetness="0.0" wind_intensity="60.0" sun_azimuth_angle="-1.0" sun_altitude_angle="45.0" fog_density="50.0" />
+			<weather route_percentage="100" cloudiness="100.0" precipitation="60.0" precipitation_deposits="60.0" wetness="0.0" wind_intensity="60.0" sun_azimuth_angle="-1.0" sun_altitude_angle="45.0" fog_density="50.0" />
+		</weathers>
+		<waypoints>
+			<position x="2382.4" y="5682.6" z="168.2" />
+			<position x="2376.6" y="5864.5" z="167.3" />
+		</waypoints>
+		<scenarios>
+			<scenario name="Accident_2" type="Accident">
+				<trigger_point x="2381.8" y="5703.1" z="168.1" yaw="91.8" />
+				<distance value="75" />
+			</scenario>
+		</scenarios>
+	</route>
+	<!-- original: id=25  xml=general_routes_town13.xml  scenario=Accident_2  status=Failed - TickRuntime -->
+	<route id="21" town="Town13">
+		<weathers weather_id="8">
+			<weather route_percentage="0" cloudiness="100.0" precipitation="100.0" precipitation_deposits="90.0" wetness="0.0" wind_intensity="100.0" sun_azimuth_angle="-1.0" sun_altitude_angle="45.0" fog_density="7.0" />
+			<weather route_percentage="100" cloudiness="100.0" precipitation="100.0" precipitation_deposits="90.0" wetness="0.0" wind_intensity="100.0" sun_azimuth_angle="-1.0" sun_altitude_angle="45.0" fog_density="7.0" />
+		</weathers>
+		<waypoints>
+			<position x="2382.4" y="5682.6" z="168.2" />
+			<position x="2376.6" y="5864.5" z="167.3" />
+		</waypoints>
+		<scenarios>
+			<scenario name="Accident_2" type="Accident">
+				<trigger_point x="2381.8" y="5703.1" z="168.1" yaw="91.8" />
+				<distance value="75" />
+			</scenario>
+		</scenarios>
+	</route>
+	<!-- original: id=28  xml=general_routes_town13.xml  scenario=Accident_2  status=Failed - TickRuntime -->
+	<route id="22" town="Town13">
+		<weathers weather_id="20">
+			<weather route_percentage="0" cloudiness="60.0" precipitation="30.0" precipitation_deposits="50.0" wetness="60.0" wind_intensity="30.0" sun_azimuth_angle="-1.0" sun_altitude_angle="-90.0" fog_density="3.0" />
+			<weather route_percentage="100" cloudiness="60.0" precipitation="30.0" precipitation_deposits="50.0" wetness="60.0" wind_intensity="30.0" sun_azimuth_angle="-1.0" sun_altitude_angle="-90.0" fog_density="3.0" />
+		</weathers>
+		<waypoints>
+			<position x="2382.4" y="5682.6" z="168.2" />
+			<position x="2376.6" y="5864.5" z="167.3" />
+		</waypoints>
+		<scenarios>
+			<scenario name="Accident_2" type="Accident">
+				<trigger_point x="2381.8" y="5703.1" z="168.1" yaw="91.8" />
+				<distance value="75" />
+			</scenario>
+		</scenarios>
+	</route>
+	<!-- original: id=34  xml=general_routes_town13.xml  scenario=ParkedObstacle_1  status=Failed - TickRuntime -->
+	<route id="23" town="Town13">
+		<weathers weather_id="19">
+			<weather route_percentage="0" cloudiness="40.0" precipitation="0.0" precipitation_deposits="50.0" wetness="0.0" wind_intensity="10.0" sun_azimuth_angle="-1.0" sun_altitude_angle="-90.0" fog_density="2.0" />
+			<weather route_percentage="100" cloudiness="40.0" precipitation="0.0" precipitation_deposits="50.0" wetness="0.0" wind_intensity="10.0" sun_azimuth_angle="-1.0" sun_altitude_angle="-90.0" fog_density="2.0" />
+		</weathers>
+		<waypoints>
+			<position x="-829.9" y="-1679.0" z="163.0" />
+			<position x="-694.9" y="-1593.0" z="162.9" />
+		</waypoints>
+		<scenarios>
+			<scenario name="ParkedObstacle_1" type="ParkedObstacle">
+				<trigger_point x="-812.8" y="-1668.1" z="163.0" yaw="32.5" />
+				<distance value="70" />
+				<speed value="49" />
+			</scenario>
+		</scenarios>
+	</route>
+	<!-- original: id=37  xml=general_routes_town13.xml  scenario=ParkedObstacle_1  status=Failed - TickRuntime -->
+	<route id="24" town="Town13">
+		<weathers weather_id="10">
+			<weather route_percentage="0" cloudiness="40.0" precipitation="100.0" precipitation_deposits="90.0" wetness="0.0" wind_intensity="100.0" sun_azimuth_angle="-1.0" sun_altitude_angle="0.0" fog_density="7.0" />
+			<weather route_percentage="100" cloudiness="40.0" precipitation="100.0" precipitation_deposits="90.0" wetness="0.0" wind_intensity="100.0" sun_azimuth_angle="-1.0" sun_altitude_angle="0.0" fog_density="7.0" />
+		</weathers>
+		<waypoints>
+			<position x="-829.9" y="-1679.0" z="163.0" />
+			<position x="-694.9" y="-1593.0" z="162.9" />
+		</waypoints>
+		<scenarios>
+			<scenario name="ParkedObstacle_1" type="ParkedObstacle">
+				<trigger_point x="-812.8" y="-1668.1" z="163.0" yaw="32.5" />
+				<distance value="70" />
+				<speed value="49" />
+			</scenario>
+		</scenarios>
+	</route>
+	<!-- original: id=3  xml=routes_town04.xml  scenario=BasicRoadwork_3  status=Failed - Agent crashed -->
+	<route id="25" town="Town04">
+		<weathers>
+			<weather route_percentage="0" cloudiness="5.0" precipitation="0.0" precipitation_deposits="0.0" wetness="0.0" wind_intensity="10.0" sun_azimuth_angle="-1.0" sun_altitude_angle="45.0" fog_density="2.0" />
+			<weather route_percentage="100" cloudiness="5.0" precipitation="0.0" precipitation_deposits="0.0" wetness="0.0" wind_intensity="10.0" sun_azimuth_angle="-1.0" sun_altitude_angle="45.0" fog_density="2.0" />
+		</weathers>
+		<waypoints>
+			<position x="-511.5" y="278.8" z="0.0" />
+			<position x="-506.0" y="299.8" z="0.0" />
+			<position x="-498.3" y="320.1" z="0.0" />
+			<position x="-488.3" y="339.5" z="0.0" />
+			<position x="-476.3" y="357.6" z="0.0" />
+			<position x="-462.3" y="374.2" z="0.0" />
+			<position x="-446.6" y="389.3" z="0.0" />
+			<position x="-429.3" y="402.4" z="0.0" />
+			<position x="-410.7" y="413.6" z="0.0" />
+			<position x="-390.9" y="422.6" z="0.0" />
+		</waypoints>
+		<scenarios>
+			<scenario name="BasicRoadwork_3" type="BasicRoadwork">
+				<trigger_point x="-506.0" y="299.8" z="0.0" yaw="72.3" />
+				<distance value="30" />
+				<speed value="50" />
+				<direction value="right" />
+				<region value="dach" />
+				<workzone_length value="23.9" />
+				<prop_type value="static.prop.cone.warningreflector_yellow" />
+				<trape_length value="11.9" />
+				<gap value="3" />
+			</scenario>
+		</scenarios>
+	</route>
+	<!-- original: id=7  xml=routes_town04.xml  scenario=BoundaryWorkzone_7  status=Failed - TickRuntime -->
+	<route id="26" town="Town04">
+		<weathers>
+			<weather route_percentage="0" cloudiness="100.0" precipitation="100.0" precipitation_deposits="50.0" wetness="50.0" wind_intensity="100.0" sun_azimuth_angle="-1.0" sun_altitude_angle="45.0" fog_density="10.0" />
+			<weather route_percentage="100" cloudiness="100.0" precipitation="100.0" precipitation_deposits="50.0" wetness="50.0" wind_intensity="100.0" sun_azimuth_angle="-1.0" sun_altitude_angle="45.0" fog_density="10.0" />
+		</weathers>
+		<waypoints>
+			<position x="-446.3" y="8.8" z="0.0" />
+			<position x="-468.7" y="18.0" z="0.0" />
+			<position x="-487.8" y="32.8" z="0.0" />
+			<position x="-502.3" y="52.1" z="0.0" />
+			<position x="-511.1" y="74.6" z="0.0" />
+			<position x="-513.7" y="98.1" z="0.0" />
+			<position x="-513.9" y="118.1" z="0.0" />
+			<position x="-514.0" y="138.1" z="0.0" />
+			<position x="-514.1" y="158.1" z="0.0" />
+			<position x="-514.2" y="178.1" z="0.0" />
+		</waypoints>
+		<scenarios>
+			<scenario name="BoundaryWorkzone_7" type="BoundaryWorkzone">
+				<trigger_point x="-468.7" y="18.0" z="0.0" yaw="-210.0" />
+				<distance value="30" />
+				<speed value="40" />
+				<direction value="right" />
+				<region value="dach" />
+				<workzone_length value="23.9" />
+				<prop_type value="static.prop.block.small_road_block_004_small_road_block_004" />
+				<trape_length value="11.9" />
+				<gap value="3" />
+			</scenario>
+		</scenarios>
+	</route>
+	<!-- original: id=8  xml=routes_town04.xml  scenario=Bidirectional4LaneWorkzone_8  status=Failed - TickRuntime -->
+	<route id="27" town="Town04">
+		<weathers>
+			<weather route_percentage="0" cloudiness="5.0" precipitation="0.0" precipitation_deposits="50.0" wetness="0.0" wind_intensity="10.0" sun_azimuth_angle="-1.0" sun_altitude_angle="15.0" fog_density="10.0" />
+			<weather route_percentage="100" cloudiness="5.0" precipitation="0.0" precipitation_deposits="50.0" wetness="0.0" wind_intensity="10.0" sun_azimuth_angle="-1.0" sun_altitude_angle="15.0" fog_density="10.0" />
+		</weathers>
+		<waypoints>
+			<position x="-281.7" y="414.9" z="0.0" />
+			<position x="-301.7" y="414.9" z="0.0" />
+			<position x="-321.6" y="415.0" z="0.0" />
+			<position x="-341.0" y="413.7" z="0.0" />
+			<position x="-360.1" y="410.3" z="0.0" />
+			<position x="-378.7" y="404.7" z="0.0" />
+			<position x="-396.6" y="397.2" z="0.0" />
+			<position x="-413.5" y="387.7" z="0.0" />
+			<position x="-429.3" y="376.4" z="0.0" />
+			<position x="-443.7" y="363.4" z="0.0" />
+		</waypoints>
+		<scenarios>
+			<scenario name="Bidirectional4LaneWorkzone_8" type="Bidirectional4LaneWorkzone">
+				<trigger_point x="-301.7" y="414.9" z="0.0" yaw="179.8" />
+				<distance value="30" />
+				<speed value="60" />
+				<direction value="left" />
+				<region value="nordic" />
+				<workzone_length value="23.9" />
+				<prop_type value="static.prop.barrier.small.wood_road_block_small_004_wood_road_block_small_004" />
+				<trape_length value="11.9" />
+				<gap value="3" />
+			</scenario>
+		</scenarios>
+	</route>
+	<!-- original: id=9  xml=routes_town04.xml  scenario=Bidirectional4LaneWorkzone_9  status=Failed - TickRuntime -->
+	<route id="28" town="Town04">
+		<weathers>
+			<weather route_percentage="0" cloudiness="50.0" precipitation="0.0" precipitation_deposits="0.0" wetness="0.0" wind_intensity="0.0" sun_azimuth_angle="0.0" sun_altitude_angle="70.0" fog_density="0.0" />
+			<weather route_percentage="100" cloudiness="50.0" precipitation="0.0" precipitation_deposits="0.0" wetness="0.0" wind_intensity="0.0" sun_azimuth_angle="0.0" sun_altitude_angle="70.0" fog_density="0.0" />
+		</weathers>
+		<waypoints>
+			<position x="-325.8" y="26.5" z="0.2" />
+			<position x="-305.8" y="26.5" z="0.6" />
+			<position x="-285.8" y="26.6" z="1.1" />
+			<position x="-265.8" y="26.6" z="1.7" />
+			<position x="-245.8" y="26.6" z="2.5" />
+			<position x="-225.8" y="26.6" z="3.4" />
+			<position x="-205.8" y="26.7" z="4.4" />
+			<position x="-185.8" y="26.7" z="5.5" />
+			<position x="-165.8" y="26.7" z="6.5" />
+			<position x="-145.8" y="26.8" z="7.5" />
+		</waypoints>
+		<scenarios>
+			<scenario name="Bidirectional4LaneWorkzone_9" type="Bidirectional4LaneWorkzone">
+				<trigger_point x="-305.8" y="26.5" z="0.6" yaw="0.1" />
+				<distance value="30" />
+				<speed value="50" />
+				<direction value="left" />
+				<region value="dach" />
+				<workzone_length value="23.9" />
+				<prop_type value="static.prop.barrier.streetbarrier" />
+				<trape_length value="11.9" />
+				<gap value="3" />
+			</scenario>
+		</scenarios>
+	</route>
+	<!-- original: id=10  xml=routes_town04.xml  scenario=Bidirectional4LaneWorkzone_10  status=Failed - TickRuntime -->
+	<route id="29" town="Town04">
+		<weathers>
+			<weather route_percentage="0" cloudiness="60.0" precipitation="60.0" precipitation_deposits="60.0" wetness="0.0" wind_intensity="60.0" sun_azimuth_angle="-1.0" sun_altitude_angle="45.0" fog_density="3.0" />
+			<weather route_percentage="100" cloudiness="60.0" precipitation="60.0" precipitation_deposits="60.0" wetness="0.0" wind_intensity="60.0" sun_azimuth_angle="-1.0" sun_altitude_angle="45.0" fog_density="3.0" />
+		</weathers>
+		<waypoints>
+			<position x="284.2" y="-360.0" z="0.0" />
+			<position x="301.2" y="-354.4" z="0.0" />
+			<position x="317.2" y="-346.5" z="0.0" />
+			<position x="332.0" y="-336.5" z="0.0" />
+			<position x="345.3" y="-324.6" z="0.0" />
+			<position x="356.8" y="-311.0" z="0.0" />
+			<position x="366.5" y="-296.0" z="0.0" />
+			<position x="374.0" y="-279.8" z="0.0" />
+			<position x="379.2" y="-262.7" z="0.0" />
+			<position x="382.1" y="-245.1" z="0.0" />
+		</waypoints>
+		<scenarios>
+			<scenario name="Bidirectional4LaneWorkzone_10" type="Bidirectional4LaneWorkzone">
+				<trigger_point x="301.2" y="-354.4" z="0.0" yaw="22.3" />
+				<distance value="30" />
+				<speed value="40" />
+				<direction value="right" />
+				<region value="dach" />
+				<workzone_length value="23.9" />
+				<prop_type value="static.prop.cone.broken_traffic_cone_002_broken_traffic_cone_002" />
+				<trape_length value="11.9" />
+				<gap value="3" />
+			</scenario>
+		</scenarios>
+	</route>
+	<!-- original: id=19  xml=routes_town04.xml  scenario=InteriorLaneClosure_19  status=Failed - TickRuntime -->
+	<route id="30" town="Town04">
+		<weathers>
+			<weather route_percentage="0" cloudiness="5.0" precipitation="0.0" precipitation_deposits="50.0" wetness="0.0" wind_intensity="10.0" sun_azimuth_angle="-1.0" sun_altitude_angle="15.0" fog_density="10.0" />
+			<weather route_percentage="100" cloudiness="5.0" precipitation="0.0" precipitation_deposits="50.0" wetness="0.0" wind_intensity="10.0" sun_azimuth_angle="-1.0" sun_altitude_angle="15.0" fog_density="10.0" />
+		</weathers>
+		<waypoints>
+			<position x="-494.2" y="222.7" z="0.0" />
+			<position x="-493.6" y="202.8" z="0.0" />
+			<position x="-493.3" y="182.7" z="0.0" />
+			<position x="-493.1" y="162.7" z="0.0" />
+			<position x="-493.0" y="142.7" z="0.0" />
+			<position x="-492.9" y="122.7" z="0.0" />
+			<position x="-492.8" y="102.7" z="0.0" />
+			<position x="-491.6" y="83.6" z="0.0" />
+			<position x="-485.9" y="66.0" z="0.0" />
+			<position x="-475.7" y="50.5" z="0.0" />
+		</waypoints>
+		<scenarios>
+			<scenario name="InteriorLaneClosure_19" type="InteriorLaneClosure">
+				<trigger_point x="-493.6" y="202.8" z="0.0" yaw="271.7" />
+				<distance value="30" />
+				<speed value="40" />
+				<direction value="left" />
+				<region value="nordic" />
+				<workzone_length value="23.9" />
+				<prop_type value="static.prop.cone.broken_traffic_cone_004_broken_traffic_cone_004" />
+				<trape_length value="11.9" />
+				<gap value="3" />
+			</scenario>
+		</scenarios>
+	</route>
+	<!-- original: id=23  xml=routes_town04.xml  scenario=BasicRoadwork_23  status=Failed - TickRuntime -->
+	<route id="31" town="Town04">
+		<weathers>
+			<weather route_percentage="0" cloudiness="5.0" precipitation="0.0" precipitation_deposits="0.0" wetness="0.0" wind_intensity="10.0" sun_azimuth_angle="-1.0" sun_altitude_angle="15.0" fog_density="2.0" />
+			<weather route_percentage="100" cloudiness="5.0" precipitation="0.0" precipitation_deposits="0.0" wetness="0.0" wind_intensity="10.0" sun_azimuth_angle="-1.0" sun_altitude_angle="15.0" fog_density="2.0" />
+		</weathers>
+		<waypoints>
+			<position x="-479.6" y="277.1" z="0.0" />
+			<position x="-482.7" y="259.1" z="0.0" />
+			<position x="-483.8" y="240.9" z="0.0" />
+			<position x="-483.6" y="221.3" z="0.0" />
+			<position x="-483.1" y="201.4" z="0.0" />
+			<position x="-482.8" y="181.0" z="0.0" />
+			<position x="-482.6" y="161.0" z="0.0" />
+			<position x="-482.5" y="141.0" z="0.0" />
+			<position x="-482.4" y="121.0" z="0.0" />
+			<position x="-482.3" y="101.0" z="0.0" />
+		</waypoints>
+		<scenarios>
+			<scenario name="BasicRoadwork_23" type="BasicRoadwork">
+				<trigger_point x="-482.7" y="259.1" z="0.0" yaw="263.5" />
+				<distance value="30" />
+				<speed value="60" />
+				<direction value="right" />
+				<region value="australia" />
+				<workzone_length value="23.9" />
+				<prop_type value="static.prop.block.road_block_005_road_block_005" />
+				<trape_length value="11.9" />
+				<gap value="3" />
+			</scenario>
+		</scenarios>
+	</route>
+	<!-- original: id=34  xml=routes_town04.xml  scenario=FollowLeadingVehicle_Bidirectional4LaneWorkzone_34  status=Failed - Agent got blocked -->
+	<route id="32" town="Town04">
+		<weathers>
+			<weather route_percentage="0" cloudiness="50.0" precipitation="0.0" precipitation_deposits="0.0" wetness="0.0" wind_intensity="0.0" sun_azimuth_angle="0.0" sun_altitude_angle="70.0" fog_density="0.0" />
+			<weather route_percentage="100" cloudiness="50.0" precipitation="0.0" precipitation_deposits="0.0" wetness="0.0" wind_intensity="0.0" sun_azimuth_angle="0.0" sun_altitude_angle="70.0" fog_density="0.0" />
+		</weathers>
+		<waypoints>
+			<position x="360.5" y="6.1" z="0.0" />
+			<position x="347.1" y="10.4" z="0.3" />
+			<position x="329.3" y="10.4" z="0.7" />
+			<position x="309.3" y="10.1" z="1.3" />
+			<position x="289.3" y="9.7" z="2.0" />
+			<position x="269.3" y="9.4" z="3.0" />
+			<position x="249.3" y="9.1" z="4.1" />
+			<position x="229.3" y="8.7" z="5.3" />
+			<position x="209.3" y="8.4" z="6.5" />
+			<position x="189.3" y="8.0" z="7.6" />
+		</waypoints>
+		<scenarios>
+			<scenario name="FollowLeadingVehicle_Bidirectional4LaneWorkzone_34" type="FollowLeadingVehicle_Bidirectional4LaneWorkzone">
+				<trigger_point x="347.1" y="10.4" z="0.3" yaw="173.0" />
+				<distance value="30" />
+				<speed value="40" />
+				<direction value="right" />
+				<region value="dach" />
+				<workzone_length value="23.9" />
+				<prop_type value="static.prop.cone.broken_traffic_cone_001_broken_traffic_cone_001" />
+				<trape_length value="11.9" />
+				<gap value="3" />
+			</scenario>
+		</scenarios>
+	</route>
+	<!-- original: id=48  xml=routes_town04.xml  scenario=FollowLeadingVehicle_InteriorLaneClosure_48  status=Failed - TickRuntime -->
+	<route id="33" town="Town04">
+		<weathers>
+			<weather route_percentage="0" cloudiness="100.0" precipitation="50.0" precipitation_deposits="100.0" wetness="80.0" wind_intensity="80.0" sun_azimuth_angle="-1.0" sun_altitude_angle="45.0" fog_density="10.0" />
+			<weather route_percentage="100" cloudiness="100.0" precipitation="50.0" precipitation_deposits="100.0" wetness="80.0" wind_intensity="80.0" sun_azimuth_angle="-1.0" sun_altitude_angle="45.0" fog_density="10.0" />
+		</weathers>
+		<waypoints>
+			<position x="-440.4" y="7.5" z="0.0" />
+			<position x="-463.3" y="15.1" z="0.0" />
+			<position x="-483.4" y="28.6" z="0.0" />
+			<position x="-499.2" y="46.9" z="0.0" />
+			<position x="-509.5" y="68.8" z="0.0" />
+			<position x="-513.7" y="92.6" z="0.0" />
+			<position x="-513.8" y="113.1" z="0.0" />
+			<position x="-514.0" y="133.1" z="0.0" />
+			<position x="-514.1" y="153.1" z="0.0" />
+			<position x="-514.2" y="173.1" z="0.0" />
+		</waypoints>
+		<scenarios>
+			<scenario name="FollowLeadingVehicle_InteriorLaneClosure_48" type="FollowLeadingVehicle_InteriorLaneClosure">
+				<trigger_point x="-463.3" y="15.1" z="0.0" yaw="-206.1" />
+				<distance value="30" />
+				<speed value="40" />
+				<direction value="right" />
+				<region value="nordic" />
+				<workzone_length value="23.9" />
+				<prop_type value="static.prop.cone.trafficcone01" />
+				<trape_length value="11.9" />
+				<gap value="3" />
+			</scenario>
+		</scenarios>
+	</route>
+	<!-- original: id=8  xml=routes_town05.xml  scenario=Bidirectional4LaneWorkzone_8  status=Failed - TickRuntime -->
+	<route id="34" town="Town06">
+		<weathers>
+			<weather route_percentage="0" cloudiness="5.0" precipitation="0.0" precipitation_deposits="0.0" wetness="0.0" wind_intensity="10.0" sun_azimuth_angle="-1.0" sun_altitude_angle="90.0" fog_density="2.0" />
+			<weather route_percentage="100" cloudiness="5.0" precipitation="0.0" precipitation_deposits="0.0" wetness="0.0" wind_intensity="10.0" sun_azimuth_angle="-1.0" sun_altitude_angle="90.0" fog_density="2.0" />
+		</weathers>
+		<waypoints>
+			<position x="373.5" y="237.7" z="0.0" />
+			<position x="393.5" y="237.7" z="0.0" />
+			<position x="413.5" y="237.7" z="0.0" />
+			<position x="433.5" y="237.7" z="0.0" />
+			<position x="453.5" y="237.7" z="0.0" />
+			<position x="473.5" y="237.7" z="0.0" />
+			<position x="493.5" y="237.7" z="0.0" />
+			<position x="513.5" y="237.7" z="0.0" />
+			<position x="533.5" y="237.7" z="0.0" />
+			<position x="553.5" y="237.7" z="0.0" />
+		</waypoints>
+		<scenarios>
+			<scenario name="Bidirectional4LaneWorkzone_8" type="Bidirectional4LaneWorkzone">
+				<trigger_point x="393.5" y="237.7" z="0.0" yaw="0.0" />
+				<distance value="30" />
+				<speed value="60" />
+				<direction value="left" />
+				<region value="dach" />
+				<workzone_length value="23.9" />
+				<prop_type value="static.prop.cone.warningreflectolight_whiteyellow" />
+				<trape_length value="11.9" />
+				<gap value="3" />
+			</scenario>
+		</scenarios>
+	</route>
+	<!-- original: id=10  xml=routes_town05.xml  scenario=Bidirectional4LaneWorkzone_10  status=Failed - TickRuntime -->
+	<route id="35" town="Town06">
+		<weathers>
+			<weather route_percentage="0" cloudiness="70.0" precipitation="60.0" precipitation_deposits="60.0" wetness="0.0" wind_intensity="60.0" sun_azimuth_angle="-1.0" sun_altitude_angle="45.0" fog_density="50.0" />
+			<weather route_percentage="100" cloudiness="70.0" precipitation="60.0" precipitation_deposits="60.0" wetness="0.0" wind_intensity="60.0" sun_azimuth_angle="-1.0" sun_altitude_angle="45.0" fog_density="50.0" />
+		</weathers>
+		<waypoints>
+			<position x="428.5" y="251.7" z="0.0" />
+			<position x="448.5" y="251.7" z="0.0" />
+			<position x="468.5" y="251.7" z="0.0" />
+			<position x="488.5" y="251.7" z="0.0" />
+			<position x="508.5" y="251.7" z="0.0" />
+			<position x="528.5" y="251.7" z="0.0" />
+			<position x="548.5" y="251.7" z="0.0" />
+			<position x="568.5" y="251.7" z="0.0" />
+			<position x="588.5" y="251.7" z="0.0" />
+			<position x="609.8" y="251.2" z="0.0" />
+		</waypoints>
+		<scenarios>
+			<scenario name="Bidirectional4LaneWorkzone_10" type="Bidirectional4LaneWorkzone">
+				<trigger_point x="448.5" y="251.7" z="0.0" yaw="0.0" />
+				<distance value="30" />
+				<speed value="60" />
+				<direction value="right" />
+				<region value="australia" />
+				<workzone_length value="23.9" />
+				<prop_type value="static.prop.cone.traffic_cone_001_traffic_cone_001" />
+				<trape_length value="11.9" />
+				<gap value="3" />
+			</scenario>
+		</scenarios>
+	</route>
+	<!-- original: id=7  xml=routes_town06.xml  scenario=Bidirectional4LaneWorkzone_7  status=Failed - TickRuntime -->
+	<route id="36" town="Town04">
+		<weathers>
+			<weather route_percentage="0" cloudiness="100.0" precipitation="50.0" precipitation_deposits="100.0" wetness="80.0" wind_intensity="80.0" sun_azimuth_angle="-1.0" sun_altitude_angle="45.0" fog_density="10.0" />
+			<weather route_percentage="100" cloudiness="100.0" precipitation="50.0" precipitation_deposits="100.0" wetness="80.0" wind_intensity="80.0" sun_azimuth_angle="-1.0" sun_altitude_angle="45.0" fog_density="10.0" />
+		</weathers>
+		<waypoints>
+			<position x="396.9" y="-277.5" z="0.0" />
+			<position x="389.5" y="-296.8" z="0.0" />
+			<position x="379.6" y="-315.0" z="0.0" />
+			<position x="367.3" y="-331.6" z="0.0" />
+			<position x="352.8" y="-346.4" z="0.0" />
+			<position x="336.5" y="-359.1" z="0.0" />
+			<position x="318.6" y="-369.5" z="0.0" />
+			<position x="299.5" y="-377.4" z="0.0" />
+			<position x="279.4" y="-382.6" z="0.0" />
+			<position x="258.9" y="-385.0" z="0.0" />
+		</waypoints>
+		<scenarios>
+			<scenario name="Bidirectional4LaneWorkzone_7" type="Bidirectional4LaneWorkzone">
+				<trigger_point x="389.5" y="-296.8" z="0.0" yaw="245.2" />
+				<distance value="30" />
+				<speed value="60" />
+				<direction value="left" />
+				<region value="australia" />
+				<workzone_length value="23.9" />
+				<prop_type value="static.prop.barrier.small.wood_road_block_small_002_wood_road_block_small_002" />
+				<trape_length value="11.9" />
+				<gap value="3" />
+			</scenario>
+		</scenarios>
+	</route>
+	<!-- original: id=9  xml=routes_town06.xml  scenario=Bidirectional4LaneWorkzone_9  status=Failed - TickRuntime -->
+	<route id="37" town="Town04">
+		<weathers>
+			<weather route_percentage="0" cloudiness="5.0" precipitation="0.0" precipitation_deposits="0.0" wetness="0.0" wind_intensity="10.0" sun_azimuth_angle="-1.0" sun_altitude_angle="-90.0" fog_density="60.0" />
+			<weather route_percentage="100" cloudiness="5.0" precipitation="0.0" precipitation_deposits="0.0" wetness="0.0" wind_intensity="10.0" sun_azimuth_angle="-1.0" sun_altitude_angle="-90.0" fog_density="60.0" />
+		</weathers>
+		<waypoints>
+			<position x="-491.9" y="37.2" z="0.0" />
+			<position x="-505.1" y="57.5" z="0.0" />
+			<position x="-512.4" y="80.5" z="0.0" />
+			<position x="-513.8" y="103.1" z="0.0" />
+			<position x="-513.9" y="123.1" z="0.0" />
+			<position x="-514.0" y="143.1" z="0.0" />
+			<position x="-514.1" y="163.1" z="0.0" />
+			<position x="-514.3" y="183.1" z="0.0" />
+			<position x="-514.6" y="202.7" z="0.0" />
+			<position x="-515.2" y="222.9" z="0.0" />
+		</waypoints>
+		<scenarios>
+			<scenario name="Bidirectional4LaneWorkzone_9" type="Bidirectional4LaneWorkzone">
+				<trigger_point x="-505.1" y="57.5" z="0.0" yaw="-244.7" />
+				<distance value="30" />
+				<speed value="60" />
+				<direction value="right" />
+				<region value="china" />
+				<workzone_length value="23.9" />
+				<prop_type value="static.prop.barrier.barrierfencewithlight_yellow" />
+				<trape_length value="11.9" />
+				<gap value="3" />
+			</scenario>
+		</scenarios>
+	</route>
+	<!-- original: id=10  xml=routes_town06.xml  scenario=Bidirectional4LaneWorkzone_10  status=Failed - TickRuntime -->
+	<route id="38" town="Town04">
+		<weathers>
+			<weather route_percentage="0" cloudiness="5.0" precipitation="0.0" precipitation_deposits="0.0" wetness="0.0" wind_intensity="10.0" sun_azimuth_angle="-1.0" sun_altitude_angle="90.0" fog_density="2.0" />
+			<weather route_percentage="100" cloudiness="5.0" precipitation="0.0" precipitation_deposits="0.0" wetness="0.0" wind_intensity="10.0" sun_azimuth_angle="-1.0" sun_altitude_angle="90.0" fog_density="2.0" />
+		</weathers>
+		<waypoints>
+			<position x="-439.4" y="352.7" z="0.0" />
+			<position x="-451.1" y="338.7" z="0.0" />
+			<position x="-461.2" y="323.5" z="0.0" />
+			<position x="-469.5" y="307.3" z="0.0" />
+			<position x="-476.0" y="290.3" z="0.0" />
+			<position x="-480.6" y="272.6" z="0.0" />
+			<position x="-483.1" y="254.6" z="0.0" />
+			<position x="-483.8" y="235.9" z="0.0" />
+			<position x="-483.5" y="216.4" z="0.0" />
+			<position x="-482.9" y="196.3" z="0.0" />
+		</waypoints>
+		<scenarios>
+			<scenario name="Bidirectional4LaneWorkzone_10" type="Bidirectional4LaneWorkzone">
+				<trigger_point x="-451.1" y="338.7" z="0.0" yaw="233.2" />
+				<distance value="30" />
+				<speed value="50" />
+				<direction value="right" />
+				<region value="australia" />
+				<workzone_length value="23.9" />
+				<prop_type value="static.prop.cone.broken_traffic_cone_004_broken_traffic_cone_004" />
+				<trape_length value="11.9" />
+				<gap value="3" />
+			</scenario>
+		</scenarios>
+	</route>
+	<!-- original: id=25  xml=routes_town06.xml  scenario=BasicRoadwork_25  status=Failed - Agent crashed -->
+	<route id="39" town="Town04">
+		<weathers>
+			<weather route_percentage="0" cloudiness="5.0" precipitation="0.0" precipitation_deposits="0.0" wetness="0.0" wind_intensity="10.0" sun_azimuth_angle="-1.0" sun_altitude_angle="15.0" fog_density="2.0" />
+			<weather route_percentage="100" cloudiness="5.0" precipitation="0.0" precipitation_deposits="0.0" wetness="0.0" wind_intensity="10.0" sun_azimuth_angle="-1.0" sun_altitude_angle="15.0" fog_density="2.0" />
+		</weathers>
+		<waypoints>
+			<position x="-461.2" y="323.5" z="0.0" />
+			<position x="-469.5" y="307.3" z="0.0" />
+			<position x="-476.0" y="290.3" z="0.0" />
+			<position x="-480.6" y="272.6" z="0.0" />
+			<position x="-483.1" y="254.6" z="0.0" />
+			<position x="-483.8" y="235.9" z="0.0" />
+			<position x="-483.5" y="216.4" z="0.0" />
+			<position x="-482.9" y="196.3" z="0.0" />
+			<position x="-482.7" y="176.0" z="0.0" />
+			<position x="-482.6" y="156.0" z="0.0" />
+		</waypoints>
+		<scenarios>
+			<scenario name="BasicRoadwork_25" type="BasicRoadwork">
+				<trigger_point x="-469.5" y="307.3" z="0.0" yaw="246.0" />
+				<distance value="30" />
+				<speed value="40" />
+				<direction value="right" />
+				<region value="eu" />
+				<workzone_length value="23.9" />
+				<prop_type value="static.prop.cone.traffic_cone_001_traffic_cone_001" />
+				<trape_length value="11.9" />
+				<gap value="3" />
+			</scenario>
+		</scenarios>
+	</route>
+	<!-- original: id=27  xml=routes_town06.xml  scenario=FollowLeadingVehicle_BasicRoadwork_27  status=Failed - TickRuntime -->
+	<route id="40" town="Town04">
+		<weathers>
+			<weather route_percentage="0" cloudiness="5.0" precipitation="0.0" precipitation_deposits="0.0" wetness="0.0" wind_intensity="10.0" sun_azimuth_angle="-1.0" sun_altitude_angle="-90.0" fog_density="60.0" />
+			<weather route_percentage="100" cloudiness="5.0" precipitation="0.0" precipitation_deposits="0.0" wetness="0.0" wind_intensity="10.0" sun_azimuth_angle="-1.0" sun_altitude_angle="-90.0" fog_density="60.0" />
+		</weathers>
+		<waypoints>
+			<position x="-479.1" y="311.6" z="0.0" />
+			<position x="-486.0" y="293.5" z="0.0" />
+			<position x="-490.9" y="274.7" z="0.0" />
+			<position x="-493.6" y="255.5" z="0.0" />
+			<position x="-494.3" y="235.9" z="0.0" />
+			<position x="-494.0" y="216.1" z="0.0" />
+			<position x="-493.4" y="196.1" z="0.0" />
+			<position x="-493.2" y="176.0" z="0.0" />
+			<position x="-493.1" y="156.0" z="0.0" />
+			<position x="-493.0" y="136.0" z="0.0" />
+		</waypoints>
+		<scenarios>
+			<scenario name="FollowLeadingVehicle_BasicRoadwork_27" type="FollowLeadingVehicle_BasicRoadwork">
+				<trigger_point x="-486.0" y="293.5" z="0.0" yaw="252.3" />
+				<distance value="30" />
+				<speed value="60" />
+				<direction value="left" />
+				<region value="dach" />
+				<workzone_length value="23.9" />
+				<prop_type value="static.prop.block.small_road_block_003_small_road_block_003" />
+				<trape_length value="11.9" />
+				<gap value="3" />
+			</scenario>
+		</scenarios>
+	</route>
+	<!-- original: id=33  xml=routes_town06.xml  scenario=FollowLeadingVehicle_BoundaryWorkzone_33  status=Failed - TickRuntime -->
+	<route id="41" town="Town04">
+		<weathers>
+			<weather route_percentage="0" cloudiness="40.0" precipitation="100.0" precipitation_deposits="90.0" wetness="0.0" wind_intensity="100.0" sun_azimuth_angle="-1.0" sun_altitude_angle="0.0" fog_density="7.0" />
+			<weather route_percentage="100" cloudiness="40.0" precipitation="100.0" precipitation_deposits="90.0" wetness="0.0" wind_intensity="100.0" sun_azimuth_angle="-1.0" sun_altitude_angle="0.0" fog_density="7.0" />
+		</weathers>
+		<waypoints>
+			<position x="-509.5" y="68.8" z="0.0" />
+			<position x="-513.7" y="92.6" z="0.0" />
+			<position x="-513.8" y="113.1" z="0.0" />
+			<position x="-514.0" y="133.1" z="0.0" />
+			<position x="-514.1" y="153.1" z="0.0" />
+			<position x="-514.2" y="173.1" z="0.0" />
+			<position x="-514.4" y="192.9" z="0.0" />
+			<position x="-514.9" y="212.7" z="0.0" />
+			<position x="-515.3" y="233.2" z="0.0" />
+			<position x="-514.8" y="254.2" z="0.0" />
+		</waypoints>
+		<scenarios>
+			<scenario name="FollowLeadingVehicle_BoundaryWorkzone_33" type="FollowLeadingVehicle_BoundaryWorkzone">
+				<trigger_point x="-513.7" y="92.6" z="0.0" yaw="-267.8" />
+				<distance value="30" />
+				<speed value="60" />
+				<direction value="right" />
+				<region value="nordic" />
+				<workzone_length value="23.9" />
+				<prop_type value="static.prop.block.small_road_block_003_small_road_block_003" />
+				<trape_length value="11.9" />
+				<gap value="3" />
+			</scenario>
+		</scenarios>
+	</route>
+	<!-- original: id=36  xml=routes_town06.xml  scenario=FollowLeadingVehicle_Bidirectional4LaneWorkzone_36  status=Failed - TickRuntime -->
+	<route id="42" town="Town04">
+		<weathers>
+			<weather route_percentage="0" cloudiness="5.0" precipitation="0.0" precipitation_deposits="0.0" wetness="0.0" wind_intensity="10.0" sun_azimuth_angle="-1.0" sun_altitude_angle="45.0" fog_density="2.0" />
+			<weather route_percentage="100" cloudiness="5.0" precipitation="0.0" precipitation_deposits="0.0" wetness="0.0" wind_intensity="10.0" sun_azimuth_angle="-1.0" sun_altitude_angle="45.0" fog_density="2.0" />
+		</weathers>
+		<waypoints>
+			<position x="-378.7" y="404.7" z="0.0" />
+			<position x="-396.6" y="397.2" z="0.0" />
+			<position x="-413.5" y="387.7" z="0.0" />
+			<position x="-429.3" y="376.4" z="0.0" />
+			<position x="-443.7" y="363.4" z="0.0" />
+			<position x="-456.5" y="348.9" z="0.0" />
+			<position x="-467.7" y="333.0" z="0.0" />
+			<position x="-477.1" y="316.0" z="0.0" />
+			<position x="-484.5" y="298.1" z="0.0" />
+			<position x="-489.9" y="279.4" z="0.0" />
+		</waypoints>
+		<scenarios>
+			<scenario name="FollowLeadingVehicle_Bidirectional4LaneWorkzone_36" type="FollowLeadingVehicle_Bidirectional4LaneWorkzone">
+				<trigger_point x="-396.6" y="397.2" z="0.0" yaw="206.1" />
+				<distance value="30" />
+				<speed value="40" />
+				<direction value="left" />
+				<region value="eu" />
+				<workzone_length value="23.9" />
+				<prop_type value="static.prop.barrier.barrier_fence" />
+				<trape_length value="11.9" />
+				<gap value="3" />
+			</scenario>
+		</scenarios>
+	</route>
+	<!-- original: id=38  xml=routes_town06.xml  scenario=FollowLeadingVehicle_Bidirectional4LaneWorkzone_38  status=Failed - Agent crashed -->
+	<route id="43" town="Town04">
+		<weathers>
+			<weather route_percentage="0" cloudiness="5.0" precipitation="0.0" precipitation_deposits="0.0" wetness="0.0" wind_intensity="10.0" sun_azimuth_angle="-1.0" sun_altitude_angle="45.0" fog_density="50.0" />
+			<weather route_percentage="100" cloudiness="5.0" precipitation="0.0" precipitation_deposits="0.0" wetness="0.0" wind_intensity="10.0" sun_azimuth_angle="-1.0" sun_altitude_angle="45.0" fog_density="50.0" />
+		</weathers>
+		<waypoints>
+			<position x="-390.9" y="422.6" z="0.0" />
+			<position x="-370.2" y="429.4" z="0.0" />
+			<position x="-348.9" y="433.8" z="0.0" />
+			<position x="-327.3" y="435.9" z="0.0" />
+			<position x="-306.6" y="436.0" z="0.0" />
+			<position x="-286.6" y="435.9" z="0.0" />
+			<position x="-266.6" y="435.8" z="0.0" />
+			<position x="-246.6" y="435.7" z="0.0" />
+			<position x="-226.6" y="435.7" z="0.0" />
+			<position x="-206.6" y="435.6" z="0.0" />
+		</waypoints>
+		<scenarios>
+			<scenario name="FollowLeadingVehicle_Bidirectional4LaneWorkzone_38" type="FollowLeadingVehicle_Bidirectional4LaneWorkzone">
+				<trigger_point x="-370.2" y="429.4" z="0.0" yaw="15.0" />
+				<distance value="30" />
+				<speed value="40" />
+				<direction value="right" />
+				<region value="china" />
+				<workzone_length value="23.9" />
+				<prop_type value="static.prop.barrier.small.wood_road_block_small_wood_road_block_small" />
+				<trape_length value="11.9" />
+				<gap value="3" />
+			</scenario>
+		</scenarios>
+	</route>
+	<!-- original: id=8  xml=routes_town12.xml  scenario=Bidirectional4LaneWorkzone_8  status=Failed - TickRuntime -->
+	<route id="44" town="Town12">
+		<weathers>
+			<weather route_percentage="0" cloudiness="5.0" precipitation="0.0" precipitation_deposits="0.0" wetness="0.0" wind_intensity="10.0" sun_azimuth_angle="-1.0" sun_altitude_angle="45.0" fog_density="2.0" />
+			<weather route_percentage="100" cloudiness="5.0" precipitation="0.0" precipitation_deposits="0.0" wetness="0.0" wind_intensity="10.0" sun_azimuth_angle="-1.0" sun_altitude_angle="45.0" fog_density="2.0" />
+		</weathers>
+		<waypoints>
+			<position x="-1349.1" y="3100.8" z="345.5" />
+			<position x="-1329.2" y="3099.4" z="345.7" />
+			<position x="-1309.3" y="3098.4" z="346.2" />
+			<position x="-1289.4" y="3097.7" z="346.8" />
+			<position x="-1269.5" y="3097.3" z="347.6" />
+			<position x="-1249.5" y="3096.8" z="348.5" />
+			<position x="-1229.5" y="3096.4" z="349.5" />
+			<position x="-1209.5" y="3095.9" z="350.6" />
+			<position x="-1189.5" y="3095.5" z="351.7" />
+			<position x="-1169.5" y="3095.0" z="352.6" />
+		</waypoints>
+		<scenarios>
+			<scenario name="Bidirectional4LaneWorkzone_8" type="Bidirectional4LaneWorkzone">
+				<trigger_point x="-1329.2" y="3099.4" z="345.7" yaw="-3.4" />
+				<distance value="30" />
+				<speed value="50" />
+				<direction value="left" />
+				<region value="china" />
+				<workzone_length value="23.9" />
+				<prop_type value="static.prop.barrier.small.wood_road_block_xsmall_001_wood_road_block_xsmall_001" />
+				<trape_length value="11.9" />
+				<gap value="3" />
+			</scenario>
+		</scenarios>
+	</route>
+	<!-- original: id=9  xml=routes_town12.xml  scenario=Bidirectional4LaneWorkzone_9  status=Failed - TickRuntime -->
+	<route id="45" town="Town12">
+		<weathers>
+			<weather route_percentage="0" cloudiness="100.0" precipitation="100.0" precipitation_deposits="90.0" wetness="100.0" wind_intensity="100.0" sun_azimuth_angle="-1.0" sun_altitude_angle="-90.0" fog_density="3.0" />
+			<weather route_percentage="100" cloudiness="100.0" precipitation="100.0" precipitation_deposits="90.0" wetness="100.0" wind_intensity="100.0" sun_azimuth_angle="-1.0" sun_altitude_angle="-90.0" fog_density="3.0" />
+		</weathers>
+		<waypoints>
+			<position x="3110.1" y="3109.4" z="365.2" />
+			<position x="3130.1" y="3109.3" z="365.5" />
+			<position x="3150.1" y="3109.2" z="365.8" />
+			<position x="3170.1" y="3109.1" z="366.0" />
+			<position x="3190.1" y="3109.0" z="366.3" />
+			<position x="3210.1" y="3108.9" z="366.5" />
+			<position x="3230.1" y="3108.8" z="366.7" />
+			<position x="3250.1" y="3108.8" z="366.9" />
+			<position x="3270.1" y="3108.7" z="367.0" />
+			<position x="3290.1" y="3108.6" z="367.2" />
+		</waypoints>
+		<scenarios>
+			<scenario name="Bidirectional4LaneWorkzone_9" type="Bidirectional4LaneWorkzone">
+				<trigger_point x="3130.1" y="3109.3" z="365.5" yaw="-0.3" />
+				<distance value="30" />
+				<speed value="40" />
+				<direction value="left" />
+				<region value="dach" />
+				<workzone_length value="23.9" />
+				<prop_type value="static.prop.block.chipped_road_block_001_chipped_road_block_001" />
+				<trape_length value="11.9" />
+				<gap value="3" />
+			</scenario>
+		</scenarios>
+	</route>
+	<!-- original: id=10  xml=routes_town12.xml  scenario=Bidirectional4LaneWorkzone_10  status=Failed - TickRuntime -->
+	<route id="46" town="Town12">
+		<weathers>
+			<weather route_percentage="0" cloudiness="5.0" precipitation="0.0" precipitation_deposits="0.0" wetness="0.0" wind_intensity="10.0" sun_azimuth_angle="-1.0" sun_altitude_angle="-90.0" fog_density="60.0" />
+			<weather route_percentage="100" cloudiness="5.0" precipitation="0.0" precipitation_deposits="0.0" wetness="0.0" wind_intensity="10.0" sun_azimuth_angle="-1.0" sun_altitude_angle="-90.0" fog_density="60.0" />
+		</weathers>
+		<waypoints>
+			<position x="2623.4" y="3092.6" z="357.9" />
+			<position x="2603.4" y="3092.6" z="357.8" />
+			<position x="2583.4" y="3092.7" z="357.7" />
+			<position x="2563.4" y="3092.7" z="357.7" />
+			<position x="2543.4" y="3092.7" z="357.7" />
+			<position x="2523.4" y="3092.8" z="357.7" />
+			<position x="2503.4" y="3092.7" z="357.9" />
+			<position x="2483.5" y="3092.6" z="358.0" />
+			<position x="2463.5" y="3092.4" z="358.2" />
+			<position x="2443.6" y="3092.1" z="358.3" />
+		</waypoints>
+		<scenarios>
+			<scenario name="Bidirectional4LaneWorkzone_10" type="Bidirectional4LaneWorkzone">
+				<trigger_point x="2603.4" y="3092.6" z="357.8" yaw="179.9" />
+				<distance value="30" />
+				<speed value="60" />
+				<direction value="right" />
+				<region value="china" />
+				<workzone_length value="23.9" />
+				<prop_type value="static.prop.block.road_block_003_road_block_003" />
+				<trape_length value="11.9" />
+				<gap value="3" />
+			</scenario>
+		</scenarios>
+	</route>
+	<!-- original: id=11  xml=routes_town12.xml  scenario=Bidirectional4LaneWorkzone_11  status=Failed - TickRuntime -->
+	<route id="47" town="Town12">
+		<weathers>
+			<weather route_percentage="0" cloudiness="100.0" precipitation="100.0" precipitation_deposits="90.0" wetness="0.0" wind_intensity="100.0" sun_azimuth_angle="-1.0" sun_altitude_angle="45.0" fog_density="7.0" />
+			<weather route_percentage="100" cloudiness="100.0" precipitation="100.0" precipitation_deposits="90.0" wetness="0.0" wind_intensity="100.0" sun_azimuth_angle="-1.0" sun_altitude_angle="45.0" fog_density="7.0" />
+		</weathers>
+		<waypoints>
+			<position x="2328.0" y="3113.5" z="358.0" />
+			<position x="2348.0" y="3114.2" z="358.2" />
+			<position x="2368.0" y="3114.9" z="358.4" />
+			<position x="2388.1" y="3115.4" z="358.4" />
+			<position x="2408.1" y="3115.9" z="358.4" />
+			<position x="2428.2" y="3116.4" z="358.4" />
+			<position x="2448.2" y="3116.7" z="358.3" />
+			<position x="2468.3" y="3117.0" z="358.2" />
+			<position x="2488.3" y="3117.2" z="358.0" />
+			<position x="2508.4" y="3117.3" z="357.8" />
+		</waypoints>
+		<scenarios>
+			<scenario name="Bidirectional4LaneWorkzone_11" type="Bidirectional4LaneWorkzone">
+				<trigger_point x="2348.0" y="3114.2" z="358.2" yaw="2.0" />
+				<distance value="30" />
+				<speed value="60" />
+				<direction value="right" />
+				<region value="us" />
+				<workzone_length value="23.9" />
+				<prop_type value="static.prop.cone.traffic_cone_003_traffic_cone_003" />
+				<trape_length value="11.9" />
+				<gap value="3" />
+			</scenario>
+		</scenarios>
+	</route>
+	<!-- original: id=12  xml=routes_town12.xml  scenario=DoubleLaneClosure_12  status=Failed - Agent crashed -->
+	<route id="48" town="Town12">
+		<weathers>
+			<weather route_percentage="0" cloudiness="60.0" precipitation="30.0" precipitation_deposits="50.0" wetness="60.0" wind_intensity="30.0" sun_azimuth_angle="-1.0" sun_altitude_angle="-90.0" fog_density="3.0" />
+			<weather route_percentage="100" cloudiness="60.0" precipitation="30.0" precipitation_deposits="50.0" wetness="60.0" wind_intensity="30.0" sun_azimuth_angle="-1.0" sun_altitude_angle="-90.0" fog_density="3.0" />
+		</weathers>
+		<waypoints>
+			<position x="-1061.2" y="3092.6" z="356.1" />
+			<position x="-1041.2" y="3092.2" z="356.4" />
+			<position x="-1021.2" y="3091.7" z="356.6" />
+			<position x="-1001.2" y="3091.3" z="356.6" />
+			<position x="-981.3" y="3090.9" z="356.5" />
+			<position x="-961.4" y="3091.2" z="356.3" />
+			<position x="-941.4" y="3091.7" z="356.0" />
+			<position x="-921.4" y="3092.1" z="355.5" />
+			<position x="-901.4" y="3092.6" z="355.0" />
+			<position x="-881.4" y="3093.0" z="354.4" />
+		</waypoints>
+		<scenarios>
+			<scenario name="DoubleLaneClosure_12" type="DoubleLaneClosure">
+				<trigger_point x="-1041.2" y="3092.2" z="356.4" yaw="-1.3" />
+				<distance value="30" />
+				<speed value="50" />
+				<direction value="left" />
+				<region value="dach" />
+				<workzone_length value="23.9" />
+				<prop_type value="static.prop.cone.traffic_cone_003_traffic_cone_003" />
+				<trape_length value="11.9" />
+				<gap value="3" />
+			</scenario>
+		</scenarios>
+	</route>
+	<!-- original: id=36  xml=routes_town12.xml  scenario=FollowLeadingVehicle_Bidirectional4LaneWorkzone_36  status=Failed - TickRuntime -->
+	<route id="49" town="Town12">
+		<weathers>
+			<weather route_percentage="0" cloudiness="40.0" precipitation="100.0" precipitation_deposits="90.0" wetness="0.0" wind_intensity="100.0" sun_azimuth_angle="-1.0" sun_altitude_angle="0.0" fog_density="7.0" />
+			<weather route_percentage="100" cloudiness="40.0" precipitation="100.0" precipitation_deposits="90.0" wetness="0.0" wind_intensity="100.0" sun_azimuth_angle="-1.0" sun_altitude_angle="0.0" fog_density="7.0" />
+		</weathers>
+		<waypoints>
+			<position x="1824.0" y="3084.5" z="359.2" />
+			<position x="1804.0" y="3084.5" z="359.6" />
+			<position x="1784.0" y="3084.5" z="360.0" />
+			<position x="1764.0" y="3084.5" z="360.4" />
+			<position x="1744.0" y="3084.6" z="360.8" />
+			<position x="1724.0" y="3084.6" z="361.2" />
+			<position x="1704.0" y="3084.6" z="361.5" />
+			<position x="1684.0" y="3084.6" z="361.9" />
+			<position x="1664.0" y="3084.7" z="362.2" />
+			<position x="1644.0" y="3084.7" z="362.6" />
+		</waypoints>
+		<scenarios>
+			<scenario name="FollowLeadingVehicle_Bidirectional4LaneWorkzone_36" type="FollowLeadingVehicle_Bidirectional4LaneWorkzone">
+				<trigger_point x="1804.0" y="3084.5" z="359.6" yaw="179.9" />
+				<distance value="30" />
+				<speed value="60" />
+				<direction value="left" />
+				<region value="australia" />
+				<workzone_length value="23.9" />
+				<prop_type value="static.prop.cone.trafficcone01" />
+				<trape_length value="11.9" />
+				<gap value="3" />
+			</scenario>
+		</scenarios>
+	</route>
+	<!-- original: id=53  xml=routes_town12.xml  scenario=FollowLeadingVehicle_InteriorLaneClosure_53  status=Failed - Agent crashed -->
+	<route id="50" town="Town12">
+		<weathers>
+			<weather route_percentage="0" cloudiness="60.0" precipitation="60.0" precipitation_deposits="60.0" wetness="0.0" wind_intensity="60.0" sun_azimuth_angle="-1.0" sun_altitude_angle="45.0" fog_density="3.0" />
+			<weather route_percentage="100" cloudiness="60.0" precipitation="60.0" precipitation_deposits="60.0" wetness="0.0" wind_intensity="60.0" sun_azimuth_angle="-1.0" sun_altitude_angle="45.0" fog_density="3.0" />
+		</weathers>
+		<waypoints>
+			<position x="1389.0" y="3085.0" z="363.7" />
+			<position x="1369.0" y="3085.0" z="363.4" />
+			<position x="1349.0" y="3085.0" z="363.2" />
+			<position x="1329.0" y="3085.0" z="363.5" />
+			<position x="1309.0" y="3085.1" z="364.0" />
+			<position x="1289.0" y="3085.1" z="364.6" />
+			<position x="1269.0" y="3085.1" z="365.1" />
+			<position x="1249.0" y="3085.1" z="365.5" />
+			<position x="1229.0" y="3085.1" z="365.7" />
+			<position x="1209.0" y="3085.2" z="365.7" />
+		</waypoints>
+		<scenarios>
+			<scenario name="FollowLeadingVehicle_InteriorLaneClosure_53" type="FollowLeadingVehicle_InteriorLaneClosure">
+				<trigger_point x="1369.0" y="3085.0" z="363.4" yaw="179.9" />
+				<distance value="30" />
+				<speed value="50" />
+				<direction value="left" />
+				<region value="dach" />
+				<workzone_length value="23.9" />
+				<prop_type value="static.prop.barrier.small.wood_road_block_small_008_wood_road_block_small_008" />
+				<trape_length value="11.9" />
+				<gap value="3" />
+			</scenario>
+		</scenarios>
+	</route>
+	<!-- original: id=0  xml=routes_town13.xml  scenario=BasicRoadwork_0  status=Failed - TickRuntime -->
+	<route id="51" town="Town13">
+		<weathers>
+			<weather route_percentage="0" cloudiness="80.0" precipitation="0.0" precipitation_deposits="50.0" wetness="20.0" wind_intensity="10.0" sun_azimuth_angle="-1.0" sun_altitude_angle="45.0" fog_density="3.0" />
+			<weather route_percentage="100" cloudiness="80.0" precipitation="0.0" precipitation_deposits="50.0" wetness="20.0" wind_intensity="10.0" sun_azimuth_angle="-1.0" sun_altitude_angle="45.0" fog_density="3.0" />
+		</weathers>
+		<waypoints>
+			<position x="1273.8" y="1134.3" z="148.7" />
+			<position x="1272.9" y="1114.3" z="148.7" />
+			<position x="1272.0" y="1094.3" z="148.7" />
+			<position x="1271.1" y="1074.3" z="148.7" />
+			<position x="1270.4" y="1054.4" z="148.7" />
+			<position x="1269.7" y="1034.4" z="148.7" />
+			<position x="1269.1" y="1014.4" z="148.7" />
+			<position x="1268.5" y="994.5" z="148.7" />
+			<position x="1268.1" y="974.5" z="148.7" />
+			<position x="1267.7" y="954.5" z="148.7" />
+		</waypoints>
+		<scenarios>
+			<scenario name="BasicRoadwork_0" type="BasicRoadwork">
+				<trigger_point x="1272.9" y="1114.3" z="148.7" yaw="267.4" />
+				<distance value="30" />
+				<speed value="60" />
+				<direction value="left" />
+				<region value="us" />
+				<workzone_length value="23.9" />
+				<prop_type value="static.prop.block.small_road_block_005_small_road_block_005" />
+				<trape_length value="11.9" />
+				<gap value="3" />
+			</scenario>
+		</scenarios>
+	</route>
+	<!-- original: id=1  xml=routes_town13.xml  scenario=BasicRoadwork_1  status=Failed - TickRuntime -->
+	<route id="52" town="Town13">
+		<weathers>
+			<weather route_percentage="0" cloudiness="100.0" precipitation="100.0" precipitation_deposits="90.0" wetness="0.0" wind_intensity="100.0" sun_azimuth_angle="-1.0" sun_altitude_angle="45.0" fog_density="7.0" />
+			<weather route_percentage="100" cloudiness="100.0" precipitation="100.0" precipitation_deposits="90.0" wetness="0.0" wind_intensity="100.0" sun_azimuth_angle="-1.0" sun_altitude_angle="45.0" fog_density="7.0" />
+		</weathers>
+		<waypoints>
+			<position x="1275.4" y="1174.3" z="148.7" />
+			<position x="1274.6" y="1154.3" z="148.7" />
+			<position x="1273.8" y="1134.3" z="148.7" />
+			<position x="1272.9" y="1114.3" z="148.7" />
+			<position x="1272.0" y="1094.3" z="148.7" />
+			<position x="1271.1" y="1074.3" z="148.7" />
+			<position x="1270.4" y="1054.4" z="148.7" />
+			<position x="1269.7" y="1034.4" z="148.7" />
+			<position x="1269.1" y="1014.4" z="148.7" />
+			<position x="1268.5" y="994.5" z="148.7" />
+		</waypoints>
+		<scenarios>
+			<scenario name="BasicRoadwork_1" type="BasicRoadwork">
+				<trigger_point x="1274.6" y="1154.3" z="148.7" yaw="267.8" />
+				<distance value="30" />
+				<speed value="50" />
+				<direction value="left" />
+				<region value="australia" />
+				<workzone_length value="23.9" />
+				<prop_type value="static.prop.cone.traffic_cone_traffic_cone" />
+				<trape_length value="11.9" />
+				<gap value="3" />
+			</scenario>
+		</scenarios>
+	</route>
+	<!-- original: id=8  xml=routes_town13.xml  scenario=Bidirectional4LaneWorkzone_8  status=Failed - TickRuntime -->
+	<route id="53" town="Town13">
+		<weathers>
+			<weather route_percentage="0" cloudiness="60.0" precipitation="60.0" precipitation_deposits="60.0" wetness="0.0" wind_intensity="60.0" sun_azimuth_angle="-1.0" sun_altitude_angle="45.0" fog_density="3.0" />
+			<weather route_percentage="100" cloudiness="60.0" precipitation="60.0" precipitation_deposits="60.0" wetness="0.0" wind_intensity="60.0" sun_azimuth_angle="-1.0" sun_altitude_angle="45.0" fog_density="3.0" />
+		</weathers>
+		<waypoints>
+			<position x="2406.9" y="5136.1" z="172.9" />
+			<position x="2406.2" y="5156.1" z="172.6" />
+			<position x="2405.6" y="5176.1" z="172.4" />
+			<position x="2405.0" y="5196.1" z="172.1" />
+			<position x="2404.3" y="5216.0" z="171.9" />
+			<position x="2403.7" y="5236.0" z="171.6" />
+			<position x="2403.0" y="5256.0" z="171.4" />
+			<position x="2402.4" y="5276.0" z="171.2" />
+			<position x="2401.8" y="5296.0" z="171.0" />
+			<position x="2401.1" y="5316.0" z="170.8" />
+		</waypoints>
+		<scenarios>
+			<scenario name="Bidirectional4LaneWorkzone_8" type="Bidirectional4LaneWorkzone">
+				<trigger_point x="2406.2" y="5156.1" z="172.6" yaw="91.8" />
+				<distance value="30" />
+				<speed value="50" />
+				<direction value="left" />
+				<region value="dach" />
+				<workzone_length value="23.9" />
+				<prop_type value="static.prop.barrier.small.wood_road_block_small_wood_road_block_small" />
+				<trape_length value="11.9" />
+				<gap value="3" />
+			</scenario>
+		</scenarios>
+	</route>
+	<!-- original: id=10  xml=routes_town13.xml  scenario=Bidirectional4LaneWorkzone_10  status=Failed - TickRuntime -->
+	<route id="54" town="Town13">
+		<weathers>
+			<weather route_percentage="0" cloudiness="100.0" precipitation="50.0" precipitation_deposits="100.0" wetness="80.0" wind_intensity="80.0" sun_azimuth_angle="-1.0" sun_altitude_angle="45.0" fog_density="10.0" />
+			<weather route_percentage="100" cloudiness="100.0" precipitation="50.0" precipitation_deposits="100.0" wetness="80.0" wind_intensity="80.0" sun_azimuth_angle="-1.0" sun_altitude_angle="45.0" fog_density="10.0" />
+		</weathers>
+		<waypoints>
+			<position x="2408.0" y="4881.0" z="176.8" />
+			<position x="2407.4" y="4901.0" z="176.5" />
+			<position x="2406.7" y="4921.0" z="176.2" />
+			<position x="2406.1" y="4941.0" z="175.8" />
+			<position x="2405.5" y="4961.0" z="175.5" />
+			<position x="2404.8" y="4980.9" z="175.2" />
+			<position x="2404.2" y="5000.9" z="174.9" />
+			<position x="2403.5" y="5020.9" z="174.6" />
+			<position x="2402.9" y="5040.9" z="174.3" />
+			<position x="2402.3" y="5060.9" z="174.0" />
+		</waypoints>
+		<scenarios>
+			<scenario name="Bidirectional4LaneWorkzone_10" type="Bidirectional4LaneWorkzone">
+				<trigger_point x="2407.4" y="4901.0" z="176.5" yaw="91.8" />
+				<distance value="30" />
+				<speed value="60" />
+				<direction value="right" />
+				<region value="us" />
+				<workzone_length value="23.9" />
+				<prop_type value="static.prop.block.small_road_block_small_road_block" />
+				<trape_length value="11.9" />
+				<gap value="3" />
+			</scenario>
+		</scenarios>
+	</route>
+	<!-- original: id=11  xml=routes_town13.xml  scenario=Bidirectional4LaneWorkzone_11  status=Failed - TickRuntime -->
+	<route id="55" town="Town13">
+		<weathers>
+			<weather route_percentage="0" cloudiness="40.0" precipitation="0.0" precipitation_deposits="50.0" wetness="0.0" wind_intensity="10.0" sun_azimuth_angle="-1.0" sun_altitude_angle="15.0" fog_density="2.0" />
+			<weather route_percentage="100" cloudiness="40.0" precipitation="0.0" precipitation_deposits="50.0" wetness="0.0" wind_intensity="10.0" sun_azimuth_angle="-1.0" sun_altitude_angle="15.0" fog_density="2.0" />
+		</weathers>
+		<waypoints>
+			<position x="1252.4" y="1040.0" z="148.7" />
+			<position x="1253.1" y="1060.0" z="148.7" />
+			<position x="1253.9" y="1080.0" z="148.7" />
+			<position x="1254.7" y="1100.1" z="148.7" />
+			<position x="1255.7" y="1120.1" z="148.7" />
+			<position x="1256.5" y="1140.0" z="148.7" />
+			<position x="1257.3" y="1159.9" z="148.7" />
+			<position x="1258.0" y="1179.9" z="148.7" />
+			<position x="1258.7" y="1199.8" z="148.7" />
+			<position x="1259.2" y="1219.7" z="148.8" />
+		</waypoints>
+		<scenarios>
+			<scenario name="Bidirectional4LaneWorkzone_11" type="Bidirectional4LaneWorkzone">
+				<trigger_point x="1253.1" y="1060.0" z="148.7" yaw="87.8" />
+				<distance value="30" />
+				<speed value="50" />
+				<direction value="right" />
+				<region value="australia" />
+				<workzone_length value="23.9" />
+				<prop_type value="static.prop.barrier.small.wood_road_block_small_008_wood_road_block_small_008" />
+				<trape_length value="11.9" />
+				<gap value="3" />
+			</scenario>
+		</scenarios>
+	</route>
+	<!-- original: id=20  xml=routes_town13.xml  scenario=InteriorLaneClosure_20  status=Failed - TickRuntime -->
+	<route id="56" town="Town13">
+		<weathers>
+			<weather route_percentage="0" cloudiness="20.0" precipitation="30.0" precipitation_deposits="50.0" wetness="0.0" wind_intensity="30.0" sun_azimuth_angle="-1.0" sun_altitude_angle="45.0" fog_density="3.0" />
+			<weather route_percentage="100" cloudiness="20.0" precipitation="30.0" precipitation_deposits="50.0" wetness="0.0" wind_intensity="30.0" sun_azimuth_angle="-1.0" sun_altitude_angle="45.0" fog_density="3.0" />
+		</weathers>
+		<waypoints>
+			<position x="2407.8" y="5436.3" z="169.7" />
+			<position x="2408.4" y="5416.3" z="169.9" />
+			<position x="2409.1" y="5396.3" z="170.1" />
+			<position x="2409.7" y="5376.3" z="170.2" />
+			<position x="2410.4" y="5356.3" z="170.4" />
+			<position x="2411.0" y="5336.3" z="170.6" />
+			<position x="2411.6" y="5316.3" z="170.8" />
+			<position x="2412.3" y="5296.3" z="171.0" />
+			<position x="2412.9" y="5276.4" z="171.2" />
+			<position x="2413.5" y="5256.4" z="171.4" />
+		</waypoints>
+		<scenarios>
+			<scenario name="InteriorLaneClosure_20" type="InteriorLaneClosure">
+				<trigger_point x="2408.4" y="5416.3" z="169.9" yaw="271.8" />
+				<distance value="30" />
+				<speed value="60" />
+				<direction value="left" />
+				<region value="eu" />
+				<workzone_length value="23.9" />
+				<prop_type value="static.prop.cone.traffic_cone_002_traffic_cone_002" />
+				<trape_length value="11.9" />
+				<gap value="3" />
+			</scenario>
+		</scenarios>
+	</route>
+	<!-- original: id=36  xml=routes_town13.xml  scenario=FollowLeadingVehicle_Bidirectional4LaneWorkzone_36  status=Failed - TickRuntime -->
+	<route id="57" town="Town13">
+		<weathers>
+			<weather route_percentage="0" cloudiness="5.0" precipitation="0.0" precipitation_deposits="0.0" wetness="0.0" wind_intensity="10.0" sun_azimuth_angle="-1.0" sun_altitude_angle="90.0" fog_density="2.0" />
+			<weather route_percentage="100" cloudiness="5.0" precipitation="0.0" precipitation_deposits="0.0" wetness="0.0" wind_intensity="10.0" sun_azimuth_angle="-1.0" sun_altitude_angle="90.0" fog_density="2.0" />
+		</weathers>
+		<waypoints>
+			<position x="906.6" y="-401.6" z="148.8" />
+			<position x="917.9" y="-385.2" z="148.7" />
+			<position x="929.0" y="-368.6" z="148.7" />
+			<position x="940.0" y="-352.0" z="148.6" />
+			<position x="950.8" y="-335.2" z="148.6" />
+			<position x="961.5" y="-318.3" z="148.6" />
+			<position x="971.9" y="-301.3" z="148.5" />
+			<position x="982.2" y="-284.3" z="148.5" />
+			<position x="992.3" y="-267.1" z="148.5" />
+			<position x="1002.3" y="-249.8" z="148.5" />
+		</waypoints>
+		<scenarios>
+			<scenario name="FollowLeadingVehicle_Bidirectional4LaneWorkzone_36" type="FollowLeadingVehicle_Bidirectional4LaneWorkzone">
+				<trigger_point x="917.9" y="-385.2" z="148.7" yaw="55.7" />
+				<distance value="30" />
+				<speed value="50" />
+				<direction value="left" />
+				<region value="us" />
+				<workzone_length value="23.9" />
+				<prop_type value="static.prop.barrier.small.barrier_001_barrier" />
+				<trape_length value="11.9" />
+				<gap value="3" />
+			</scenario>
+		</scenarios>
+	</route>
+	<!-- original: id=39  xml=routes_town13.xml  scenario=FollowLeadingVehicle_Bidirectional4LaneWorkzone_39  status=Failed - TickRuntime -->
+	<route id="58" town="Town13">
+		<weathers>
+			<weather route_percentage="0" cloudiness="40.0" precipitation="0.0" precipitation_deposits="50.0" wetness="0.0" wind_intensity="10.0" sun_azimuth_angle="-1.0" sun_altitude_angle="-90.0" fog_density="2.0" />
+			<weather route_percentage="100" cloudiness="40.0" precipitation="0.0" precipitation_deposits="50.0" wetness="0.0" wind_intensity="10.0" sun_azimuth_angle="-1.0" sun_altitude_angle="-90.0" fog_density="2.0" />
+		</weathers>
+		<waypoints>
+			<position x="2399.2" y="5155.9" z="172.6" />
+			<position x="2398.6" y="5175.8" z="172.4" />
+			<position x="2398.0" y="5195.8" z="172.1" />
+			<position x="2397.3" y="5215.8" z="171.9" />
+			<position x="2396.7" y="5235.8" z="171.6" />
+			<position x="2396.1" y="5255.8" z="171.4" />
+			<position x="2395.4" y="5275.8" z="171.2" />
+			<position x="2394.8" y="5295.8" z="171.0" />
+			<position x="2394.1" y="5315.8" z="170.8" />
+			<position x="2393.5" y="5335.8" z="170.6" />
+		</waypoints>
+		<scenarios>
+			<scenario name="FollowLeadingVehicle_Bidirectional4LaneWorkzone_39" type="FollowLeadingVehicle_Bidirectional4LaneWorkzone">
+				<trigger_point x="2398.6" y="5175.8" z="172.4" yaw="91.8" />
+				<distance value="30" />
+				<speed value="50" />
+				<direction value="right" />
+				<region value="nordic" />
+				<workzone_length value="23.9" />
+				<prop_type value="static.prop.barrier.small.wood_road_block_xsmall_001_wood_road_block_xsmall_001" />
+				<trape_length value="11.9" />
+				<gap value="3" />
+			</scenario>
+		</scenarios>
+	</route>
+	<!-- original: id=49  xml=routes_town13.xml  scenario=FollowingLeadingVehicle_ThreeLaneShift_49  status=Failed - TickRuntime -->
+	<route id="59" town="Town13">
+		<weathers>
+			<weather route_percentage="0" cloudiness="5.0" precipitation="0.0" precipitation_deposits="0.0" wetness="0.0" wind_intensity="10.0" sun_azimuth_angle="-1.0" sun_altitude_angle="-90.0" fog_density="60.0" />
+			<weather route_percentage="100" cloudiness="5.0" precipitation="0.0" precipitation_deposits="0.0" wetness="0.0" wind_intensity="10.0" sun_azimuth_angle="-1.0" sun_altitude_angle="-90.0" fog_density="60.0" />
+		</weathers>
+		<waypoints>
+			<position x="1212.2" y="251.4" z="148.5" />
+			<position x="1207.4" y="231.9" z="148.5" />
+			<position x="1202.3" y="212.5" z="148.4" />
+			<position x="1197.1" y="193.1" z="148.4" />
+			<position x="1191.7" y="173.8" z="148.4" />
+			<position x="1186.0" y="154.6" z="148.4" />
+			<position x="1180.2" y="135.4" z="148.4" />
+			<position x="1174.2" y="116.3" z="148.4" />
+			<position x="1168.0" y="97.2" z="148.4" />
+			<position x="1161.6" y="78.2" z="148.4" />
+		</waypoints>
+		<scenarios>
+			<scenario name="FollowingLeadingVehicle_ThreeLaneShift_49" type="FollowingLeadingVehicle_ThreeLaneShift">
+				<trigger_point x="1207.4" y="231.9" z="148.5" yaw="255.7" />
+				<distance value="30" />
+				<speed value="40" />
+				<direction value="left" />
+				<region value="eu" />
+				<workzone_length value="23.9" />
+				<prop_type value="static.prop.cone.warningreflectolight_blackred" />
+				<trape_length value="11.9" />
+				<gap value="3" />
+			</scenario>
+		</scenarios>
+	</route>
+	<!-- original: id=53  xml=routes_town13.xml  scenario=FollowLeadingVehicle_InteriorLaneClosure_53  status=Failed - TickRuntime -->
+	<route id="60" town="Town13">
+		<weathers>
+			<weather route_percentage="0" cloudiness="40.0" precipitation="100.0" precipitation_deposits="90.0" wetness="0.0" wind_intensity="100.0" sun_azimuth_angle="-1.0" sun_altitude_angle="0.0" fog_density="7.0" />
+			<weather route_percentage="100" cloudiness="40.0" precipitation="100.0" precipitation_deposits="90.0" wetness="0.0" wind_intensity="100.0" sun_azimuth_angle="-1.0" sun_altitude_angle="0.0" fog_density="7.0" />
+		</weathers>
+		<waypoints>
+			<position x="1273.0" y="1686.5" z="148.6" />
+			<position x="1273.3" y="1666.5" z="148.6" />
+			<position x="1273.7" y="1646.5" z="148.7" />
+			<position x="1274.0" y="1626.5" z="148.7" />
+			<position x="1274.4" y="1606.5" z="148.7" />
+			<position x="1274.7" y="1586.5" z="148.7" />
+			<position x="1275.1" y="1566.5" z="148.7" />
+			<position x="1275.4" y="1546.5" z="148.7" />
+			<position x="1275.8" y="1526.5" z="148.7" />
+			<position x="1276.2" y="1506.5" z="148.7" />
+		</waypoints>
+		<scenarios>
+			<scenario name="FollowLeadingVehicle_InteriorLaneClosure_53" type="FollowLeadingVehicle_InteriorLaneClosure">
+				<trigger_point x="1273.3" y="1666.5" z="148.6" yaw="271.0" />
+				<distance value="30" />
+				<speed value="40" />
+				<direction value="left" />
+				<region value="dach" />
+				<workzone_length value="23.9" />
+				<prop_type value="static.prop.block.small_road_block_005_small_road_block_005" />
+				<trape_length value="11.9" />
+				<gap value="3" />
+			</scenario>
+		</scenarios>
+	</route>
+</routes>

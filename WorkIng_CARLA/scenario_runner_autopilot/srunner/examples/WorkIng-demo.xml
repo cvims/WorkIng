@@ -1,0 +1,186 @@
+<?xml version="1.0"?>
+<scenarios>
+    <scenario name="BasicRoadwork_1" type="BasicRoadwork" town="Town04">
+        <trape_length value="20"/>
+        <distance value="10" />
+        <direction value="right" />
+        <speed value="53" />
+        <ego_vehicle x="414.1" y="-229.6" yaw="270.6" z="0.0" model="vehicle.lincoln.mkz_2017"/>
+        <prop_class value="cone"/>
+    </scenario>
+    <scenario name="BasicRoadwork_2" type="BasicRoadwork" town="Town04">
+        <trape_length value="20"/>
+        <distance value="10" />
+        <direction value="left" />
+        <speed value="53" />
+        <region value="us"/>
+        <ego_vehicle x="403.6" y="-228.2" yaw="270.6" z="0.0" model="vehicle.lincoln.mkz_2017"/>
+    </scenario>
+
+    <scenario name="FollowLeadingVehicle_BasicRoadwork_1" type="FollowLeadingVehicle_BasicRoadwork" town="Town04">
+        <trape_length value="20"/>
+        <distance value="32" />
+        <direction value="right" />
+        <speed value="40" />
+        <!-- <vehicle_type value="vehicle.carlamotors.european_hgv" /> -->
+        <prop_type value="static.prop.streetbarrier"/>
+        <ego_vehicle x="414.1" y="-229.6" yaw="270.6" z="0.0" model="vehicle.lincoln.mkz_2017"/>
+    </scenario>
+    <scenario name="FollowLeadingVehicle_BasicRoadwork_2" type="FollowLeadingVehicle_BasicRoadwork" town="Town12">
+        <trape_length value="20"/>
+        <distance value="10" />
+        <direction value="left" />
+        <speed value="10" />
+        <ego_vehicle x="403.6" y="-228.2" yaw="270.6" z="0.0" model="vehicle.lincoln.mkz_2017"/>
+    </scenario>
+    <scenario name="DoubleLaneClosure_1" type="DoubleLaneClosure" town="Town04">
+        <trape_length value="5"/>
+        <distance value="10" />
+        <direction value="right" />
+        <speed value="53" />
+        <prop_type value="static.prop.barrier_006_pastic_jersey_baricade_red" />
+        <ego_vehicle x="-510.5" y="283.2" yaw="77.4" z="0.0" model="vehicle.lincoln.mkz_2017"/>
+    </scenario>
+    <scenario name="DoubleLaneClosure_2" type="DoubleLaneClosure" town="Town04">
+        <trape_length value="5"/>
+        <distance value="10" />
+        <direction value="left" />
+        <speed value="53" />
+        <ego_vehicle x="403.6" y="-228.2" yaw="270.6" z="0.0" model="vehicle.lincoln.mkz_2017"/>
+    </scenario>
+    <scenario name="ThreeLaneShift_1" type="ThreeLaneShift" town="Town04">
+        <trape_length value="20"/>
+        <distance value="10" />
+        <direction value="right" />
+        <speed value="53" />
+        <ego_vehicle x="414.1" y="-229.6" yaw="270.6" z="0.0" model="vehicle.lincoln.mkz_2017"/>
+    </scenario>
+    <scenario name="ThreeLaneShift_2" type="ThreeLaneShift" town="Town04">
+        <trape_length value="5"/>
+        <distance value="10" />
+        <direction value="left" />
+        <vehicle_position value="right"/>
+        <speed value="53" />
+        <ego_vehicle x="403.6" y="-228.2" yaw="270.6" z="0.0" model="vehicle.lincoln.mkz_2017"/>
+    </scenario>
+    <scenario name="ThreeLaneShift_3" type="ThreeLaneShift" town="Town04">
+        <trape_length value="5"/>
+        <distance value="10" />
+        <direction value="right" />
+        <vehicle_position value="middle"/>
+        <speed value="53" />
+        <ego_vehicle x="140.4" y="35.2" yaw="1.0" z="9.7" model="vehicle.lincoln.mkz_2017"/>
+    </scenario>
+    <scenario name="VehicleCutIn_ThreeLaneShift_1" type="VehicleCutIn_ThreeLaneShift" town="Town04">
+        <trape_length value="20"/>
+        <distance value="10" />
+        <direction value="right" />
+        <speed value="53" />
+        <ego_vehicle x="414.1" y="-229.6" yaw="270.6" z="0.0" model="vehicle.lincoln.mkz_2017"/>
+    </scenario>
+    <scenario name="VehicleCutIn_ThreeLaneShift_2" type="VehicleCutIn_ThreeLaneShift" town="Town04">
+        <trape_length value="5"/>
+        <distance value="10" />
+        <direction value="right" />
+        <vehicle_position value="middle"/>
+        <npc_position value="left"/>
+        <speed value="53" />
+        <ego_vehicle x="140.4" y="35.2" yaw="1.0" z="9.7" model="vehicle.lincoln.mkz_2017"/>
+    </scenario>
+    <scenario name="FollowingLeadingVehicle_ThreeLaneShift_1" type="FollowingLeadingVehicle_ThreeLaneShift" town="Town04">
+        <trape_length value="5"/>
+        <distance value="10" />
+        <direction value="right" />
+        <vehicle_position value="middle"/>
+        <npc_position value="left"/>
+        <speed value="10" />
+        <ego_vehicle x="140.4" y="35.2" yaw="1.0" z="9.7" model="vehicle.lincoln.mkz_2017"/>
+    </scenario>
+    <scenario name="InteriorLaneClosure_1" type="InteriorLaneClosure" town="Town04">
+        <trape_length value="20"/>
+        <distance value="10" />
+        <direction value="right" />
+        <speed value="53" />
+        <ego_vehicle x="414.1" y="-229.6" yaw="270.6" z="0.0" model="vehicle.lincoln.mkz_2017"/>
+    </scenario>
+    <scenario name="InteriorLaneClosure_2" type="InteriorLaneClosure" town="Town04">
+        <trape_length value="20"/>
+        <distance value="10" />
+        <direction value="left" />
+        <speed value="53" />
+        <ego_vehicle x="403.6" y="-228.2" yaw="270.6" z="0.0" model="vehicle.lincoln.mkz_2017"/>
+    </scenario>
+    <scenario name="BoundaryWorkzone_1" type="BoundaryWorkzone" town="Town04">
+        <trape_length value="20"/>
+        <distance value="10" />
+        <direction value="right" />
+        <speed value="53" />
+        <gap value="1.5" />
+        <ego_vehicle x="414.1" y="-229.6" yaw="270.6" z="0.0" model="vehicle.lincoln.mkz_2017"/>
+    </scenario>
+    <scenario name="BoundaryWorkzone_2" type="BoundaryWorkzone" town="Town04">
+        <trape_length value="20"/>
+        <distance value="10" />
+        <direction value="left" />
+        <speed value="53" />
+        <ego_vehicle x="403.6" y="-228.2" yaw="270.6" z="0.0" model="vehicle.lincoln.mkz_2017"/>
+    </scenario>
+    <scenario name="FollowLeadingVehicle_BoundaryWorkzone_1" type="FollowLeadingVehicle_BoundaryWorkzone" town="Town04">
+        <trape_length value="20"/>
+        <distance value="10" />
+        <direction value="right" />
+        <speed value="30" />
+        <draw_wps value="true" />
+        <ego_vehicle x="-510.5" y="283.2" yaw="77.4" z="0.0" model="vehicle.lincoln.mkz_2017"/>
+    </scenario>
+    <scenario name="FollowLeadingVehicle_BoundaryWorkzone_2" type="FollowLeadingVehicle_BoundaryWorkzone" town="Town04">
+        <trape_length value="20"/>
+        <distance value="10" />
+        <direction value="left" />
+        <speed value="30" />
+        <ego_vehicle x="403.6" y="-228.2" yaw="270.6" z="0.0" model="vehicle.lincoln.mkz_2017"/>
+    </scenario> 
+    <scenario name="Bidirectional4LaneWorkzone_1" type="Bidirectional4LaneWorkzone" town="Town04">
+        <trape_length value="20"/>
+        <distance value="10" />
+        <direction value="right" />
+        <speed value="10" />
+        <ego_vehicle x="-510.5" y="283.2" yaw="77.4" z="0.0" model="vehicle.lincoln.mkz_2017"/>
+    </scenario>
+    <scenario name="FollowLeadingVehicle_Bidirectional4LaneWorkzone_1" type="FollowLeadingVehicle_Bidirectional4LaneWorkzone" town="Town04">
+        <trape_length value="20"/>
+        <distance value="30" />
+        <direction value="right" />
+        <speed value="30" />
+        <gap value="6" />
+        <prop_type value="static.prop.streetbarrier"/>
+        <ego_vehicle x="414.1" y="-229.6" z="0" yaw="270.6" model="vehicle.lincoln.mkz_2017"/>
+    </scenario>
+    <scenario name="FollowLeadingVehicle_DoubleLaneClosure_1" type="FollowLeadingVehicle_DoubleLaneClosure" town="Town04">
+        <trape_length value="20"/>
+        <distance value="30" />
+        <direction value="right" />
+        <speed value="10" />
+        <ego_vehicle x="-510.5" y="283.2" yaw="77.4" z="0.0" model="vehicle.lincoln.mkz_2017"/>
+    </scenario>
+    <scenario name="FollowLeadingVehicle_InteriorLaneClosure_1" type="FollowLeadingVehicle_InteriorLaneClosure" town="Town04">
+        <trape_length value="20"/>
+        <distance value="32" />
+        <direction value="right" />
+        <speed value="60" />
+        <prop_type value="static.prop.streetbarrier"/>
+        <ego_vehicle x="414.1" y="-229.6" z="0" yaw="270.6" model="vehicle.lincoln.mkz_2017"/>
+    </scenario>
+    <scenario name="FollowLeadingVehicle_Bidirectional4LaneWorkzone_2" type="FollowLeadingVehicle_Bidirectional4LaneWorkzone" town="Town05">
+        <ego_vehicle x="203.8" y="-6.3" z="0.0" yaw="269.1" model="vehicle.lincoln.mkz_2017"></ego_vehicle>
+        <distance value="30"></distance>
+        <speed value="50"></speed>
+        <direction value="left"></direction>
+        <region value="eu"></region>
+        <workzone_length value="23.9"></workzone_length>
+        <prop_type value="static.prop.barrier.large.wood_road_block_medium_wood_road_block_medium"></prop_type>
+        <trape_length value="11.9"></trape_length>
+        <gap value="6"></gap>
+        <draw_wps value="true"></draw_wps>
+    </scenario>
+</scenarios>

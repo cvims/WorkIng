@@ -1,0 +1,9 @@
+[submodule "3rdparty/roadwork-dataset"]
+	path = 3rdparty/roadwork-dataset
+	url = https://github.com/anuragxel/roadwork-dataset.git
+[submodule "3rdparty/mmdetection2d"]
+	path = 3rdparty/mmdetection2d
+	url = https://github.com/open-mmlab/mmdetection.git
+[submodule "3rdparty/MaskDINO"]
+	path = 3rdparty/MaskDINO
+	url = https://github.com/IDEA-Research/MaskDINO.git

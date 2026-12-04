@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<routes>
+<route id="17" town="Town04">
+		<weathers>
+			<weather route_percentage="0" cloudiness="20.0" precipitation="30.0" precipitation_deposits="50.0" wetness="0.0" wind_intensity="30.0" sun_azimuth_angle="-1.0" sun_altitude_angle="45.0" fog_density="3.0" />
+			<weather route_percentage="100" cloudiness="20.0" precipitation="30.0" precipitation_deposits="50.0" wetness="0.0" wind_intensity="30.0" sun_azimuth_angle="-1.0" sun_altitude_angle="45.0" fog_density="3.0" />
+		</weathers>
+		<waypoints>
+			<position x="-509.5" y="68.8" z="0.0" />
+			<position x="-511.1" y="74.6" z="0.0" />
+			<position x="-512.4" y="80.5" z="0.0" />
+			<position x="-513.2" y="86.5" z="0.0" />
+			<position x="-513.7" y="92.6" z="0.0" />
+			<position x="-513.7" y="98.1" z="0.0" />
+			<position x="-513.8" y="103.1" z="0.0" />
+			<position x="-513.8" y="108.1" z="0.0" />
+			<position x="-513.8" y="113.1" z="0.0" />
+			<position x="-513.9" y="118.1" z="0.0" />
+			<position x="-513.9" y="123.1" z="0.0" />
+			<position x="-513.9" y="128.1" z="0.0" />
+			<position x="-514.0" y="133.1" z="0.0" />
+			<position x="-514.0" y="138.1" z="0.0" />
+			<position x="-514.0" y="143.1" z="0.0" />
+			<position x="-514.0" y="148.1" z="0.0" />
+			<position x="-514.1" y="153.1" z="0.0" />
+			<position x="-514.1" y="158.1" z="0.0" />
+			<position x="-514.1" y="163.1" z="0.0" />
+			<position x="-514.2" y="168.1" z="0.0" />
+			<position x="-514.2" y="173.1" z="0.0" />
+			<position x="-514.2" y="178.1" z="0.0" />
+			<position x="-514.3" y="183.1" z="0.0" />
+			<position x="-514.3" y="188.0" z="0.0" />
+			<position x="-514.4" y="192.9" z="0.0" />
+			<position x="-514.5" y="197.7" z="0.0" />
+			<position x="-514.6" y="202.7" z="0.0" />
+			<position x="-514.8" y="207.7" z="0.0" />
+			<position x="-514.9" y="212.7" z="0.0" />
+			<position x="-515.1" y="217.7" z="0.0" />
+			<position x="-515.2" y="222.9" z="0.0" />
+			<position x="-515.3" y="228.0" z="0.0" />
+			<position x="-515.3" y="233.2" z="0.0" />
+			<position x="-515.3" y="238.2" z="0.0" />
+			<position x="-515.2" y="243.4" z="0.0" />
+			<position x="-515.1" y="248.8" z="0.0" />
+			<position x="-514.8" y="254.2" z="0.0" />
+			<position x="-514.3" y="259.7" z="0.0" />
+			<position x="-513.7" y="265.1" z="0.0" />
+			<position x="-512.9" y="270.4" z="0.0" />
+		</waypoints>
+		<scenarios>
+			<scenario name="DoubleLaneClosure_16" type="DoubleLaneClosure">
+				<trigger_point x="-513.7" y="92.6" z="0.0" yaw="-267.8" />
+				<distance value="30" />
+				<speed value="40" />
+				<direction value="right" />
+				<region value="dach" />
+				<workzone_length value="23.9" />
+				<prop_type value="static.prop.cone.warningreflector_yellow" />
+				<trape_length value="11.9" />
+				<gap value="3" />
+			</scenario>
+		</scenarios>
+	</route>
+</routes>

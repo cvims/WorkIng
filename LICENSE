@@ -19,3 +19,7 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+
+Third-party code vendored in this repository (e.g. MMDetection3D, Bench2DriveZoo,
+nuScenes devkit, CARLA scenario_runner / leaderboard, carla_garage) remains under
+its original license; see the notices at the top of those files.

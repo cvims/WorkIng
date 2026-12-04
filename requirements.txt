@@ -1,0 +1,45 @@
+# PyTorch — install via pip with the matching CUDA index URL (see INSTALL.md)
+# torch==1.13.1+cu117
+# torchvision==0.14.1+cu117
+# torchaudio==0.13.1+cu117
+
+# CARLA Python API — must be installed manually from the CARLA release (see INSTALL.md)
+# carla==0.9.15
+
+# General dependencies
+bagpy
+dictor==0.1.12
+einops
+ephem
+filterpy==1.4.5
+h5py
+jsonpickle
+laspy==2.5.4
+lxml
+matplotlib
+networkx
+numpy
+omegaconf
+opencv-python
+pexpect
+Pillow
+psutil
+py-trees==0.8.3
+pygame
+pyproj
+pyquaternion
+rdp==0.8
+requests
+scikit-image
+scikit-learn
+scipy
+setuptools
+shapely
+simple_watchdog_timer
+six
+tabulate
+tensorboard
+tensorboardX
+torchmetrics
+tqdm
+webcolors
